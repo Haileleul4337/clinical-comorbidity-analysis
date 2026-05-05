@@ -1,0 +1,5382 @@
+PatientID,VisitID,AgeGroup,MedicalEvent
+P0001,V00001,Senior,Asthma
+P0001,V00001,Senior,Inhaler
+P0001,V00001,Senior,Steroid
+P0002,V00002,Senior,Routine Checkup
+P0002,V00003,Senior,Allergy
+P0002,V00004,Senior,Allergy
+P0003,V00005,Adult,Routine Checkup
+P0003,V00006,Adult,Routine Checkup
+P0003,V00007,Adult,Allergy
+P0004,V00008,Senior,Diabetes
+P0004,V00008,Senior,Metformin
+P0004,V00008,Senior,Hypertension
+P0004,V00008,Senior,Kidney Disease
+P0004,V00009,Senior,Diabetes
+P0004,V00009,Senior,Metformin
+P0004,V00009,Senior,Hypertension
+P0004,V00009,Senior,Lisinopril
+P0004,V00010,Senior,Diabetes
+P0004,V00010,Senior,Hypertension
+P0004,V00010,Senior,Lisinopril
+P0004,V00011,Senior,Diabetes
+P0004,V00011,Senior,Metformin
+P0004,V00011,Senior,Hypertension
+P0004,V00011,Senior,Lisinopril
+P0005,V00012,Senior,Diabetes
+P0005,V00012,Senior,Metformin
+P0005,V00012,Senior,Hypertension
+P0005,V00012,Senior,Allergy
+P0005,V00013,Senior,Diabetes
+P0005,V00013,Senior,Hypertension
+P0005,V00013,Senior,Lisinopril
+P0005,V00014,Senior,Diabetes
+P0005,V00014,Senior,Metformin
+P0005,V00014,Senior,Hypertension
+P0005,V00015,Senior,Diabetes
+P0005,V00015,Senior,Metformin
+P0005,V00015,Senior,Hypertension
+P0006,V00016,Adult,Hypertension
+P0007,V00017,Senior,Asthma
+P0007,V00017,Senior,Inhaler
+P0007,V00017,Senior,Heart Disease
+P0007,V00017,Senior,Statin
+P0007,V00018,Senior,Asthma
+P0007,V00018,Senior,Inhaler
+P0007,V00018,Senior,Heart Disease
+P0007,V00018,Senior,Statin
+P0007,V00019,Senior,Asthma
+P0007,V00019,Senior,Inhaler
+P0007,V00019,Senior,Steroid
+P0007,V00019,Senior,Heart Disease
+P0007,V00019,Senior,Statin
+P0007,V00019,Senior,Beta Blocker
+P0007,V00020,Senior,Asthma
+P0007,V00020,Senior,Inhaler
+P0007,V00020,Senior,Heart Disease
+P0007,V00020,Senior,Statin
+P0007,V00020,Senior,Beta Blocker
+P0007,V00020,Senior,Kidney Disease
+P0008,V00021,Adult,Asthma
+P0008,V00021,Adult,Inhaler
+P0008,V00021,Adult,Steroid
+P0008,V00022,Adult,Asthma
+P0008,V00022,Adult,Inhaler
+P0008,V00022,Adult,Allergy
+P0009,V00023,Senior,Routine Checkup
+P0010,V00024,Senior,Routine Checkup
+P0010,V00025,Senior,Routine Checkup
+P0010,V00026,Senior,Routine Checkup
+P0010,V00027,Senior,Kidney Disease
+P0011,V00028,Senior,Asthma
+P0011,V00028,Senior,Inhaler
+P0011,V00028,Senior,Steroid
+P0011,V00029,Senior,Asthma
+P0011,V00029,Senior,Inhaler
+P0011,V00030,Senior,Asthma
+P0011,V00030,Senior,Inhaler
+P0012,V00031,Adult,Routine Checkup
+P0012,V00032,Adult,Allergy
+P0013,V00033,Young,Hypertension
+P0013,V00033,Young,Lisinopril
+P0013,V00033,Young,Asthma
+P0013,V00033,Young,Inhaler
+P0013,V00033,Young,Steroid
+P0014,V00034,Adult,Routine Checkup
+P0014,V00035,Adult,Routine Checkup
+P0014,V00036,Adult,Routine Checkup
+P0014,V00037,Adult,Allergy
+P0015,V00038,Adult,Routine Checkup
+P0016,V00039,Adult,Routine Checkup
+P0017,V00040,Senior,Routine Checkup
+P0018,V00041,Senior,Diabetes
+P0018,V00041,Senior,Hypertension
+P0018,V00041,Senior,Asthma
+P0018,V00041,Senior,Inhaler
+P0018,V00041,Senior,Heart Disease
+P0018,V00041,Senior,Statin
+P0018,V00042,Senior,Diabetes
+P0018,V00042,Senior,Metformin
+P0018,V00042,Senior,Hypertension
+P0018,V00042,Senior,Lisinopril
+P0018,V00042,Senior,Asthma
+P0018,V00042,Senior,Inhaler
+P0018,V00042,Senior,Heart Disease
+P0018,V00042,Senior,Statin
+P0019,V00043,Senior,Asthma
+P0019,V00043,Senior,Inhaler
+P0019,V00043,Senior,Kidney Disease
+P0020,V00044,Senior,Routine Checkup
+P0021,V00045,Adult,Routine Checkup
+P0021,V00046,Adult,Routine Checkup
+P0022,V00047,Senior,Diabetes
+P0022,V00047,Senior,Hypertension
+P0022,V00047,Senior,Lisinopril
+P0022,V00047,Senior,Heart Disease
+P0022,V00047,Senior,Statin
+P0022,V00047,Senior,Beta Blocker
+P0022,V00047,Senior,Allergy
+P0022,V00048,Senior,Diabetes
+P0022,V00048,Senior,Metformin
+P0022,V00048,Senior,Hypertension
+P0022,V00048,Senior,Lisinopril
+P0022,V00048,Senior,Heart Disease
+P0022,V00048,Senior,Statin
+P0022,V00048,Senior,Allergy
+P0023,V00049,Young,Routine Checkup
+P0023,V00050,Young,Allergy
+P0024,V00051,Senior,Kidney Disease
+P0025,V00052,Senior,Routine Checkup
+P0026,V00053,Adult,Routine Checkup
+P0026,V00054,Adult,Routine Checkup
+P0026,V00055,Adult,Routine Checkup
+P0026,V00056,Adult,Routine Checkup
+P0027,V00057,Adult,Hypertension
+P0027,V00058,Adult,Hypertension
+P0027,V00058,Adult,Lisinopril
+P0027,V00059,Adult,Hypertension
+P0027,V00059,Adult,Lisinopril
+P0028,V00060,Adult,Routine Checkup
+P0028,V00061,Adult,Routine Checkup
+P0029,V00062,Senior,Asthma
+P0029,V00062,Senior,Inhaler
+P0029,V00062,Senior,Allergy
+P0029,V00063,Senior,Asthma
+P0029,V00063,Senior,Inhaler
+P0030,V00064,Senior,Diabetes
+P0030,V00064,Senior,Heart Disease
+P0030,V00064,Senior,Statin
+P0030,V00064,Senior,Beta Blocker
+P0030,V00065,Senior,Diabetes
+P0030,V00065,Senior,Heart Disease
+P0030,V00065,Senior,Statin
+P0030,V00065,Senior,Beta Blocker
+P0031,V00066,Senior,Diabetes
+P0031,V00066,Senior,Metformin
+P0031,V00066,Senior,Hypertension
+P0031,V00066,Senior,Lisinopril
+P0031,V00067,Senior,Diabetes
+P0031,V00067,Senior,Hypertension
+P0031,V00067,Senior,Lisinopril
+P0031,V00068,Senior,Diabetes
+P0031,V00068,Senior,Metformin
+P0031,V00068,Senior,Hypertension
+P0031,V00069,Senior,Diabetes
+P0031,V00069,Senior,Metformin
+P0031,V00069,Senior,Hypertension
+P0031,V00069,Senior,Lisinopril
+P0032,V00070,Adult,Diabetes
+P0032,V00070,Adult,Hypertension
+P0032,V00070,Adult,Lisinopril
+P0032,V00071,Adult,Diabetes
+P0032,V00071,Adult,Hypertension
+P0032,V00071,Adult,Lisinopril
+P0032,V00072,Adult,Diabetes
+P0032,V00072,Adult,Hypertension
+P0032,V00072,Adult,Lisinopril
+P0032,V00073,Adult,Diabetes
+P0032,V00073,Adult,Hypertension
+P0032,V00073,Adult,Lisinopril
+P0032,V00073,Adult,Allergy
+P0033,V00074,Young,Hypertension
+P0033,V00074,Young,Lisinopril
+P0033,V00074,Young,Asthma
+P0033,V00074,Young,Inhaler
+P0034,V00075,Adult,Asthma
+P0034,V00075,Adult,Inhaler
+P0034,V00076,Adult,Asthma
+P0034,V00076,Adult,Inhaler
+P0035,V00077,Adult,Diabetes
+P0035,V00077,Adult,Metformin
+P0035,V00077,Adult,Hypertension
+P0035,V00077,Adult,Allergy
+P0036,V00078,Adult,Routine Checkup
+P0036,V00079,Adult,Routine Checkup
+P0036,V00080,Adult,Routine Checkup
+P0037,V00081,Senior,Diabetes
+P0037,V00081,Senior,Metformin
+P0038,V00082,Adult,Routine Checkup
+P0039,V00083,Adult,Routine Checkup
+P0039,V00084,Adult,Routine Checkup
+P0039,V00085,Adult,Routine Checkup
+P0040,V00086,Adult,Routine Checkup
+P0041,V00087,Senior,Allergy
+P0041,V00088,Senior,Routine Checkup
+P0041,V00089,Senior,Routine Checkup
+P0041,V00090,Senior,Routine Checkup
+P0042,V00091,Young,Diabetes
+P0042,V00091,Young,Metformin
+P0042,V00091,Young,Hypertension
+P0042,V00091,Young,Lisinopril
+P0042,V00091,Young,Allergy
+P0042,V00092,Young,Diabetes
+P0042,V00092,Young,Metformin
+P0042,V00092,Young,Hypertension
+P0042,V00092,Young,Lisinopril
+P0042,V00093,Young,Diabetes
+P0042,V00093,Young,Hypertension
+P0042,V00093,Young,Lisinopril
+P0043,V00094,Senior,Hypertension
+P0043,V00094,Senior,Heart Disease
+P0043,V00094,Senior,Statin
+P0043,V00094,Senior,Beta Blocker
+P0043,V00095,Senior,Hypertension
+P0043,V00095,Senior,Heart Disease
+P0043,V00095,Senior,Statin
+P0043,V00095,Senior,Beta Blocker
+P0043,V00095,Senior,Allergy
+P0043,V00096,Senior,Hypertension
+P0043,V00096,Senior,Lisinopril
+P0043,V00096,Senior,Heart Disease
+P0043,V00096,Senior,Statin
+P0043,V00096,Senior,Beta Blocker
+P0043,V00097,Senior,Hypertension
+P0043,V00097,Senior,Lisinopril
+P0043,V00097,Senior,Heart Disease
+P0043,V00097,Senior,Statin
+P0043,V00097,Senior,Beta Blocker
+P0043,V00097,Senior,Allergy
+P0044,V00098,Adult,Routine Checkup
+P0044,V00099,Adult,Kidney Disease
+P0045,V00100,Senior,Allergy
+P0045,V00101,Senior,Routine Checkup
+P0045,V00102,Senior,Routine Checkup
+P0045,V00103,Senior,Routine Checkup
+P0046,V00104,Young,Hypertension
+P0047,V00105,Senior,Asthma
+P0047,V00105,Senior,Inhaler
+P0047,V00106,Senior,Asthma
+P0047,V00106,Senior,Inhaler
+P0047,V00106,Senior,Allergy
+P0047,V00107,Senior,Asthma
+P0047,V00107,Senior,Inhaler
+P0048,V00108,Senior,Routine Checkup
+P0048,V00109,Senior,Routine Checkup
+P0049,V00110,Senior,Routine Checkup
+P0049,V00111,Senior,Routine Checkup
+P0049,V00112,Senior,Routine Checkup
+P0050,V00113,Young,Routine Checkup
+P0050,V00114,Young,Allergy
+P0051,V00115,Senior,Heart Disease
+P0051,V00115,Senior,Statin
+P0051,V00115,Senior,Beta Blocker
+P0051,V00115,Senior,Allergy
+P0051,V00116,Senior,Heart Disease
+P0051,V00116,Senior,Statin
+P0051,V00116,Senior,Beta Blocker
+P0051,V00116,Senior,Allergy
+P0051,V00117,Senior,Heart Disease
+P0051,V00117,Senior,Statin
+P0051,V00117,Senior,Beta Blocker
+P0052,V00118,Senior,Diabetes
+P0052,V00118,Senior,Hypertension
+P0052,V00118,Senior,Lisinopril
+P0052,V00119,Senior,Diabetes
+P0052,V00119,Senior,Hypertension
+P0052,V00119,Senior,Lisinopril
+P0052,V00119,Senior,Allergy
+P0053,V00120,Young,Routine Checkup
+P0053,V00121,Young,Routine Checkup
+P0053,V00122,Young,Kidney Disease
+P0053,V00123,Young,Allergy
+P0054,V00124,Adult,Hypertension
+P0054,V00124,Adult,Kidney Disease
+P0055,V00125,Senior,Routine Checkup
+P0055,V00126,Senior,Allergy
+P0055,V00127,Senior,Routine Checkup
+P0055,V00128,Senior,Routine Checkup
+P0056,V00129,Young,Routine Checkup
+P0057,V00130,Young,Diabetes
+P0057,V00130,Young,Allergy
+P0058,V00131,Adult,Asthma
+P0058,V00131,Adult,Inhaler
+P0058,V00132,Adult,Asthma
+P0058,V00132,Adult,Inhaler
+P0058,V00132,Adult,Steroid
+P0059,V00133,Senior,Diabetes
+P0059,V00133,Senior,Metformin
+P0059,V00133,Senior,Hypertension
+P0059,V00133,Senior,Lisinopril
+P0059,V00134,Senior,Diabetes
+P0059,V00134,Senior,Metformin
+P0059,V00134,Senior,Hypertension
+P0059,V00135,Senior,Diabetes
+P0059,V00135,Senior,Metformin
+P0059,V00135,Senior,Hypertension
+P0059,V00135,Senior,Lisinopril
+P0059,V00136,Senior,Diabetes
+P0059,V00136,Senior,Metformin
+P0059,V00136,Senior,Hypertension
+P0059,V00136,Senior,Lisinopril
+P0060,V00137,Adult,Diabetes
+P0060,V00137,Adult,Metformin
+P0060,V00137,Adult,Hypertension
+P0060,V00137,Adult,Lisinopril
+P0060,V00137,Adult,Asthma
+P0060,V00137,Adult,Inhaler
+P0060,V00138,Adult,Diabetes
+P0060,V00138,Adult,Hypertension
+P0060,V00138,Adult,Lisinopril
+P0060,V00138,Adult,Asthma
+P0060,V00138,Adult,Inhaler
+P0060,V00138,Adult,Steroid
+P0060,V00139,Adult,Diabetes
+P0060,V00139,Adult,Metformin
+P0060,V00139,Adult,Hypertension
+P0060,V00139,Adult,Lisinopril
+P0060,V00139,Adult,Asthma
+P0060,V00139,Adult,Inhaler
+P0060,V00139,Adult,Steroid
+P0060,V00140,Adult,Diabetes
+P0060,V00140,Adult,Hypertension
+P0060,V00140,Adult,Lisinopril
+P0060,V00140,Adult,Asthma
+P0060,V00140,Adult,Inhaler
+P0061,V00141,Adult,Allergy
+P0062,V00142,Senior,Allergy
+P0062,V00142,Senior,Kidney Disease
+P0063,V00143,Senior,Allergy
+P0063,V00144,Senior,Allergy
+P0063,V00145,Senior,Routine Checkup
+P0063,V00146,Senior,Allergy
+P0064,V00147,Adult,Routine Checkup
+P0064,V00148,Adult,Routine Checkup
+P0065,V00149,Young,Hypertension
+P0065,V00149,Young,Lisinopril
+P0065,V00150,Young,Hypertension
+P0066,V00151,Adult,Hypertension
+P0067,V00152,Adult,Routine Checkup
+P0068,V00153,Young,Routine Checkup
+P0068,V00154,Young,Routine Checkup
+P0069,V00155,Senior,Heart Disease
+P0069,V00155,Senior,Statin
+P0070,V00156,Young,Routine Checkup
+P0071,V00157,Adult,Routine Checkup
+P0071,V00158,Adult,Routine Checkup
+P0071,V00159,Adult,Routine Checkup
+P0072,V00160,Adult,Routine Checkup
+P0072,V00161,Adult,Routine Checkup
+P0072,V00162,Adult,Routine Checkup
+P0073,V00163,Adult,Routine Checkup
+P0073,V00164,Adult,Allergy
+P0073,V00165,Adult,Routine Checkup
+P0074,V00166,Senior,Diabetes
+P0074,V00166,Senior,Metformin
+P0074,V00166,Senior,Hypertension
+P0074,V00166,Senior,Lisinopril
+P0074,V00166,Senior,Allergy
+P0074,V00167,Senior,Diabetes
+P0074,V00167,Senior,Metformin
+P0074,V00167,Senior,Hypertension
+P0074,V00167,Senior,Lisinopril
+P0074,V00168,Senior,Diabetes
+P0074,V00168,Senior,Metformin
+P0074,V00168,Senior,Hypertension
+P0074,V00168,Senior,Lisinopril
+P0075,V00169,Adult,Hypertension
+P0075,V00169,Adult,Lisinopril
+P0075,V00170,Adult,Hypertension
+P0075,V00170,Adult,Lisinopril
+P0075,V00171,Adult,Hypertension
+P0075,V00172,Adult,Hypertension
+P0075,V00172,Adult,Lisinopril
+P0075,V00172,Adult,Allergy
+P0076,V00173,Adult,Diabetes
+P0076,V00173,Adult,Metformin
+P0076,V00173,Adult,Asthma
+P0076,V00173,Adult,Inhaler
+P0076,V00173,Adult,Steroid
+P0076,V00174,Adult,Diabetes
+P0076,V00174,Adult,Asthma
+P0076,V00174,Adult,Inhaler
+P0076,V00174,Adult,Steroid
+P0076,V00174,Adult,Allergy
+P0076,V00175,Adult,Diabetes
+P0076,V00175,Adult,Metformin
+P0076,V00175,Adult,Asthma
+P0076,V00175,Adult,Inhaler
+P0076,V00175,Adult,Steroid
+P0076,V00176,Adult,Diabetes
+P0076,V00176,Adult,Metformin
+P0076,V00176,Adult,Asthma
+P0076,V00176,Adult,Inhaler
+P0076,V00176,Adult,Steroid
+P0076,V00176,Adult,Allergy
+P0077,V00177,Adult,Asthma
+P0077,V00177,Adult,Inhaler
+P0077,V00178,Adult,Asthma
+P0077,V00178,Adult,Inhaler
+P0077,V00179,Adult,Asthma
+P0077,V00179,Adult,Inhaler
+P0077,V00180,Adult,Asthma
+P0077,V00180,Adult,Inhaler
+P0078,V00181,Senior,Asthma
+P0078,V00181,Senior,Inhaler
+P0078,V00181,Senior,Heart Disease
+P0078,V00181,Senior,Statin
+P0078,V00181,Senior,Beta Blocker
+P0078,V00181,Senior,Kidney Disease
+P0078,V00182,Senior,Asthma
+P0078,V00182,Senior,Inhaler
+P0078,V00182,Senior,Heart Disease
+P0078,V00182,Senior,Statin
+P0078,V00182,Senior,Beta Blocker
+P0079,V00183,Senior,Routine Checkup
+P0079,V00184,Senior,Routine Checkup
+P0079,V00185,Senior,Routine Checkup
+P0079,V00186,Senior,Routine Checkup
+P0080,V00187,Senior,Asthma
+P0080,V00187,Senior,Inhaler
+P0080,V00187,Senior,Steroid
+P0080,V00188,Senior,Asthma
+P0080,V00188,Senior,Inhaler
+P0081,V00189,Adult,Routine Checkup
+P0081,V00190,Adult,Routine Checkup
+P0081,V00191,Adult,Routine Checkup
+P0082,V00192,Senior,Routine Checkup
+P0083,V00193,Adult,Routine Checkup
+P0083,V00194,Adult,Routine Checkup
+P0084,V00195,Senior,Routine Checkup
+P0084,V00196,Senior,Routine Checkup
+P0084,V00197,Senior,Allergy
+P0084,V00198,Senior,Routine Checkup
+P0085,V00199,Senior,Routine Checkup
+P0086,V00200,Young,Routine Checkup
+P0087,V00201,Senior,Diabetes
+P0087,V00201,Senior,Metformin
+P0087,V00201,Senior,Hypertension
+P0087,V00201,Senior,Lisinopril
+P0087,V00202,Senior,Diabetes
+P0087,V00202,Senior,Metformin
+P0087,V00202,Senior,Hypertension
+P0087,V00202,Senior,Lisinopril
+P0088,V00203,Senior,Diabetes
+P0088,V00203,Senior,Metformin
+P0088,V00203,Senior,Hypertension
+P0088,V00203,Senior,Lisinopril
+P0088,V00203,Senior,Asthma
+P0088,V00203,Senior,Inhaler
+P0088,V00204,Senior,Diabetes
+P0088,V00204,Senior,Metformin
+P0088,V00204,Senior,Hypertension
+P0088,V00204,Senior,Lisinopril
+P0088,V00204,Senior,Asthma
+P0088,V00204,Senior,Inhaler
+P0088,V00204,Senior,Steroid
+P0088,V00204,Senior,Kidney Disease
+P0089,V00205,Young,Routine Checkup
+P0089,V00206,Young,Routine Checkup
+P0089,V00207,Young,Routine Checkup
+P0089,V00208,Young,Routine Checkup
+P0090,V00209,Adult,Allergy
+P0091,V00210,Young,Asthma
+P0091,V00210,Young,Inhaler
+P0091,V00210,Young,Allergy
+P0092,V00211,Senior,Heart Disease
+P0092,V00211,Senior,Statin
+P0092,V00211,Senior,Beta Blocker
+P0092,V00212,Senior,Heart Disease
+P0092,V00212,Senior,Statin
+P0092,V00212,Senior,Beta Blocker
+P0092,V00213,Senior,Heart Disease
+P0092,V00213,Senior,Statin
+P0092,V00214,Senior,Heart Disease
+P0092,V00214,Senior,Statin
+P0092,V00214,Senior,Beta Blocker
+P0093,V00215,Senior,Routine Checkup
+P0093,V00216,Senior,Allergy
+P0093,V00217,Senior,Routine Checkup
+P0094,V00218,Senior,Hypertension
+P0094,V00218,Senior,Lisinopril
+P0094,V00219,Senior,Hypertension
+P0095,V00220,Senior,Heart Disease
+P0095,V00220,Senior,Statin
+P0095,V00220,Senior,Beta Blocker
+P0095,V00221,Senior,Heart Disease
+P0095,V00221,Senior,Statin
+P0095,V00221,Senior,Beta Blocker
+P0095,V00221,Senior,Allergy
+P0095,V00222,Senior,Heart Disease
+P0095,V00222,Senior,Statin
+P0095,V00222,Senior,Beta Blocker
+P0096,V00223,Senior,Allergy
+P0096,V00224,Senior,Routine Checkup
+P0096,V00225,Senior,Routine Checkup
+P0097,V00226,Senior,Heart Disease
+P0097,V00226,Senior,Statin
+P0097,V00226,Senior,Beta Blocker
+P0097,V00227,Senior,Heart Disease
+P0097,V00227,Senior,Statin
+P0097,V00227,Senior,Beta Blocker
+P0098,V00228,Young,Hypertension
+P0098,V00228,Young,Lisinopril
+P0099,V00229,Adult,Hypertension
+P0099,V00229,Adult,Lisinopril
+P0099,V00229,Adult,Allergy
+P0099,V00230,Adult,Hypertension
+P0099,V00230,Adult,Lisinopril
+P0099,V00231,Adult,Hypertension
+P0099,V00231,Adult,Lisinopril
+P0099,V00231,Adult,Kidney Disease
+P0100,V00232,Senior,Heart Disease
+P0100,V00232,Senior,Statin
+P0100,V00232,Senior,Beta Blocker
+P0100,V00233,Senior,Heart Disease
+P0100,V00233,Senior,Statin
+P0100,V00233,Senior,Allergy
+P0100,V00234,Senior,Heart Disease
+P0100,V00234,Senior,Statin
+P0100,V00234,Senior,Beta Blocker
+P0101,V00235,Senior,Routine Checkup
+P0101,V00236,Senior,Routine Checkup
+P0102,V00237,Adult,Routine Checkup
+P0102,V00238,Adult,Kidney Disease
+P0102,V00239,Adult,Routine Checkup
+P0102,V00240,Adult,Allergy
+P0103,V00241,Young,Routine Checkup
+P0104,V00242,Adult,Routine Checkup
+P0104,V00243,Adult,Routine Checkup
+P0104,V00244,Adult,Routine Checkup
+P0105,V00245,Adult,Hypertension
+P0105,V00245,Adult,Lisinopril
+P0105,V00246,Adult,Hypertension
+P0105,V00246,Adult,Lisinopril
+P0105,V00247,Adult,Hypertension
+P0106,V00248,Senior,Diabetes
+P0106,V00248,Senior,Metformin
+P0106,V00248,Senior,Heart Disease
+P0106,V00248,Senior,Statin
+P0106,V00248,Senior,Beta Blocker
+P0106,V00249,Senior,Diabetes
+P0106,V00249,Senior,Metformin
+P0106,V00249,Senior,Heart Disease
+P0106,V00249,Senior,Statin
+P0106,V00250,Senior,Diabetes
+P0106,V00250,Senior,Metformin
+P0106,V00250,Senior,Heart Disease
+P0106,V00250,Senior,Statin
+P0107,V00251,Young,Routine Checkup
+P0107,V00252,Young,Allergy
+P0107,V00253,Young,Routine Checkup
+P0107,V00254,Young,Routine Checkup
+P0108,V00255,Young,Routine Checkup
+P0109,V00256,Senior,Heart Disease
+P0109,V00256,Senior,Statin
+P0109,V00256,Senior,Beta Blocker
+P0110,V00257,Adult,Routine Checkup
+P0110,V00258,Adult,Routine Checkup
+P0111,V00259,Young,Heart Disease
+P0111,V00259,Young,Statin
+P0111,V00259,Young,Beta Blocker
+P0111,V00259,Young,Allergy
+P0111,V00260,Young,Heart Disease
+P0111,V00260,Young,Statin
+P0111,V00260,Young,Beta Blocker
+P0111,V00261,Young,Heart Disease
+P0111,V00261,Young,Statin
+P0111,V00261,Young,Beta Blocker
+P0112,V00262,Senior,Allergy
+P0113,V00263,Adult,Routine Checkup
+P0114,V00264,Senior,Asthma
+P0114,V00264,Senior,Inhaler
+P0114,V00264,Senior,Steroid
+P0114,V00264,Senior,Heart Disease
+P0114,V00264,Senior,Statin
+P0114,V00264,Senior,Beta Blocker
+P0114,V00265,Senior,Asthma
+P0114,V00265,Senior,Inhaler
+P0114,V00265,Senior,Steroid
+P0114,V00265,Senior,Heart Disease
+P0114,V00265,Senior,Statin
+P0114,V00265,Senior,Beta Blocker
+P0114,V00265,Senior,Kidney Disease
+P0115,V00266,Senior,Heart Disease
+P0115,V00266,Senior,Statin
+P0115,V00266,Senior,Beta Blocker
+P0115,V00267,Senior,Heart Disease
+P0115,V00267,Senior,Statin
+P0115,V00267,Senior,Beta Blocker
+P0116,V00268,Senior,Routine Checkup
+P0116,V00269,Senior,Allergy
+P0116,V00270,Senior,Routine Checkup
+P0117,V00271,Senior,Allergy
+P0118,V00272,Adult,Routine Checkup
+P0119,V00273,Senior,Diabetes
+P0119,V00273,Senior,Metformin
+P0119,V00273,Senior,Hypertension
+P0119,V00274,Senior,Diabetes
+P0119,V00274,Senior,Metformin
+P0119,V00274,Senior,Hypertension
+P0119,V00275,Senior,Diabetes
+P0119,V00275,Senior,Metformin
+P0119,V00275,Senior,Hypertension
+P0119,V00275,Senior,Lisinopril
+P0120,V00276,Senior,Allergy
+P0120,V00277,Senior,Routine Checkup
+P0121,V00278,Adult,Routine Checkup
+P0121,V00279,Adult,Routine Checkup
+P0121,V00280,Adult,Routine Checkup
+P0121,V00281,Adult,Routine Checkup
+P0122,V00282,Young,Routine Checkup
+P0122,V00283,Young,Routine Checkup
+P0122,V00284,Young,Routine Checkup
+P0122,V00285,Young,Kidney Disease
+P0123,V00286,Senior,Hypertension
+P0123,V00286,Senior,Allergy
+P0123,V00287,Senior,Hypertension
+P0123,V00287,Senior,Lisinopril
+P0123,V00288,Senior,Hypertension
+P0124,V00289,Young,Routine Checkup
+P0124,V00290,Young,Routine Checkup
+P0124,V00291,Young,Routine Checkup
+P0124,V00292,Young,Allergy
+P0125,V00293,Senior,Diabetes
+P0125,V00294,Senior,Diabetes
+P0125,V00294,Senior,Metformin
+P0125,V00294,Senior,Allergy
+P0125,V00295,Senior,Diabetes
+P0125,V00295,Senior,Metformin
+P0126,V00296,Adult,Routine Checkup
+P0127,V00297,Senior,Routine Checkup
+P0127,V00298,Senior,Routine Checkup
+P0127,V00299,Senior,Routine Checkup
+P0127,V00300,Senior,Routine Checkup
+P0128,V00301,Senior,Asthma
+P0128,V00301,Senior,Inhaler
+P0128,V00301,Senior,Steroid
+P0128,V00302,Senior,Asthma
+P0128,V00302,Senior,Inhaler
+P0128,V00303,Senior,Asthma
+P0128,V00303,Senior,Inhaler
+P0128,V00303,Senior,Steroid
+P0129,V00304,Adult,Routine Checkup
+P0130,V00305,Young,Heart Disease
+P0130,V00305,Young,Statin
+P0130,V00305,Young,Beta Blocker
+P0130,V00306,Young,Heart Disease
+P0130,V00306,Young,Statin
+P0130,V00306,Young,Beta Blocker
+P0130,V00307,Young,Heart Disease
+P0130,V00307,Young,Statin
+P0130,V00307,Young,Beta Blocker
+P0130,V00307,Young,Kidney Disease
+P0131,V00308,Senior,Asthma
+P0131,V00308,Senior,Inhaler
+P0131,V00308,Senior,Allergy
+P0131,V00309,Senior,Asthma
+P0131,V00309,Senior,Inhaler
+P0131,V00309,Senior,Steroid
+P0132,V00310,Young,Routine Checkup
+P0133,V00311,Senior,Heart Disease
+P0133,V00311,Senior,Statin
+P0133,V00311,Senior,Beta Blocker
+P0133,V00312,Senior,Heart Disease
+P0133,V00312,Senior,Statin
+P0133,V00312,Senior,Beta Blocker
+P0133,V00313,Senior,Heart Disease
+P0133,V00313,Senior,Statin
+P0133,V00313,Senior,Beta Blocker
+P0133,V00314,Senior,Heart Disease
+P0133,V00314,Senior,Statin
+P0133,V00314,Senior,Beta Blocker
+P0134,V00315,Senior,Allergy
+P0134,V00316,Senior,Allergy
+P0135,V00317,Young,Allergy
+P0135,V00318,Young,Routine Checkup
+P0135,V00319,Young,Allergy
+P0135,V00320,Young,Allergy
+P0136,V00321,Adult,Asthma
+P0136,V00321,Adult,Inhaler
+P0136,V00321,Adult,Allergy
+P0136,V00322,Adult,Asthma
+P0136,V00322,Adult,Inhaler
+P0136,V00322,Adult,Steroid
+P0137,V00323,Adult,Asthma
+P0137,V00323,Adult,Inhaler
+P0137,V00323,Adult,Steroid
+P0138,V00324,Senior,Allergy
+P0138,V00324,Senior,Kidney Disease
+P0138,V00325,Senior,Allergy
+P0138,V00326,Senior,Routine Checkup
+P0138,V00327,Senior,Routine Checkup
+P0139,V00328,Young,Allergy
+P0139,V00329,Young,Routine Checkup
+P0139,V00330,Young,Routine Checkup
+P0140,V00331,Senior,Diabetes
+P0140,V00331,Senior,Metformin
+P0140,V00331,Senior,Hypertension
+P0140,V00331,Senior,Lisinopril
+P0140,V00331,Senior,Asthma
+P0140,V00331,Senior,Inhaler
+P0140,V00331,Senior,Steroid
+P0140,V00332,Senior,Diabetes
+P0140,V00332,Senior,Metformin
+P0140,V00332,Senior,Hypertension
+P0140,V00332,Senior,Lisinopril
+P0140,V00332,Senior,Asthma
+P0140,V00332,Senior,Inhaler
+P0140,V00332,Senior,Steroid
+P0140,V00332,Senior,Allergy
+P0140,V00333,Senior,Diabetes
+P0140,V00333,Senior,Metformin
+P0140,V00333,Senior,Hypertension
+P0140,V00333,Senior,Asthma
+P0140,V00333,Senior,Inhaler
+P0141,V00334,Adult,Routine Checkup
+P0142,V00335,Senior,Asthma
+P0142,V00335,Senior,Inhaler
+P0142,V00335,Senior,Steroid
+P0142,V00336,Senior,Asthma
+P0142,V00336,Senior,Inhaler
+P0142,V00337,Senior,Asthma
+P0142,V00337,Senior,Inhaler
+P0143,V00338,Senior,Heart Disease
+P0143,V00338,Senior,Statin
+P0143,V00338,Senior,Beta Blocker
+P0143,V00339,Senior,Heart Disease
+P0143,V00339,Senior,Statin
+P0143,V00339,Senior,Beta Blocker
+P0143,V00340,Senior,Heart Disease
+P0143,V00340,Senior,Statin
+P0143,V00341,Senior,Heart Disease
+P0143,V00341,Senior,Statin
+P0143,V00341,Senior,Beta Blocker
+P0143,V00341,Senior,Allergy
+P0144,V00342,Young,Routine Checkup
+P0144,V00343,Young,Routine Checkup
+P0145,V00344,Young,Allergy
+P0145,V00345,Young,Routine Checkup
+P0145,V00346,Young,Routine Checkup
+P0145,V00347,Young,Allergy
+P0146,V00348,Young,Routine Checkup
+P0146,V00349,Young,Allergy
+P0146,V00350,Young,Routine Checkup
+P0146,V00351,Young,Allergy
+P0147,V00352,Young,Hypertension
+P0147,V00352,Young,Lisinopril
+P0147,V00352,Young,Asthma
+P0147,V00352,Young,Inhaler
+P0147,V00352,Young,Steroid
+P0147,V00352,Young,Kidney Disease
+P0147,V00353,Young,Hypertension
+P0147,V00353,Young,Asthma
+P0147,V00353,Young,Inhaler
+P0147,V00353,Young,Allergy
+P0147,V00354,Young,Hypertension
+P0147,V00354,Young,Asthma
+P0147,V00354,Young,Inhaler
+P0147,V00354,Young,Steroid
+P0148,V00355,Young,Allergy
+P0148,V00356,Young,Routine Checkup
+P0148,V00357,Young,Allergy
+P0149,V00358,Adult,Allergy
+P0149,V00359,Adult,Routine Checkup
+P0150,V00360,Adult,Asthma
+P0150,V00360,Adult,Inhaler
+P0150,V00360,Adult,Allergy
+P0150,V00361,Adult,Asthma
+P0150,V00361,Adult,Inhaler
+P0150,V00362,Adult,Asthma
+P0150,V00362,Adult,Inhaler
+P0150,V00362,Adult,Steroid
+P0151,V00363,Adult,Hypertension
+P0151,V00363,Adult,Lisinopril
+P0152,V00364,Senior,Diabetes
+P0152,V00364,Senior,Metformin
+P0152,V00365,Senior,Diabetes
+P0152,V00365,Senior,Metformin
+P0152,V00365,Senior,Kidney Disease
+P0152,V00366,Senior,Diabetes
+P0152,V00367,Senior,Diabetes
+P0152,V00367,Senior,Allergy
+P0153,V00368,Young,Hypertension
+P0153,V00368,Young,Lisinopril
+P0153,V00369,Young,Hypertension
+P0154,V00370,Adult,Hypertension
+P0154,V00370,Adult,Lisinopril
+P0154,V00371,Adult,Hypertension
+P0154,V00371,Adult,Lisinopril
+P0154,V00372,Adult,Hypertension
+P0154,V00372,Adult,Lisinopril
+P0155,V00373,Adult,Hypertension
+P0155,V00373,Adult,Lisinopril
+P0155,V00374,Adult,Hypertension
+P0155,V00375,Adult,Hypertension
+P0155,V00376,Adult,Hypertension
+P0155,V00376,Adult,Lisinopril
+P0156,V00377,Senior,Routine Checkup
+P0156,V00378,Senior,Routine Checkup
+P0156,V00379,Senior,Allergy
+P0156,V00380,Senior,Routine Checkup
+P0157,V00381,Adult,Routine Checkup
+P0158,V00382,Senior,Asthma
+P0158,V00382,Senior,Inhaler
+P0158,V00382,Senior,Steroid
+P0158,V00383,Senior,Asthma
+P0158,V00383,Senior,Inhaler
+P0158,V00384,Senior,Asthma
+P0158,V00384,Senior,Inhaler
+P0158,V00385,Senior,Asthma
+P0158,V00385,Senior,Inhaler
+P0158,V00385,Senior,Allergy
+P0159,V00386,Adult,Asthma
+P0159,V00386,Adult,Inhaler
+P0159,V00387,Adult,Asthma
+P0159,V00387,Adult,Inhaler
+P0159,V00388,Adult,Asthma
+P0159,V00388,Adult,Inhaler
+P0160,V00389,Senior,Routine Checkup
+P0160,V00390,Senior,Routine Checkup
+P0160,V00391,Senior,Routine Checkup
+P0160,V00392,Senior,Routine Checkup
+P0161,V00393,Senior,Heart Disease
+P0161,V00393,Senior,Statin
+P0161,V00393,Senior,Beta Blocker
+P0161,V00394,Senior,Heart Disease
+P0161,V00394,Senior,Statin
+P0161,V00394,Senior,Beta Blocker
+P0161,V00394,Senior,Allergy
+P0161,V00395,Senior,Heart Disease
+P0161,V00395,Senior,Statin
+P0162,V00396,Senior,Heart Disease
+P0162,V00396,Senior,Statin
+P0162,V00396,Senior,Beta Blocker
+P0163,V00397,Senior,Diabetes
+P0163,V00397,Senior,Asthma
+P0163,V00397,Senior,Inhaler
+P0163,V00397,Senior,Allergy
+P0163,V00398,Senior,Diabetes
+P0163,V00398,Senior,Metformin
+P0163,V00398,Senior,Asthma
+P0163,V00398,Senior,Inhaler
+P0163,V00398,Senior,Allergy
+P0163,V00399,Senior,Diabetes
+P0163,V00399,Senior,Asthma
+P0163,V00399,Senior,Inhaler
+P0164,V00400,Senior,Routine Checkup
+P0164,V00401,Senior,Routine Checkup
+P0165,V00402,Senior,Diabetes
+P0165,V00402,Senior,Metformin
+P0165,V00402,Senior,Hypertension
+P0166,V00403,Young,Diabetes
+P0166,V00403,Young,Hypertension
+P0166,V00403,Young,Lisinopril
+P0166,V00403,Young,Asthma
+P0166,V00403,Young,Inhaler
+P0166,V00404,Young,Diabetes
+P0166,V00404,Young,Metformin
+P0166,V00404,Young,Hypertension
+P0166,V00404,Young,Asthma
+P0166,V00404,Young,Inhaler
+P0166,V00404,Young,Steroid
+P0166,V00404,Young,Kidney Disease
+P0166,V00405,Young,Diabetes
+P0166,V00405,Young,Metformin
+P0166,V00405,Young,Hypertension
+P0166,V00405,Young,Asthma
+P0166,V00405,Young,Inhaler
+P0166,V00405,Young,Allergy
+P0166,V00406,Young,Diabetes
+P0166,V00406,Young,Metformin
+P0166,V00406,Young,Hypertension
+P0166,V00406,Young,Asthma
+P0166,V00406,Young,Inhaler
+P0167,V00407,Adult,Asthma
+P0167,V00407,Adult,Inhaler
+P0167,V00407,Adult,Steroid
+P0167,V00408,Adult,Asthma
+P0167,V00408,Adult,Inhaler
+P0167,V00409,Adult,Asthma
+P0167,V00409,Adult,Inhaler
+P0167,V00409,Adult,Allergy
+P0167,V00410,Adult,Asthma
+P0167,V00410,Adult,Inhaler
+P0167,V00410,Adult,Steroid
+P0167,V00410,Adult,Allergy
+P0168,V00411,Senior,Asthma
+P0168,V00411,Senior,Inhaler
+P0168,V00412,Senior,Asthma
+P0168,V00412,Senior,Inhaler
+P0168,V00413,Senior,Asthma
+P0168,V00413,Senior,Inhaler
+P0168,V00413,Senior,Steroid
+P0169,V00414,Young,Hypertension
+P0169,V00414,Young,Lisinopril
+P0169,V00414,Young,Asthma
+P0169,V00414,Young,Inhaler
+P0169,V00414,Young,Allergy
+P0169,V00415,Young,Hypertension
+P0169,V00415,Young,Asthma
+P0169,V00415,Young,Inhaler
+P0169,V00415,Young,Allergy
+P0169,V00416,Young,Hypertension
+P0169,V00416,Young,Asthma
+P0169,V00416,Young,Inhaler
+P0169,V00417,Young,Hypertension
+P0169,V00417,Young,Lisinopril
+P0169,V00417,Young,Asthma
+P0169,V00417,Young,Inhaler
+P0169,V00417,Young,Steroid
+P0170,V00418,Senior,Hypertension
+P0170,V00418,Senior,Lisinopril
+P0170,V00419,Senior,Hypertension
+P0170,V00419,Senior,Lisinopril
+P0170,V00419,Senior,Allergy
+P0170,V00420,Senior,Hypertension
+P0170,V00421,Senior,Hypertension
+P0170,V00421,Senior,Lisinopril
+P0171,V00422,Adult,Diabetes
+P0171,V00422,Adult,Hypertension
+P0171,V00422,Adult,Lisinopril
+P0171,V00422,Adult,Heart Disease
+P0171,V00422,Adult,Statin
+P0171,V00423,Adult,Diabetes
+P0171,V00423,Adult,Hypertension
+P0171,V00423,Adult,Heart Disease
+P0171,V00423,Adult,Statin
+P0171,V00423,Adult,Beta Blocker
+P0171,V00424,Adult,Diabetes
+P0171,V00424,Adult,Metformin
+P0171,V00424,Adult,Hypertension
+P0171,V00424,Adult,Lisinopril
+P0171,V00424,Adult,Heart Disease
+P0171,V00424,Adult,Statin
+P0171,V00424,Adult,Beta Blocker
+P0171,V00424,Adult,Allergy
+P0172,V00425,Adult,Hypertension
+P0172,V00425,Adult,Lisinopril
+P0172,V00425,Adult,Asthma
+P0172,V00425,Adult,Inhaler
+P0172,V00425,Adult,Steroid
+P0172,V00425,Adult,Allergy
+P0173,V00426,Adult,Allergy
+P0174,V00427,Young,Routine Checkup
+P0175,V00428,Senior,Heart Disease
+P0175,V00428,Senior,Statin
+P0175,V00428,Senior,Beta Blocker
+P0175,V00429,Senior,Heart Disease
+P0175,V00429,Senior,Statin
+P0175,V00429,Senior,Beta Blocker
+P0175,V00430,Senior,Heart Disease
+P0175,V00430,Senior,Statin
+P0175,V00430,Senior,Beta Blocker
+P0175,V00431,Senior,Heart Disease
+P0175,V00431,Senior,Statin
+P0175,V00431,Senior,Beta Blocker
+P0176,V00432,Senior,Routine Checkup
+P0176,V00433,Senior,Routine Checkup
+P0177,V00434,Senior,Diabetes
+P0177,V00434,Senior,Metformin
+P0177,V00434,Senior,Hypertension
+P0177,V00434,Senior,Lisinopril
+P0177,V00434,Senior,Allergy
+P0177,V00434,Senior,Kidney Disease
+P0177,V00435,Senior,Diabetes
+P0177,V00435,Senior,Hypertension
+P0177,V00435,Senior,Lisinopril
+P0177,V00436,Senior,Diabetes
+P0177,V00436,Senior,Metformin
+P0177,V00436,Senior,Hypertension
+P0177,V00436,Senior,Lisinopril
+P0177,V00436,Senior,Allergy
+P0178,V00437,Senior,Routine Checkup
+P0178,V00438,Senior,Routine Checkup
+P0178,V00439,Senior,Routine Checkup
+P0179,V00440,Senior,Diabetes
+P0179,V00440,Senior,Metformin
+P0179,V00440,Senior,Hypertension
+P0179,V00440,Senior,Lisinopril
+P0179,V00440,Senior,Heart Disease
+P0179,V00440,Senior,Statin
+P0179,V00440,Senior,Beta Blocker
+P0179,V00441,Senior,Diabetes
+P0179,V00441,Senior,Metformin
+P0179,V00441,Senior,Hypertension
+P0179,V00441,Senior,Lisinopril
+P0179,V00441,Senior,Heart Disease
+P0179,V00441,Senior,Statin
+P0179,V00441,Senior,Beta Blocker
+P0180,V00442,Senior,Routine Checkup
+P0180,V00443,Senior,Routine Checkup
+P0180,V00444,Senior,Routine Checkup
+P0180,V00445,Senior,Routine Checkup
+P0181,V00446,Senior,Diabetes
+P0181,V00446,Senior,Metformin
+P0181,V00446,Senior,Hypertension
+P0181,V00447,Senior,Diabetes
+P0181,V00447,Senior,Hypertension
+P0181,V00447,Senior,Lisinopril
+P0181,V00448,Senior,Diabetes
+P0181,V00448,Senior,Hypertension
+P0181,V00449,Senior,Diabetes
+P0181,V00449,Senior,Hypertension
+P0181,V00449,Senior,Lisinopril
+P0182,V00450,Adult,Hypertension
+P0182,V00450,Adult,Asthma
+P0182,V00450,Adult,Inhaler
+P0182,V00450,Adult,Steroid
+P0182,V00451,Adult,Hypertension
+P0182,V00451,Adult,Asthma
+P0182,V00451,Adult,Inhaler
+P0182,V00451,Adult,Steroid
+P0182,V00452,Adult,Hypertension
+P0182,V00452,Adult,Lisinopril
+P0182,V00452,Adult,Asthma
+P0182,V00452,Adult,Inhaler
+P0182,V00452,Adult,Steroid
+P0182,V00452,Adult,Allergy
+P0183,V00453,Senior,Routine Checkup
+P0184,V00454,Adult,Hypertension
+P0184,V00455,Adult,Hypertension
+P0184,V00455,Adult,Lisinopril
+P0185,V00456,Senior,Hypertension
+P0185,V00456,Senior,Lisinopril
+P0185,V00456,Senior,Heart Disease
+P0185,V00456,Senior,Statin
+P0185,V00456,Senior,Beta Blocker
+P0185,V00457,Senior,Hypertension
+P0185,V00457,Senior,Lisinopril
+P0185,V00457,Senior,Heart Disease
+P0185,V00457,Senior,Statin
+P0185,V00457,Senior,Beta Blocker
+P0185,V00458,Senior,Hypertension
+P0185,V00458,Senior,Lisinopril
+P0185,V00458,Senior,Heart Disease
+P0185,V00458,Senior,Statin
+P0185,V00458,Senior,Beta Blocker
+P0185,V00459,Senior,Hypertension
+P0185,V00459,Senior,Heart Disease
+P0185,V00459,Senior,Statin
+P0185,V00459,Senior,Beta Blocker
+P0186,V00460,Young,Routine Checkup
+P0187,V00461,Adult,Hypertension
+P0187,V00462,Adult,Hypertension
+P0187,V00462,Adult,Lisinopril
+P0187,V00463,Adult,Hypertension
+P0187,V00463,Adult,Lisinopril
+P0187,V00464,Adult,Hypertension
+P0187,V00464,Adult,Lisinopril
+P0188,V00465,Senior,Allergy
+P0188,V00466,Senior,Routine Checkup
+P0188,V00467,Senior,Allergy
+P0188,V00468,Senior,Routine Checkup
+P0189,V00469,Senior,Hypertension
+P0189,V00469,Senior,Kidney Disease
+P0189,V00470,Senior,Hypertension
+P0189,V00470,Senior,Lisinopril
+P0189,V00470,Senior,Kidney Disease
+P0189,V00471,Senior,Hypertension
+P0189,V00471,Senior,Lisinopril
+P0189,V00472,Senior,Hypertension
+P0189,V00472,Senior,Lisinopril
+P0190,V00473,Young,Hypertension
+P0190,V00473,Young,Lisinopril
+P0190,V00473,Young,Allergy
+P0191,V00474,Senior,Diabetes
+P0191,V00474,Senior,Metformin
+P0191,V00475,Senior,Diabetes
+P0191,V00476,Senior,Diabetes
+P0191,V00477,Senior,Diabetes
+P0191,V00477,Senior,Metformin
+P0192,V00478,Young,Routine Checkup
+P0192,V00479,Young,Routine Checkup
+P0192,V00480,Young,Routine Checkup
+P0192,V00481,Young,Routine Checkup
+P0193,V00482,Senior,Asthma
+P0193,V00482,Senior,Inhaler
+P0193,V00482,Senior,Steroid
+P0193,V00483,Senior,Asthma
+P0193,V00483,Senior,Inhaler
+P0193,V00483,Senior,Steroid
+P0193,V00484,Senior,Asthma
+P0193,V00484,Senior,Inhaler
+P0193,V00484,Senior,Steroid
+P0193,V00484,Senior,Kidney Disease
+P0194,V00485,Adult,Hypertension
+P0194,V00485,Adult,Lisinopril
+P0194,V00486,Adult,Hypertension
+P0194,V00486,Adult,Lisinopril
+P0195,V00487,Adult,Hypertension
+P0195,V00487,Adult,Lisinopril
+P0195,V00487,Adult,Asthma
+P0195,V00487,Adult,Inhaler
+P0195,V00487,Adult,Steroid
+P0196,V00488,Senior,Heart Disease
+P0196,V00488,Senior,Statin
+P0196,V00488,Senior,Beta Blocker
+P0196,V00489,Senior,Heart Disease
+P0196,V00489,Senior,Statin
+P0196,V00489,Senior,Beta Blocker
+P0196,V00490,Senior,Heart Disease
+P0196,V00490,Senior,Statin
+P0196,V00490,Senior,Beta Blocker
+P0197,V00491,Senior,Routine Checkup
+P0198,V00492,Senior,Routine Checkup
+P0198,V00493,Senior,Routine Checkup
+P0199,V00494,Senior,Asthma
+P0199,V00494,Senior,Inhaler
+P0199,V00494,Senior,Steroid
+P0199,V00495,Senior,Asthma
+P0199,V00495,Senior,Inhaler
+P0200,V00496,Young,Allergy
+P0200,V00497,Young,Routine Checkup
+P0200,V00498,Young,Routine Checkup
+P0201,V00499,Adult,Hypertension
+P0201,V00500,Adult,Hypertension
+P0201,V00500,Adult,Lisinopril
+P0201,V00501,Adult,Hypertension
+P0201,V00501,Adult,Allergy
+P0201,V00502,Adult,Hypertension
+P0202,V00503,Senior,Allergy
+P0202,V00504,Senior,Routine Checkup
+P0203,V00505,Senior,Diabetes
+P0203,V00505,Senior,Metformin
+P0203,V00505,Senior,Hypertension
+P0203,V00506,Senior,Diabetes
+P0203,V00506,Senior,Metformin
+P0203,V00506,Senior,Hypertension
+P0203,V00506,Senior,Lisinopril
+P0203,V00506,Senior,Allergy
+P0204,V00507,Adult,Routine Checkup
+P0204,V00508,Adult,Routine Checkup
+P0204,V00509,Adult,Routine Checkup
+P0204,V00510,Adult,Routine Checkup
+P0205,V00511,Young,Kidney Disease
+P0206,V00512,Senior,Hypertension
+P0206,V00513,Senior,Hypertension
+P0206,V00513,Senior,Lisinopril
+P0207,V00514,Senior,Diabetes
+P0207,V00514,Senior,Heart Disease
+P0207,V00514,Senior,Statin
+P0207,V00514,Senior,Beta Blocker
+P0207,V00514,Senior,Allergy
+P0208,V00515,Senior,Heart Disease
+P0208,V00515,Senior,Statin
+P0208,V00515,Senior,Beta Blocker
+P0208,V00516,Senior,Heart Disease
+P0208,V00516,Senior,Statin
+P0208,V00516,Senior,Beta Blocker
+P0208,V00517,Senior,Heart Disease
+P0208,V00517,Senior,Statin
+P0208,V00517,Senior,Beta Blocker
+P0208,V00518,Senior,Heart Disease
+P0208,V00518,Senior,Statin
+P0208,V00518,Senior,Beta Blocker
+P0209,V00519,Adult,Hypertension
+P0209,V00519,Adult,Allergy
+P0209,V00520,Adult,Hypertension
+P0209,V00521,Adult,Hypertension
+P0210,V00522,Adult,Routine Checkup
+P0210,V00523,Adult,Routine Checkup
+P0211,V00524,Young,Routine Checkup
+P0211,V00525,Young,Routine Checkup
+P0212,V00526,Senior,Asthma
+P0212,V00526,Senior,Inhaler
+P0212,V00526,Senior,Heart Disease
+P0212,V00526,Senior,Statin
+P0212,V00526,Senior,Beta Blocker
+P0212,V00526,Senior,Kidney Disease
+P0212,V00527,Senior,Asthma
+P0212,V00527,Senior,Inhaler
+P0212,V00527,Senior,Heart Disease
+P0212,V00527,Senior,Statin
+P0212,V00527,Senior,Beta Blocker
+P0212,V00528,Senior,Asthma
+P0212,V00528,Senior,Inhaler
+P0212,V00528,Senior,Steroid
+P0212,V00528,Senior,Heart Disease
+P0212,V00528,Senior,Statin
+P0213,V00529,Adult,Allergy
+P0213,V00530,Adult,Allergy
+P0213,V00531,Adult,Routine Checkup
+P0213,V00532,Adult,Routine Checkup
+P0214,V00533,Young,Allergy
+P0214,V00534,Young,Routine Checkup
+P0214,V00535,Young,Routine Checkup
+P0214,V00536,Young,Routine Checkup
+P0215,V00537,Senior,Allergy
+P0216,V00538,Senior,Routine Checkup
+P0216,V00539,Senior,Routine Checkup
+P0216,V00540,Senior,Routine Checkup
+P0217,V00541,Senior,Hypertension
+P0218,V00542,Adult,Allergy
+P0218,V00543,Adult,Routine Checkup
+P0218,V00544,Adult,Routine Checkup
+P0218,V00545,Adult,Routine Checkup
+P0219,V00546,Senior,Routine Checkup
+P0219,V00547,Senior,Routine Checkup
+P0220,V00548,Adult,Diabetes
+P0220,V00548,Adult,Metformin
+P0220,V00549,Adult,Diabetes
+P0221,V00550,Adult,Hypertension
+P0221,V00550,Adult,Lisinopril
+P0221,V00550,Adult,Allergy
+P0221,V00551,Adult,Hypertension
+P0221,V00551,Adult,Lisinopril
+P0221,V00552,Adult,Hypertension
+P0221,V00552,Adult,Lisinopril
+P0221,V00553,Adult,Hypertension
+P0221,V00553,Adult,Allergy
+P0222,V00554,Young,Allergy
+P0222,V00555,Young,Routine Checkup
+P0222,V00556,Young,Routine Checkup
+P0222,V00557,Young,Routine Checkup
+P0223,V00558,Adult,Diabetes
+P0223,V00558,Adult,Hypertension
+P0223,V00558,Adult,Lisinopril
+P0223,V00558,Adult,Allergy
+P0224,V00559,Adult,Allergy
+P0224,V00560,Adult,Routine Checkup
+P0224,V00561,Adult,Routine Checkup
+P0224,V00562,Adult,Allergy
+P0225,V00563,Senior,Routine Checkup
+P0225,V00564,Senior,Routine Checkup
+P0225,V00565,Senior,Routine Checkup
+P0226,V00566,Senior,Diabetes
+P0226,V00566,Senior,Metformin
+P0226,V00566,Senior,Asthma
+P0226,V00566,Senior,Inhaler
+P0227,V00567,Senior,Diabetes
+P0227,V00567,Senior,Metformin
+P0227,V00567,Senior,Hypertension
+P0228,V00568,Senior,Routine Checkup
+P0228,V00569,Senior,Routine Checkup
+P0228,V00570,Senior,Allergy
+P0228,V00571,Senior,Routine Checkup
+P0229,V00572,Senior,Diabetes
+P0229,V00572,Senior,Metformin
+P0229,V00572,Senior,Hypertension
+P0229,V00572,Senior,Lisinopril
+P0229,V00572,Senior,Heart Disease
+P0229,V00572,Senior,Statin
+P0229,V00572,Senior,Beta Blocker
+P0230,V00573,Adult,Allergy
+P0230,V00574,Adult,Routine Checkup
+P0230,V00575,Adult,Allergy
+P0230,V00576,Adult,Routine Checkup
+P0231,V00577,Adult,Routine Checkup
+P0232,V00578,Adult,Kidney Disease
+P0232,V00579,Adult,Routine Checkup
+P0233,V00580,Young,Routine Checkup
+P0233,V00581,Young,Allergy
+P0234,V00582,Senior,Routine Checkup
+P0234,V00583,Senior,Routine Checkup
+P0235,V00584,Adult,Routine Checkup
+P0236,V00585,Senior,Routine Checkup
+P0236,V00586,Senior,Routine Checkup
+P0237,V00587,Young,Routine Checkup
+P0238,V00588,Adult,Asthma
+P0238,V00588,Adult,Inhaler
+P0238,V00588,Adult,Steroid
+P0238,V00589,Adult,Asthma
+P0238,V00589,Adult,Inhaler
+P0238,V00589,Adult,Steroid
+P0238,V00589,Adult,Allergy
+P0239,V00590,Adult,Routine Checkup
+P0240,V00591,Adult,Hypertension
+P0240,V00591,Adult,Lisinopril
+P0241,V00592,Young,Routine Checkup
+P0241,V00593,Young,Allergy
+P0241,V00594,Young,Routine Checkup
+P0242,V00595,Adult,Diabetes
+P0242,V00595,Adult,Metformin
+P0242,V00596,Adult,Diabetes
+P0242,V00597,Adult,Diabetes
+P0243,V00598,Adult,Diabetes
+P0243,V00598,Adult,Hypertension
+P0243,V00598,Adult,Lisinopril
+P0243,V00599,Adult,Diabetes
+P0243,V00599,Adult,Metformin
+P0243,V00599,Adult,Hypertension
+P0243,V00599,Adult,Lisinopril
+P0243,V00599,Adult,Allergy
+P0243,V00600,Adult,Diabetes
+P0243,V00600,Adult,Metformin
+P0243,V00600,Adult,Hypertension
+P0243,V00600,Adult,Lisinopril
+P0244,V00601,Senior,Hypertension
+P0244,V00601,Senior,Lisinopril
+P0244,V00602,Senior,Hypertension
+P0244,V00603,Senior,Hypertension
+P0244,V00603,Senior,Lisinopril
+P0245,V00604,Senior,Heart Disease
+P0245,V00604,Senior,Statin
+P0245,V00604,Senior,Beta Blocker
+P0246,V00605,Senior,Diabetes
+P0246,V00605,Senior,Metformin
+P0246,V00605,Senior,Hypertension
+P0246,V00605,Senior,Lisinopril
+P0246,V00606,Senior,Diabetes
+P0246,V00606,Senior,Metformin
+P0246,V00606,Senior,Hypertension
+P0247,V00607,Adult,Asthma
+P0247,V00607,Adult,Inhaler
+P0247,V00607,Adult,Steroid
+P0247,V00608,Adult,Asthma
+P0247,V00608,Adult,Inhaler
+P0247,V00608,Adult,Allergy
+P0247,V00609,Adult,Asthma
+P0247,V00609,Adult,Inhaler
+P0247,V00609,Adult,Steroid
+P0248,V00610,Adult,Routine Checkup
+P0248,V00611,Adult,Routine Checkup
+P0248,V00612,Adult,Routine Checkup
+P0249,V00613,Adult,Diabetes
+P0249,V00613,Adult,Metformin
+P0249,V00613,Adult,Hypertension
+P0249,V00613,Adult,Lisinopril
+P0249,V00614,Adult,Diabetes
+P0249,V00614,Adult,Metformin
+P0249,V00614,Adult,Hypertension
+P0249,V00614,Adult,Lisinopril
+P0250,V00615,Young,Routine Checkup
+P0250,V00616,Young,Routine Checkup
+P0250,V00617,Young,Routine Checkup
+P0251,V00618,Senior,Diabetes
+P0251,V00618,Senior,Metformin
+P0251,V00618,Senior,Hypertension
+P0251,V00618,Senior,Lisinopril
+P0252,V00619,Senior,Kidney Disease
+P0252,V00620,Senior,Allergy
+P0252,V00621,Senior,Routine Checkup
+P0253,V00622,Senior,Heart Disease
+P0253,V00622,Senior,Statin
+P0253,V00623,Senior,Heart Disease
+P0253,V00623,Senior,Statin
+P0253,V00623,Senior,Beta Blocker
+P0253,V00623,Senior,Allergy
+P0253,V00624,Senior,Heart Disease
+P0253,V00624,Senior,Statin
+P0253,V00624,Senior,Beta Blocker
+P0253,V00624,Senior,Kidney Disease
+P0254,V00625,Senior,Routine Checkup
+P0254,V00626,Senior,Routine Checkup
+P0254,V00627,Senior,Allergy
+P0255,V00628,Senior,Hypertension
+P0255,V00628,Senior,Lisinopril
+P0255,V00628,Senior,Allergy
+P0255,V00629,Senior,Hypertension
+P0255,V00629,Senior,Lisinopril
+P0255,V00630,Senior,Hypertension
+P0255,V00630,Senior,Lisinopril
+P0256,V00631,Adult,Routine Checkup
+P0256,V00632,Adult,Routine Checkup
+P0256,V00633,Adult,Allergy
+P0257,V00634,Young,Asthma
+P0257,V00634,Young,Inhaler
+P0257,V00634,Young,Steroid
+P0257,V00635,Young,Asthma
+P0257,V00635,Young,Inhaler
+P0257,V00635,Young,Steroid
+P0257,V00636,Young,Asthma
+P0257,V00636,Young,Inhaler
+P0257,V00637,Young,Asthma
+P0257,V00637,Young,Inhaler
+P0257,V00637,Young,Allergy
+P0258,V00638,Adult,Routine Checkup
+P0258,V00639,Adult,Routine Checkup
+P0258,V00640,Adult,Allergy
+P0258,V00641,Adult,Routine Checkup
+P0259,V00642,Senior,Heart Disease
+P0259,V00642,Senior,Statin
+P0259,V00643,Senior,Heart Disease
+P0259,V00643,Senior,Statin
+P0259,V00643,Senior,Beta Blocker
+P0260,V00644,Adult,Asthma
+P0260,V00644,Adult,Inhaler
+P0260,V00644,Adult,Allergy
+P0260,V00645,Adult,Asthma
+P0260,V00645,Adult,Inhaler
+P0260,V00645,Adult,Steroid
+P0261,V00646,Adult,Routine Checkup
+P0261,V00647,Adult,Kidney Disease
+P0261,V00648,Adult,Routine Checkup
+P0261,V00649,Adult,Routine Checkup
+P0262,V00650,Senior,Heart Disease
+P0262,V00650,Senior,Statin
+P0262,V00650,Senior,Allergy
+P0262,V00651,Senior,Heart Disease
+P0262,V00651,Senior,Statin
+P0262,V00651,Senior,Beta Blocker
+P0263,V00652,Senior,Routine Checkup
+P0264,V00653,Senior,Hypertension
+P0264,V00653,Senior,Lisinopril
+P0264,V00653,Senior,Kidney Disease
+P0264,V00654,Senior,Hypertension
+P0265,V00655,Adult,Routine Checkup
+P0266,V00656,Young,Asthma
+P0266,V00656,Young,Inhaler
+P0266,V00656,Young,Steroid
+P0266,V00657,Young,Asthma
+P0266,V00657,Young,Inhaler
+P0266,V00657,Young,Steroid
+P0267,V00658,Senior,Routine Checkup
+P0267,V00659,Senior,Routine Checkup
+P0267,V00660,Senior,Routine Checkup
+P0267,V00661,Senior,Routine Checkup
+P0268,V00662,Young,Routine Checkup
+P0268,V00663,Young,Routine Checkup
+P0268,V00664,Young,Routine Checkup
+P0269,V00665,Adult,Routine Checkup
+P0270,V00666,Senior,Asthma
+P0270,V00666,Senior,Inhaler
+P0270,V00667,Senior,Asthma
+P0270,V00667,Senior,Inhaler
+P0270,V00667,Senior,Steroid
+P0271,V00668,Senior,Routine Checkup
+P0271,V00669,Senior,Routine Checkup
+P0272,V00670,Adult,Routine Checkup
+P0272,V00671,Adult,Routine Checkup
+P0273,V00672,Senior,Routine Checkup
+P0273,V00673,Senior,Routine Checkup
+P0273,V00674,Senior,Routine Checkup
+P0273,V00675,Senior,Routine Checkup
+P0274,V00676,Senior,Hypertension
+P0274,V00676,Senior,Lisinopril
+P0274,V00677,Senior,Hypertension
+P0274,V00677,Senior,Lisinopril
+P0274,V00678,Senior,Hypertension
+P0274,V00678,Senior,Lisinopril
+P0274,V00678,Senior,Allergy
+P0274,V00679,Senior,Hypertension
+P0275,V00680,Young,Routine Checkup
+P0275,V00681,Young,Routine Checkup
+P0276,V00682,Young,Hypertension
+P0276,V00682,Young,Lisinopril
+P0276,V00682,Young,Asthma
+P0276,V00682,Young,Inhaler
+P0276,V00682,Young,Steroid
+P0276,V00683,Young,Hypertension
+P0276,V00683,Young,Asthma
+P0276,V00683,Young,Inhaler
+P0276,V00684,Young,Hypertension
+P0276,V00684,Young,Lisinopril
+P0276,V00684,Young,Asthma
+P0276,V00684,Young,Inhaler
+P0276,V00684,Young,Steroid
+P0276,V00685,Young,Hypertension
+P0276,V00685,Young,Lisinopril
+P0276,V00685,Young,Asthma
+P0276,V00685,Young,Inhaler
+P0277,V00686,Adult,Routine Checkup
+P0277,V00687,Adult,Kidney Disease
+P0278,V00688,Senior,Diabetes
+P0278,V00688,Senior,Hypertension
+P0278,V00688,Senior,Heart Disease
+P0278,V00688,Senior,Statin
+P0278,V00688,Senior,Beta Blocker
+P0279,V00689,Senior,Allergy
+P0279,V00690,Senior,Allergy
+P0280,V00691,Senior,Routine Checkup
+P0280,V00692,Senior,Routine Checkup
+P0280,V00693,Senior,Routine Checkup
+P0281,V00694,Adult,Hypertension
+P0281,V00694,Adult,Asthma
+P0281,V00694,Adult,Inhaler
+P0281,V00694,Adult,Steroid
+P0281,V00694,Adult,Allergy
+P0281,V00695,Adult,Hypertension
+P0281,V00695,Adult,Asthma
+P0281,V00695,Adult,Inhaler
+P0281,V00695,Adult,Steroid
+P0281,V00696,Adult,Hypertension
+P0281,V00696,Adult,Asthma
+P0281,V00696,Adult,Inhaler
+P0281,V00696,Adult,Allergy
+P0281,V00696,Adult,Kidney Disease
+P0282,V00697,Senior,Routine Checkup
+P0282,V00698,Senior,Routine Checkup
+P0283,V00699,Adult,Hypertension
+P0283,V00700,Adult,Hypertension
+P0283,V00700,Adult,Lisinopril
+P0283,V00700,Adult,Allergy
+P0283,V00701,Adult,Hypertension
+P0283,V00701,Adult,Lisinopril
+P0283,V00701,Adult,Allergy
+P0284,V00702,Senior,Routine Checkup
+P0284,V00703,Senior,Routine Checkup
+P0284,V00704,Senior,Routine Checkup
+P0285,V00705,Adult,Asthma
+P0285,V00705,Adult,Inhaler
+P0285,V00705,Adult,Steroid
+P0285,V00706,Adult,Asthma
+P0285,V00706,Adult,Inhaler
+P0285,V00707,Adult,Asthma
+P0285,V00707,Adult,Inhaler
+P0286,V00708,Senior,Diabetes
+P0286,V00708,Senior,Metformin
+P0287,V00709,Senior,Asthma
+P0287,V00709,Senior,Inhaler
+P0287,V00709,Senior,Steroid
+P0287,V00710,Senior,Asthma
+P0287,V00710,Senior,Inhaler
+P0287,V00710,Senior,Allergy
+P0287,V00711,Senior,Asthma
+P0287,V00711,Senior,Inhaler
+P0287,V00711,Senior,Steroid
+P0287,V00711,Senior,Allergy
+P0288,V00712,Adult,Routine Checkup
+P0289,V00713,Senior,Routine Checkup
+P0289,V00714,Senior,Routine Checkup
+P0289,V00715,Senior,Routine Checkup
+P0289,V00716,Senior,Routine Checkup
+P0290,V00717,Young,Hypertension
+P0290,V00718,Young,Hypertension
+P0290,V00718,Young,Lisinopril
+P0291,V00719,Senior,Diabetes
+P0291,V00719,Senior,Hypertension
+P0291,V00719,Senior,Lisinopril
+P0291,V00719,Senior,Heart Disease
+P0291,V00719,Senior,Statin
+P0291,V00719,Senior,Beta Blocker
+P0291,V00720,Senior,Diabetes
+P0291,V00720,Senior,Hypertension
+P0291,V00720,Senior,Lisinopril
+P0291,V00720,Senior,Heart Disease
+P0291,V00720,Senior,Statin
+P0291,V00720,Senior,Beta Blocker
+P0292,V00721,Young,Asthma
+P0292,V00721,Young,Inhaler
+P0292,V00722,Young,Asthma
+P0292,V00722,Young,Inhaler
+P0292,V00722,Young,Steroid
+P0292,V00723,Young,Asthma
+P0292,V00723,Young,Inhaler
+P0292,V00723,Young,Steroid
+P0293,V00724,Senior,Hypertension
+P0293,V00724,Senior,Lisinopril
+P0293,V00724,Senior,Asthma
+P0293,V00724,Senior,Inhaler
+P0293,V00725,Senior,Hypertension
+P0293,V00725,Senior,Lisinopril
+P0293,V00725,Senior,Asthma
+P0293,V00725,Senior,Inhaler
+P0293,V00725,Senior,Allergy
+P0293,V00726,Senior,Hypertension
+P0293,V00726,Senior,Lisinopril
+P0293,V00726,Senior,Asthma
+P0293,V00726,Senior,Inhaler
+P0293,V00726,Senior,Steroid
+P0294,V00727,Adult,Allergy
+P0295,V00728,Senior,Hypertension
+P0295,V00728,Senior,Asthma
+P0295,V00728,Senior,Inhaler
+P0295,V00729,Senior,Hypertension
+P0295,V00729,Senior,Lisinopril
+P0295,V00729,Senior,Asthma
+P0295,V00729,Senior,Inhaler
+P0295,V00730,Senior,Hypertension
+P0295,V00730,Senior,Asthma
+P0295,V00730,Senior,Inhaler
+P0295,V00731,Senior,Hypertension
+P0295,V00731,Senior,Lisinopril
+P0295,V00731,Senior,Asthma
+P0295,V00731,Senior,Inhaler
+P0295,V00731,Senior,Steroid
+P0296,V00732,Senior,Kidney Disease
+P0296,V00733,Senior,Routine Checkup
+P0296,V00734,Senior,Routine Checkup
+P0297,V00735,Senior,Hypertension
+P0297,V00735,Senior,Allergy
+P0297,V00736,Senior,Hypertension
+P0297,V00736,Senior,Lisinopril
+P0297,V00736,Senior,Allergy
+P0298,V00737,Adult,Hypertension
+P0298,V00738,Adult,Hypertension
+P0298,V00738,Adult,Allergy
+P0298,V00739,Adult,Hypertension
+P0298,V00739,Adult,Lisinopril
+P0298,V00739,Adult,Allergy
+P0298,V00740,Adult,Hypertension
+P0298,V00740,Adult,Lisinopril
+P0299,V00741,Adult,Allergy
+P0299,V00742,Adult,Routine Checkup
+P0299,V00743,Adult,Routine Checkup
+P0299,V00744,Adult,Routine Checkup
+P0300,V00745,Adult,Allergy
+P0300,V00746,Adult,Routine Checkup
+P0301,V00747,Adult,Routine Checkup
+P0301,V00748,Adult,Routine Checkup
+P0301,V00749,Adult,Routine Checkup
+P0302,V00750,Adult,Asthma
+P0302,V00750,Adult,Inhaler
+P0302,V00750,Adult,Kidney Disease
+P0302,V00751,Adult,Asthma
+P0302,V00751,Adult,Inhaler
+P0302,V00752,Adult,Asthma
+P0302,V00752,Adult,Inhaler
+P0302,V00753,Adult,Asthma
+P0302,V00753,Adult,Inhaler
+P0303,V00754,Young,Routine Checkup
+P0303,V00755,Young,Kidney Disease
+P0303,V00756,Young,Routine Checkup
+P0303,V00757,Young,Routine Checkup
+P0304,V00758,Senior,Routine Checkup
+P0304,V00759,Senior,Routine Checkup
+P0304,V00760,Senior,Routine Checkup
+P0304,V00761,Senior,Routine Checkup
+P0305,V00762,Senior,Diabetes
+P0305,V00762,Senior,Metformin
+P0305,V00762,Senior,Hypertension
+P0305,V00763,Senior,Diabetes
+P0305,V00763,Senior,Metformin
+P0305,V00763,Senior,Hypertension
+P0305,V00763,Senior,Lisinopril
+P0305,V00763,Senior,Allergy
+P0305,V00764,Senior,Diabetes
+P0305,V00764,Senior,Metformin
+P0305,V00764,Senior,Hypertension
+P0305,V00764,Senior,Lisinopril
+P0305,V00764,Senior,Allergy
+P0305,V00764,Senior,Kidney Disease
+P0305,V00765,Senior,Diabetes
+P0305,V00765,Senior,Metformin
+P0305,V00765,Senior,Hypertension
+P0305,V00765,Senior,Allergy
+P0306,V00766,Adult,Routine Checkup
+P0307,V00767,Adult,Routine Checkup
+P0307,V00768,Adult,Routine Checkup
+P0308,V00769,Young,Routine Checkup
+P0308,V00770,Young,Routine Checkup
+P0308,V00771,Young,Routine Checkup
+P0308,V00772,Young,Routine Checkup
+P0309,V00773,Young,Routine Checkup
+P0309,V00774,Young,Allergy
+P0309,V00775,Young,Routine Checkup
+P0310,V00776,Senior,Routine Checkup
+P0311,V00777,Adult,Diabetes
+P0311,V00777,Adult,Metformin
+P0311,V00778,Adult,Diabetes
+P0311,V00778,Adult,Allergy
+P0312,V00779,Young,Diabetes
+P0312,V00779,Young,Hypertension
+P0312,V00779,Young,Lisinopril
+P0312,V00780,Young,Diabetes
+P0312,V00780,Young,Metformin
+P0312,V00780,Young,Hypertension
+P0312,V00780,Young,Lisinopril
+P0313,V00781,Senior,Allergy
+P0314,V00782,Adult,Allergy
+P0314,V00783,Adult,Routine Checkup
+P0314,V00784,Adult,Routine Checkup
+P0314,V00785,Adult,Routine Checkup
+P0315,V00786,Young,Diabetes
+P0315,V00786,Young,Metformin
+P0315,V00786,Young,Hypertension
+P0315,V00787,Young,Diabetes
+P0315,V00787,Young,Metformin
+P0315,V00787,Young,Hypertension
+P0315,V00787,Young,Lisinopril
+P0315,V00788,Young,Diabetes
+P0315,V00788,Young,Hypertension
+P0315,V00788,Young,Lisinopril
+P0315,V00789,Young,Diabetes
+P0315,V00789,Young,Hypertension
+P0316,V00790,Senior,Diabetes
+P0316,V00790,Senior,Metformin
+P0316,V00790,Senior,Hypertension
+P0316,V00790,Senior,Lisinopril
+P0317,V00791,Young,Asthma
+P0317,V00791,Young,Inhaler
+P0318,V00792,Adult,Routine Checkup
+P0318,V00793,Adult,Routine Checkup
+P0318,V00794,Adult,Routine Checkup
+P0318,V00795,Adult,Routine Checkup
+P0319,V00796,Adult,Hypertension
+P0319,V00796,Adult,Lisinopril
+P0319,V00797,Adult,Hypertension
+P0319,V00797,Adult,Allergy
+P0319,V00798,Adult,Hypertension
+P0319,V00798,Adult,Lisinopril
+P0320,V00799,Young,Allergy
+P0320,V00800,Young,Routine Checkup
+P0321,V00801,Senior,Hypertension
+P0321,V00801,Senior,Lisinopril
+P0321,V00801,Senior,Allergy
+P0321,V00802,Senior,Hypertension
+P0321,V00802,Senior,Allergy
+P0321,V00803,Senior,Hypertension
+P0321,V00803,Senior,Lisinopril
+P0321,V00804,Senior,Hypertension
+P0321,V00804,Senior,Lisinopril
+P0322,V00805,Senior,Diabetes
+P0322,V00805,Senior,Metformin
+P0322,V00805,Senior,Hypertension
+P0322,V00805,Senior,Lisinopril
+P0323,V00806,Senior,Diabetes
+P0323,V00806,Senior,Metformin
+P0323,V00806,Senior,Hypertension
+P0323,V00806,Senior,Lisinopril
+P0323,V00806,Senior,Asthma
+P0323,V00806,Senior,Inhaler
+P0323,V00806,Senior,Allergy
+P0323,V00807,Senior,Diabetes
+P0323,V00807,Senior,Metformin
+P0323,V00807,Senior,Hypertension
+P0323,V00807,Senior,Lisinopril
+P0323,V00807,Senior,Asthma
+P0323,V00807,Senior,Inhaler
+P0324,V00808,Senior,Heart Disease
+P0324,V00808,Senior,Statin
+P0324,V00808,Senior,Beta Blocker
+P0325,V00809,Senior,Routine Checkup
+P0325,V00810,Senior,Routine Checkup
+P0325,V00811,Senior,Allergy
+P0325,V00812,Senior,Routine Checkup
+P0326,V00813,Adult,Allergy
+P0326,V00814,Adult,Routine Checkup
+P0327,V00815,Young,Routine Checkup
+P0327,V00816,Young,Routine Checkup
+P0327,V00817,Young,Routine Checkup
+P0327,V00818,Young,Allergy
+P0328,V00819,Adult,Allergy
+P0328,V00820,Adult,Allergy
+P0328,V00821,Adult,Routine Checkup
+P0329,V00822,Young,Hypertension
+P0329,V00822,Young,Lisinopril
+P0329,V00823,Young,Hypertension
+P0329,V00823,Young,Lisinopril
+P0329,V00824,Young,Hypertension
+P0330,V00825,Senior,Heart Disease
+P0330,V00825,Senior,Statin
+P0330,V00825,Senior,Beta Blocker
+P0331,V00826,Adult,Diabetes
+P0331,V00826,Adult,Asthma
+P0331,V00826,Adult,Inhaler
+P0331,V00826,Adult,Allergy
+P0331,V00827,Adult,Diabetes
+P0331,V00827,Adult,Metformin
+P0331,V00827,Adult,Asthma
+P0331,V00827,Adult,Inhaler
+P0331,V00828,Adult,Diabetes
+P0331,V00828,Adult,Metformin
+P0331,V00828,Adult,Asthma
+P0331,V00828,Adult,Inhaler
+P0331,V00828,Adult,Steroid
+P0331,V00828,Adult,Allergy
+P0331,V00829,Adult,Diabetes
+P0331,V00829,Adult,Metformin
+P0331,V00829,Adult,Asthma
+P0331,V00829,Adult,Inhaler
+P0331,V00829,Adult,Steroid
+P0332,V00830,Senior,Routine Checkup
+P0332,V00831,Senior,Routine Checkup
+P0332,V00832,Senior,Routine Checkup
+P0332,V00833,Senior,Routine Checkup
+P0333,V00834,Senior,Allergy
+P0333,V00835,Senior,Routine Checkup
+P0333,V00836,Senior,Routine Checkup
+P0334,V00837,Young,Asthma
+P0334,V00837,Young,Inhaler
+P0334,V00838,Young,Asthma
+P0334,V00838,Young,Inhaler
+P0334,V00838,Young,Steroid
+P0334,V00839,Young,Asthma
+P0334,V00839,Young,Inhaler
+P0334,V00839,Young,Steroid
+P0334,V00840,Young,Asthma
+P0334,V00840,Young,Inhaler
+P0335,V00841,Adult,Asthma
+P0335,V00841,Adult,Inhaler
+P0335,V00841,Adult,Steroid
+P0335,V00841,Adult,Allergy
+P0335,V00842,Adult,Asthma
+P0335,V00842,Adult,Inhaler
+P0335,V00842,Adult,Allergy
+P0335,V00843,Adult,Asthma
+P0335,V00843,Adult,Inhaler
+P0335,V00844,Adult,Asthma
+P0335,V00844,Adult,Inhaler
+P0335,V00844,Adult,Steroid
+P0336,V00845,Senior,Asthma
+P0336,V00845,Senior,Inhaler
+P0336,V00845,Senior,Steroid
+P0336,V00846,Senior,Asthma
+P0336,V00846,Senior,Inhaler
+P0336,V00846,Senior,Steroid
+P0336,V00846,Senior,Allergy
+P0336,V00847,Senior,Asthma
+P0336,V00847,Senior,Inhaler
+P0336,V00847,Senior,Steroid
+P0336,V00848,Senior,Asthma
+P0336,V00848,Senior,Inhaler
+P0337,V00849,Adult,Hypertension
+P0337,V00849,Adult,Lisinopril
+P0337,V00850,Adult,Hypertension
+P0338,V00851,Senior,Routine Checkup
+P0338,V00852,Senior,Routine Checkup
+P0339,V00853,Young,Routine Checkup
+P0340,V00854,Senior,Routine Checkup
+P0341,V00855,Senior,Heart Disease
+P0341,V00855,Senior,Statin
+P0341,V00855,Senior,Beta Blocker
+P0341,V00856,Senior,Heart Disease
+P0341,V00856,Senior,Statin
+P0341,V00857,Senior,Heart Disease
+P0341,V00857,Senior,Statin
+P0341,V00857,Senior,Beta Blocker
+P0341,V00857,Senior,Allergy
+P0342,V00858,Adult,Hypertension
+P0342,V00858,Adult,Asthma
+P0342,V00858,Adult,Inhaler
+P0343,V00859,Adult,Hypertension
+P0343,V00859,Adult,Lisinopril
+P0343,V00859,Adult,Allergy
+P0344,V00860,Adult,Routine Checkup
+P0344,V00861,Adult,Allergy
+P0345,V00862,Senior,Hypertension
+P0345,V00863,Senior,Hypertension
+P0345,V00863,Senior,Lisinopril
+P0345,V00864,Senior,Hypertension
+P0345,V00864,Senior,Lisinopril
+P0345,V00864,Senior,Allergy
+P0345,V00865,Senior,Hypertension
+P0346,V00866,Young,Routine Checkup
+P0346,V00867,Young,Routine Checkup
+P0347,V00868,Senior,Heart Disease
+P0347,V00868,Senior,Statin
+P0347,V00868,Senior,Beta Blocker
+P0347,V00869,Senior,Heart Disease
+P0347,V00869,Senior,Statin
+P0347,V00869,Senior,Beta Blocker
+P0347,V00870,Senior,Heart Disease
+P0347,V00870,Senior,Statin
+P0347,V00870,Senior,Beta Blocker
+P0347,V00870,Senior,Allergy
+P0347,V00871,Senior,Heart Disease
+P0347,V00871,Senior,Statin
+P0348,V00872,Senior,Diabetes
+P0348,V00872,Senior,Metformin
+P0348,V00872,Senior,Hypertension
+P0348,V00872,Senior,Lisinopril
+P0348,V00872,Senior,Heart Disease
+P0348,V00872,Senior,Statin
+P0348,V00872,Senior,Beta Blocker
+P0348,V00873,Senior,Diabetes
+P0348,V00873,Senior,Metformin
+P0348,V00873,Senior,Hypertension
+P0348,V00873,Senior,Heart Disease
+P0348,V00873,Senior,Statin
+P0348,V00873,Senior,Beta Blocker
+P0349,V00874,Young,Heart Disease
+P0349,V00874,Young,Statin
+P0349,V00874,Young,Beta Blocker
+P0350,V00875,Young,Hypertension
+P0350,V00875,Young,Allergy
+P0350,V00876,Young,Hypertension
+P0350,V00876,Young,Lisinopril
+P0351,V00877,Senior,Diabetes
+P0351,V00877,Senior,Metformin
+P0351,V00877,Senior,Hypertension
+P0351,V00877,Senior,Lisinopril
+P0351,V00878,Senior,Diabetes
+P0351,V00878,Senior,Metformin
+P0351,V00878,Senior,Hypertension
+P0351,V00879,Senior,Diabetes
+P0351,V00879,Senior,Metformin
+P0351,V00879,Senior,Hypertension
+P0351,V00879,Senior,Lisinopril
+P0352,V00880,Adult,Routine Checkup
+P0352,V00881,Adult,Allergy
+P0352,V00882,Adult,Allergy
+P0352,V00883,Adult,Routine Checkup
+P0353,V00884,Senior,Diabetes
+P0353,V00884,Senior,Metformin
+P0353,V00884,Senior,Hypertension
+P0354,V00885,Senior,Asthma
+P0354,V00885,Senior,Inhaler
+P0354,V00885,Senior,Allergy
+P0355,V00886,Adult,Kidney Disease
+P0355,V00887,Adult,Allergy
+P0355,V00888,Adult,Allergy
+P0356,V00889,Adult,Heart Disease
+P0356,V00889,Adult,Statin
+P0356,V00889,Adult,Beta Blocker
+P0356,V00890,Adult,Heart Disease
+P0356,V00890,Adult,Statin
+P0356,V00890,Adult,Beta Blocker
+P0356,V00891,Adult,Heart Disease
+P0356,V00891,Adult,Statin
+P0357,V00892,Senior,Heart Disease
+P0357,V00892,Senior,Statin
+P0357,V00892,Senior,Beta Blocker
+P0357,V00893,Senior,Heart Disease
+P0357,V00893,Senior,Statin
+P0358,V00894,Senior,Heart Disease
+P0358,V00894,Senior,Statin
+P0358,V00894,Senior,Beta Blocker
+P0358,V00895,Senior,Heart Disease
+P0358,V00895,Senior,Statin
+P0358,V00895,Senior,Beta Blocker
+P0358,V00895,Senior,Allergy
+P0358,V00896,Senior,Heart Disease
+P0358,V00896,Senior,Statin
+P0358,V00896,Senior,Beta Blocker
+P0359,V00897,Adult,Hypertension
+P0359,V00897,Adult,Lisinopril
+P0359,V00897,Adult,Heart Disease
+P0359,V00897,Adult,Statin
+P0359,V00897,Adult,Beta Blocker
+P0360,V00898,Senior,Heart Disease
+P0360,V00898,Senior,Statin
+P0360,V00898,Senior,Beta Blocker
+P0360,V00899,Senior,Heart Disease
+P0360,V00899,Senior,Statin
+P0360,V00899,Senior,Beta Blocker
+P0360,V00900,Senior,Heart Disease
+P0360,V00900,Senior,Statin
+P0360,V00900,Senior,Allergy
+P0361,V00901,Young,Kidney Disease
+P0361,V00902,Young,Routine Checkup
+P0362,V00903,Young,Routine Checkup
+P0362,V00904,Young,Routine Checkup
+P0363,V00905,Senior,Hypertension
+P0363,V00905,Senior,Asthma
+P0363,V00905,Senior,Inhaler
+P0363,V00905,Senior,Steroid
+P0364,V00906,Senior,Routine Checkup
+P0364,V00907,Senior,Routine Checkup
+P0364,V00908,Senior,Routine Checkup
+P0365,V00909,Young,Routine Checkup
+P0365,V00910,Young,Routine Checkup
+P0366,V00911,Young,Diabetes
+P0366,V00911,Young,Allergy
+P0366,V00912,Young,Diabetes
+P0366,V00912,Young,Metformin
+P0366,V00913,Young,Diabetes
+P0366,V00914,Young,Diabetes
+P0367,V00915,Senior,Allergy
+P0367,V00916,Senior,Routine Checkup
+P0367,V00917,Senior,Routine Checkup
+P0368,V00918,Senior,Hypertension
+P0368,V00918,Senior,Lisinopril
+P0368,V00919,Senior,Hypertension
+P0368,V00920,Senior,Hypertension
+P0368,V00920,Senior,Lisinopril
+P0368,V00921,Senior,Hypertension
+P0369,V00922,Senior,Allergy
+P0369,V00923,Senior,Allergy
+P0369,V00923,Senior,Kidney Disease
+P0369,V00924,Senior,Routine Checkup
+P0370,V00925,Young,Hypertension
+P0371,V00926,Young,Allergy
+P0371,V00926,Young,Kidney Disease
+P0371,V00927,Young,Routine Checkup
+P0371,V00928,Young,Routine Checkup
+P0372,V00929,Senior,Heart Disease
+P0372,V00929,Senior,Statin
+P0372,V00929,Senior,Beta Blocker
+P0372,V00930,Senior,Heart Disease
+P0372,V00930,Senior,Statin
+P0372,V00930,Senior,Beta Blocker
+P0373,V00931,Young,Hypertension
+P0373,V00931,Young,Lisinopril
+P0374,V00932,Senior,Diabetes
+P0374,V00932,Senior,Metformin
+P0374,V00932,Senior,Hypertension
+P0374,V00933,Senior,Diabetes
+P0374,V00933,Senior,Metformin
+P0374,V00933,Senior,Hypertension
+P0374,V00933,Senior,Lisinopril
+P0374,V00933,Senior,Allergy
+P0374,V00934,Senior,Diabetes
+P0374,V00934,Senior,Metformin
+P0374,V00934,Senior,Hypertension
+P0375,V00935,Senior,Diabetes
+P0375,V00935,Senior,Metformin
+P0375,V00935,Senior,Hypertension
+P0375,V00935,Senior,Heart Disease
+P0375,V00935,Senior,Statin
+P0375,V00936,Senior,Diabetes
+P0375,V00936,Senior,Hypertension
+P0375,V00936,Senior,Lisinopril
+P0375,V00936,Senior,Heart Disease
+P0375,V00936,Senior,Statin
+P0375,V00936,Senior,Beta Blocker
+P0375,V00937,Senior,Diabetes
+P0375,V00937,Senior,Metformin
+P0375,V00937,Senior,Hypertension
+P0375,V00937,Senior,Lisinopril
+P0375,V00937,Senior,Heart Disease
+P0375,V00937,Senior,Statin
+P0375,V00937,Senior,Beta Blocker
+P0376,V00938,Adult,Routine Checkup
+P0376,V00939,Adult,Routine Checkup
+P0377,V00940,Adult,Routine Checkup
+P0377,V00941,Adult,Kidney Disease
+P0378,V00942,Young,Routine Checkup
+P0378,V00943,Young,Routine Checkup
+P0378,V00944,Young,Allergy
+P0378,V00945,Young,Routine Checkup
+P0379,V00946,Adult,Routine Checkup
+P0379,V00947,Adult,Routine Checkup
+P0380,V00948,Young,Diabetes
+P0380,V00948,Young,Metformin
+P0380,V00948,Young,Hypertension
+P0380,V00948,Young,Lisinopril
+P0380,V00949,Young,Diabetes
+P0380,V00949,Young,Hypertension
+P0380,V00949,Young,Lisinopril
+P0381,V00950,Adult,Hypertension
+P0381,V00950,Adult,Allergy
+P0381,V00951,Adult,Hypertension
+P0381,V00952,Adult,Hypertension
+P0382,V00953,Young,Diabetes
+P0382,V00953,Young,Metformin
+P0382,V00953,Young,Hypertension
+P0382,V00953,Young,Lisinopril
+P0382,V00954,Young,Diabetes
+P0382,V00954,Young,Hypertension
+P0383,V00955,Young,Routine Checkup
+P0383,V00956,Young,Routine Checkup
+P0383,V00957,Young,Kidney Disease
+P0383,V00958,Young,Allergy
+P0383,V00958,Young,Kidney Disease
+P0384,V00959,Senior,Routine Checkup
+P0385,V00960,Young,Diabetes
+P0385,V00960,Young,Hypertension
+P0385,V00961,Young,Diabetes
+P0385,V00961,Young,Metformin
+P0385,V00961,Young,Hypertension
+P0385,V00961,Young,Allergy
+P0385,V00962,Young,Diabetes
+P0385,V00962,Young,Metformin
+P0385,V00962,Young,Hypertension
+P0386,V00963,Adult,Routine Checkup
+P0386,V00964,Adult,Routine Checkup
+P0386,V00965,Adult,Routine Checkup
+P0386,V00966,Adult,Routine Checkup
+P0387,V00967,Senior,Hypertension
+P0387,V00967,Senior,Lisinopril
+P0387,V00967,Senior,Asthma
+P0387,V00967,Senior,Inhaler
+P0387,V00967,Senior,Steroid
+P0387,V00967,Senior,Allergy
+P0387,V00968,Senior,Hypertension
+P0387,V00968,Senior,Lisinopril
+P0387,V00968,Senior,Asthma
+P0387,V00968,Senior,Inhaler
+P0387,V00968,Senior,Steroid
+P0387,V00969,Senior,Hypertension
+P0387,V00969,Senior,Asthma
+P0387,V00969,Senior,Inhaler
+P0388,V00970,Senior,Heart Disease
+P0388,V00970,Senior,Statin
+P0388,V00970,Senior,Beta Blocker
+P0388,V00971,Senior,Heart Disease
+P0388,V00971,Senior,Statin
+P0388,V00971,Senior,Beta Blocker
+P0388,V00972,Senior,Heart Disease
+P0388,V00972,Senior,Statin
+P0388,V00972,Senior,Beta Blocker
+P0389,V00973,Young,Hypertension
+P0390,V00974,Adult,Routine Checkup
+P0390,V00975,Adult,Allergy
+P0390,V00976,Adult,Routine Checkup
+P0390,V00977,Adult,Routine Checkup
+P0391,V00978,Adult,Allergy
+P0391,V00979,Adult,Routine Checkup
+P0391,V00980,Adult,Routine Checkup
+P0391,V00981,Adult,Routine Checkup
+P0392,V00982,Adult,Hypertension
+P0392,V00982,Adult,Lisinopril
+P0392,V00982,Adult,Allergy
+P0392,V00983,Adult,Hypertension
+P0392,V00983,Adult,Lisinopril
+P0393,V00984,Adult,Routine Checkup
+P0393,V00985,Adult,Allergy
+P0394,V00986,Adult,Routine Checkup
+P0395,V00987,Adult,Routine Checkup
+P0395,V00988,Adult,Allergy
+P0395,V00989,Adult,Allergy
+P0395,V00990,Adult,Routine Checkup
+P0396,V00991,Adult,Routine Checkup
+P0397,V00992,Senior,Diabetes
+P0397,V00992,Senior,Metformin
+P0397,V00993,Senior,Diabetes
+P0397,V00993,Senior,Metformin
+P0397,V00994,Senior,Diabetes
+P0397,V00994,Senior,Allergy
+P0397,V00995,Senior,Diabetes
+P0397,V00995,Senior,Metformin
+P0398,V00996,Senior,Heart Disease
+P0398,V00996,Senior,Statin
+P0398,V00996,Senior,Beta Blocker
+P0399,V00997,Senior,Heart Disease
+P0399,V00997,Senior,Statin
+P0399,V00997,Senior,Beta Blocker
+P0399,V00998,Senior,Heart Disease
+P0399,V00998,Senior,Statin
+P0399,V00998,Senior,Beta Blocker
+P0399,V00999,Senior,Heart Disease
+P0399,V00999,Senior,Statin
+P0399,V00999,Senior,Beta Blocker
+P0400,V01000,Senior,Routine Checkup
+P0400,V01001,Senior,Routine Checkup
+P0401,V01002,Senior,Diabetes
+P0401,V01002,Senior,Hypertension
+P0401,V01002,Senior,Allergy
+P0401,V01003,Senior,Diabetes
+P0401,V01003,Senior,Hypertension
+P0401,V01004,Senior,Diabetes
+P0401,V01004,Senior,Hypertension
+P0401,V01004,Senior,Lisinopril
+P0401,V01004,Senior,Allergy
+P0401,V01005,Senior,Diabetes
+P0401,V01005,Senior,Metformin
+P0401,V01005,Senior,Hypertension
+P0401,V01005,Senior,Lisinopril
+P0402,V01006,Young,Diabetes
+P0402,V01006,Young,Metformin
+P0402,V01006,Young,Hypertension
+P0403,V01007,Senior,Diabetes
+P0403,V01007,Senior,Metformin
+P0403,V01007,Senior,Hypertension
+P0403,V01007,Senior,Heart Disease
+P0403,V01007,Senior,Statin
+P0403,V01007,Senior,Beta Blocker
+P0403,V01008,Senior,Diabetes
+P0403,V01008,Senior,Hypertension
+P0403,V01008,Senior,Lisinopril
+P0403,V01008,Senior,Heart Disease
+P0403,V01008,Senior,Statin
+P0403,V01009,Senior,Diabetes
+P0403,V01009,Senior,Metformin
+P0403,V01009,Senior,Hypertension
+P0403,V01009,Senior,Lisinopril
+P0403,V01009,Senior,Heart Disease
+P0403,V01009,Senior,Statin
+P0403,V01009,Senior,Beta Blocker
+P0403,V01010,Senior,Diabetes
+P0403,V01010,Senior,Metformin
+P0403,V01010,Senior,Hypertension
+P0403,V01010,Senior,Lisinopril
+P0403,V01010,Senior,Heart Disease
+P0403,V01010,Senior,Statin
+P0403,V01010,Senior,Beta Blocker
+P0404,V01011,Young,Routine Checkup
+P0405,V01012,Senior,Routine Checkup
+P0405,V01013,Senior,Routine Checkup
+P0406,V01014,Senior,Diabetes
+P0406,V01014,Senior,Metformin
+P0406,V01014,Senior,Hypertension
+P0406,V01015,Senior,Diabetes
+P0406,V01015,Senior,Metformin
+P0406,V01015,Senior,Hypertension
+P0406,V01016,Senior,Diabetes
+P0406,V01016,Senior,Metformin
+P0406,V01016,Senior,Hypertension
+P0406,V01016,Senior,Lisinopril
+P0406,V01016,Senior,Allergy
+P0406,V01017,Senior,Diabetes
+P0406,V01017,Senior,Metformin
+P0406,V01017,Senior,Hypertension
+P0406,V01017,Senior,Lisinopril
+P0407,V01018,Adult,Routine Checkup
+P0407,V01019,Adult,Routine Checkup
+P0407,V01020,Adult,Routine Checkup
+P0408,V01021,Adult,Asthma
+P0408,V01021,Adult,Inhaler
+P0408,V01021,Adult,Steroid
+P0408,V01022,Adult,Asthma
+P0408,V01022,Adult,Inhaler
+P0408,V01022,Adult,Steroid
+P0408,V01023,Adult,Asthma
+P0408,V01023,Adult,Inhaler
+P0408,V01023,Adult,Allergy
+P0409,V01024,Senior,Diabetes
+P0409,V01024,Senior,Metformin
+P0409,V01025,Senior,Diabetes
+P0409,V01025,Senior,Metformin
+P0409,V01026,Senior,Diabetes
+P0409,V01026,Senior,Metformin
+P0410,V01027,Adult,Allergy
+P0411,V01028,Senior,Diabetes
+P0411,V01028,Senior,Hypertension
+P0411,V01028,Senior,Lisinopril
+P0411,V01028,Senior,Asthma
+P0411,V01028,Senior,Inhaler
+P0411,V01029,Senior,Diabetes
+P0411,V01029,Senior,Metformin
+P0411,V01029,Senior,Hypertension
+P0411,V01029,Senior,Asthma
+P0411,V01029,Senior,Inhaler
+P0411,V01029,Senior,Steroid
+P0411,V01029,Senior,Allergy
+P0412,V01030,Senior,Routine Checkup
+P0412,V01031,Senior,Allergy
+P0413,V01032,Senior,Routine Checkup
+P0413,V01033,Senior,Routine Checkup
+P0413,V01034,Senior,Routine Checkup
+P0413,V01035,Senior,Routine Checkup
+P0414,V01036,Adult,Hypertension
+P0414,V01037,Adult,Hypertension
+P0414,V01037,Adult,Lisinopril
+P0415,V01038,Senior,Diabetes
+P0415,V01038,Senior,Metformin
+P0415,V01038,Senior,Hypertension
+P0415,V01039,Senior,Diabetes
+P0415,V01039,Senior,Hypertension
+P0415,V01039,Senior,Lisinopril
+P0415,V01040,Senior,Diabetes
+P0415,V01040,Senior,Metformin
+P0415,V01040,Senior,Hypertension
+P0415,V01040,Senior,Lisinopril
+P0415,V01041,Senior,Diabetes
+P0415,V01041,Senior,Hypertension
+P0416,V01042,Adult,Routine Checkup
+P0416,V01043,Adult,Routine Checkup
+P0417,V01044,Adult,Asthma
+P0417,V01044,Adult,Inhaler
+P0417,V01044,Adult,Steroid
+P0418,V01045,Young,Allergy
+P0419,V01046,Senior,Heart Disease
+P0419,V01046,Senior,Statin
+P0419,V01046,Senior,Beta Blocker
+P0420,V01047,Adult,Hypertension
+P0420,V01047,Adult,Lisinopril
+P0420,V01047,Adult,Allergy
+P0420,V01048,Adult,Hypertension
+P0420,V01049,Adult,Hypertension
+P0420,V01050,Adult,Hypertension
+P0420,V01050,Adult,Lisinopril
+P0421,V01051,Senior,Heart Disease
+P0421,V01051,Senior,Statin
+P0421,V01051,Senior,Beta Blocker
+P0421,V01052,Senior,Heart Disease
+P0421,V01052,Senior,Statin
+P0421,V01052,Senior,Beta Blocker
+P0421,V01053,Senior,Heart Disease
+P0421,V01053,Senior,Statin
+P0421,V01053,Senior,Beta Blocker
+P0422,V01054,Adult,Routine Checkup
+P0423,V01055,Young,Routine Checkup
+P0423,V01056,Young,Routine Checkup
+P0423,V01057,Young,Routine Checkup
+P0423,V01058,Young,Allergy
+P0424,V01059,Senior,Heart Disease
+P0424,V01059,Senior,Statin
+P0425,V01060,Senior,Diabetes
+P0425,V01060,Senior,Metformin
+P0425,V01060,Senior,Hypertension
+P0425,V01060,Senior,Lisinopril
+P0425,V01060,Senior,Allergy
+P0425,V01061,Senior,Diabetes
+P0425,V01061,Senior,Metformin
+P0425,V01061,Senior,Hypertension
+P0425,V01061,Senior,Lisinopril
+P0426,V01062,Senior,Routine Checkup
+P0426,V01063,Senior,Routine Checkup
+P0426,V01064,Senior,Routine Checkup
+P0426,V01065,Senior,Allergy
+P0427,V01066,Adult,Routine Checkup
+P0428,V01067,Senior,Diabetes
+P0428,V01067,Senior,Hypertension
+P0428,V01067,Senior,Lisinopril
+P0429,V01068,Adult,Routine Checkup
+P0429,V01069,Adult,Routine Checkup
+P0429,V01070,Adult,Routine Checkup
+P0429,V01071,Adult,Routine Checkup
+P0430,V01072,Adult,Routine Checkup
+P0431,V01073,Adult,Routine Checkup
+P0431,V01074,Adult,Routine Checkup
+P0431,V01075,Adult,Routine Checkup
+P0432,V01076,Young,Routine Checkup
+P0432,V01077,Young,Allergy
+P0432,V01077,Young,Kidney Disease
+P0432,V01078,Young,Routine Checkup
+P0433,V01079,Young,Routine Checkup
+P0434,V01080,Senior,Heart Disease
+P0434,V01080,Senior,Statin
+P0434,V01080,Senior,Beta Blocker
+P0434,V01080,Senior,Kidney Disease
+P0435,V01081,Adult,Diabetes
+P0435,V01081,Adult,Metformin
+P0435,V01081,Adult,Hypertension
+P0435,V01082,Adult,Diabetes
+P0435,V01082,Adult,Metformin
+P0435,V01082,Adult,Hypertension
+P0435,V01082,Adult,Lisinopril
+P0436,V01083,Senior,Diabetes
+P0436,V01083,Senior,Metformin
+P0436,V01083,Senior,Hypertension
+P0436,V01083,Senior,Lisinopril
+P0436,V01083,Senior,Heart Disease
+P0436,V01083,Senior,Statin
+P0436,V01083,Senior,Beta Blocker
+P0436,V01084,Senior,Diabetes
+P0436,V01084,Senior,Metformin
+P0436,V01084,Senior,Hypertension
+P0436,V01084,Senior,Heart Disease
+P0436,V01084,Senior,Statin
+P0436,V01085,Senior,Diabetes
+P0436,V01085,Senior,Metformin
+P0436,V01085,Senior,Hypertension
+P0436,V01085,Senior,Heart Disease
+P0436,V01085,Senior,Statin
+P0436,V01085,Senior,Beta Blocker
+P0437,V01086,Senior,Hypertension
+P0437,V01086,Senior,Asthma
+P0437,V01086,Senior,Inhaler
+P0437,V01087,Senior,Hypertension
+P0437,V01087,Senior,Lisinopril
+P0437,V01087,Senior,Asthma
+P0437,V01087,Senior,Inhaler
+P0437,V01088,Senior,Hypertension
+P0437,V01088,Senior,Asthma
+P0437,V01088,Senior,Inhaler
+P0438,V01089,Senior,Routine Checkup
+P0439,V01090,Adult,Routine Checkup
+P0440,V01091,Adult,Routine Checkup
+P0440,V01092,Adult,Routine Checkup
+P0441,V01093,Senior,Diabetes
+P0441,V01093,Senior,Allergy
+P0441,V01094,Senior,Diabetes
+P0441,V01094,Senior,Metformin
+P0441,V01095,Senior,Diabetes
+P0441,V01095,Senior,Metformin
+P0442,V01096,Adult,Asthma
+P0442,V01096,Adult,Inhaler
+P0442,V01097,Adult,Asthma
+P0442,V01097,Adult,Inhaler
+P0442,V01097,Adult,Steroid
+P0442,V01097,Adult,Allergy
+P0442,V01098,Adult,Asthma
+P0442,V01098,Adult,Inhaler
+P0442,V01098,Adult,Allergy
+P0442,V01099,Adult,Asthma
+P0442,V01099,Adult,Inhaler
+P0443,V01100,Adult,Routine Checkup
+P0443,V01101,Adult,Routine Checkup
+P0443,V01102,Adult,Routine Checkup
+P0444,V01103,Senior,Allergy
+P0444,V01104,Senior,Routine Checkup
+P0444,V01105,Senior,Allergy
+P0445,V01106,Adult,Routine Checkup
+P0445,V01107,Adult,Allergy
+P0445,V01108,Adult,Routine Checkup
+P0446,V01109,Adult,Routine Checkup
+P0447,V01110,Senior,Diabetes
+P0447,V01110,Senior,Metformin
+P0447,V01110,Senior,Hypertension
+P0447,V01111,Senior,Diabetes
+P0447,V01111,Senior,Metformin
+P0447,V01111,Senior,Hypertension
+P0448,V01112,Adult,Routine Checkup
+P0448,V01113,Adult,Routine Checkup
+P0448,V01114,Adult,Routine Checkup
+P0448,V01115,Adult,Allergy
+P0449,V01116,Senior,Routine Checkup
+P0449,V01117,Senior,Routine Checkup
+P0449,V01118,Senior,Routine Checkup
+P0450,V01119,Senior,Diabetes
+P0450,V01119,Senior,Hypertension
+P0450,V01119,Senior,Asthma
+P0450,V01119,Senior,Inhaler
+P0450,V01119,Senior,Steroid
+P0450,V01120,Senior,Diabetes
+P0450,V01120,Senior,Hypertension
+P0450,V01120,Senior,Lisinopril
+P0450,V01120,Senior,Asthma
+P0450,V01120,Senior,Inhaler
+P0450,V01120,Senior,Allergy
+P0450,V01121,Senior,Diabetes
+P0450,V01121,Senior,Hypertension
+P0450,V01121,Senior,Lisinopril
+P0450,V01121,Senior,Asthma
+P0450,V01121,Senior,Inhaler
+P0450,V01122,Senior,Diabetes
+P0450,V01122,Senior,Metformin
+P0450,V01122,Senior,Hypertension
+P0450,V01122,Senior,Asthma
+P0450,V01122,Senior,Inhaler
+P0450,V01122,Senior,Allergy
+P0451,V01123,Young,Hypertension
+P0451,V01124,Young,Hypertension
+P0451,V01125,Young,Hypertension
+P0451,V01125,Young,Lisinopril
+P0451,V01125,Young,Kidney Disease
+P0451,V01126,Young,Hypertension
+P0452,V01127,Senior,Routine Checkup
+P0452,V01128,Senior,Routine Checkup
+P0452,V01129,Senior,Routine Checkup
+P0452,V01130,Senior,Routine Checkup
+P0453,V01131,Senior,Diabetes
+P0453,V01131,Senior,Metformin
+P0453,V01131,Senior,Hypertension
+P0453,V01131,Senior,Lisinopril
+P0453,V01132,Senior,Diabetes
+P0453,V01132,Senior,Hypertension
+P0454,V01133,Adult,Routine Checkup
+P0454,V01134,Adult,Routine Checkup
+P0454,V01135,Adult,Routine Checkup
+P0454,V01136,Adult,Allergy
+P0455,V01137,Young,Allergy
+P0456,V01138,Senior,Routine Checkup
+P0456,V01139,Senior,Routine Checkup
+P0457,V01140,Adult,Diabetes
+P0457,V01140,Adult,Asthma
+P0457,V01140,Adult,Inhaler
+P0457,V01140,Adult,Steroid
+P0457,V01141,Adult,Diabetes
+P0457,V01141,Adult,Metformin
+P0457,V01141,Adult,Asthma
+P0457,V01141,Adult,Inhaler
+P0457,V01141,Adult,Steroid
+P0457,V01142,Adult,Diabetes
+P0457,V01142,Adult,Metformin
+P0457,V01142,Adult,Asthma
+P0457,V01142,Adult,Inhaler
+P0458,V01143,Senior,Diabetes
+P0458,V01143,Senior,Metformin
+P0458,V01143,Senior,Hypertension
+P0458,V01143,Senior,Lisinopril
+P0458,V01144,Senior,Diabetes
+P0458,V01144,Senior,Hypertension
+P0458,V01144,Senior,Lisinopril
+P0459,V01145,Young,Hypertension
+P0459,V01145,Young,Lisinopril
+P0459,V01145,Young,Allergy
+P0460,V01146,Adult,Asthma
+P0460,V01146,Adult,Inhaler
+P0460,V01147,Adult,Asthma
+P0460,V01147,Adult,Inhaler
+P0460,V01147,Adult,Steroid
+P0460,V01147,Adult,Allergy
+P0460,V01148,Adult,Asthma
+P0460,V01148,Adult,Inhaler
+P0460,V01149,Adult,Asthma
+P0460,V01149,Adult,Inhaler
+P0461,V01150,Adult,Allergy
+P0461,V01150,Adult,Kidney Disease
+P0461,V01151,Adult,Routine Checkup
+P0461,V01152,Adult,Routine Checkup
+P0461,V01153,Adult,Allergy
+P0462,V01154,Senior,Allergy
+P0462,V01155,Senior,Routine Checkup
+P0463,V01156,Senior,Heart Disease
+P0463,V01156,Senior,Statin
+P0463,V01156,Senior,Beta Blocker
+P0463,V01156,Senior,Allergy
+P0463,V01157,Senior,Heart Disease
+P0463,V01157,Senior,Statin
+P0463,V01158,Senior,Heart Disease
+P0463,V01158,Senior,Statin
+P0463,V01158,Senior,Beta Blocker
+P0463,V01159,Senior,Heart Disease
+P0463,V01159,Senior,Statin
+P0464,V01160,Young,Hypertension
+P0464,V01160,Young,Lisinopril
+P0464,V01161,Young,Hypertension
+P0464,V01161,Young,Lisinopril
+P0465,V01162,Young,Asthma
+P0465,V01162,Young,Inhaler
+P0465,V01162,Young,Steroid
+P0465,V01163,Young,Asthma
+P0465,V01163,Young,Inhaler
+P0465,V01163,Young,Allergy
+P0466,V01164,Senior,Diabetes
+P0466,V01164,Senior,Metformin
+P0466,V01164,Senior,Hypertension
+P0466,V01165,Senior,Diabetes
+P0466,V01165,Senior,Metformin
+P0466,V01165,Senior,Hypertension
+P0466,V01165,Senior,Lisinopril
+P0466,V01166,Senior,Diabetes
+P0466,V01166,Senior,Metformin
+P0466,V01166,Senior,Hypertension
+P0466,V01166,Senior,Lisinopril
+P0467,V01167,Adult,Routine Checkup
+P0467,V01168,Adult,Routine Checkup
+P0467,V01169,Adult,Routine Checkup
+P0467,V01170,Adult,Routine Checkup
+P0468,V01171,Adult,Routine Checkup
+P0468,V01172,Adult,Routine Checkup
+P0468,V01173,Adult,Allergy
+P0468,V01174,Adult,Allergy
+P0469,V01175,Young,Allergy
+P0469,V01176,Young,Routine Checkup
+P0469,V01177,Young,Routine Checkup
+P0469,V01178,Young,Routine Checkup
+P0470,V01179,Adult,Diabetes
+P0470,V01179,Adult,Hypertension
+P0470,V01179,Adult,Lisinopril
+P0470,V01179,Adult,Allergy
+P0470,V01180,Adult,Diabetes
+P0470,V01180,Adult,Metformin
+P0470,V01180,Adult,Hypertension
+P0470,V01181,Adult,Diabetes
+P0470,V01181,Adult,Hypertension
+P0470,V01182,Adult,Diabetes
+P0470,V01182,Adult,Hypertension
+P0470,V01182,Adult,Lisinopril
+P0471,V01183,Adult,Hypertension
+P0471,V01183,Adult,Lisinopril
+P0471,V01183,Adult,Heart Disease
+P0471,V01183,Adult,Statin
+P0471,V01183,Adult,Beta Blocker
+P0471,V01183,Adult,Kidney Disease
+P0472,V01184,Young,Routine Checkup
+P0472,V01185,Young,Routine Checkup
+P0473,V01186,Young,Routine Checkup
+P0473,V01187,Young,Routine Checkup
+P0473,V01188,Young,Routine Checkup
+P0474,V01189,Young,Routine Checkup
+P0474,V01190,Young,Routine Checkup
+P0474,V01191,Young,Allergy
+P0475,V01192,Senior,Routine Checkup
+P0475,V01193,Senior,Routine Checkup
+P0476,V01194,Senior,Heart Disease
+P0476,V01194,Senior,Statin
+P0476,V01194,Senior,Beta Blocker
+P0476,V01195,Senior,Heart Disease
+P0476,V01195,Senior,Statin
+P0476,V01195,Senior,Beta Blocker
+P0476,V01196,Senior,Heart Disease
+P0476,V01196,Senior,Statin
+P0476,V01196,Senior,Beta Blocker
+P0477,V01197,Senior,Hypertension
+P0477,V01197,Senior,Lisinopril
+P0477,V01198,Senior,Hypertension
+P0477,V01198,Senior,Lisinopril
+P0477,V01199,Senior,Hypertension
+P0477,V01199,Senior,Lisinopril
+P0478,V01200,Senior,Routine Checkup
+P0478,V01201,Senior,Routine Checkup
+P0479,V01202,Adult,Routine Checkup
+P0479,V01203,Adult,Routine Checkup
+P0479,V01204,Adult,Routine Checkup
+P0479,V01205,Adult,Allergy
+P0480,V01206,Young,Routine Checkup
+P0480,V01207,Young,Routine Checkup
+P0480,V01208,Young,Allergy
+P0481,V01209,Young,Allergy
+P0481,V01210,Young,Routine Checkup
+P0481,V01211,Young,Allergy
+P0482,V01212,Senior,Heart Disease
+P0482,V01212,Senior,Statin
+P0482,V01212,Senior,Beta Blocker
+P0482,V01213,Senior,Heart Disease
+P0482,V01213,Senior,Statin
+P0482,V01213,Senior,Beta Blocker
+P0483,V01214,Young,Routine Checkup
+P0484,V01215,Adult,Routine Checkup
+P0484,V01216,Adult,Routine Checkup
+P0484,V01217,Adult,Kidney Disease
+P0484,V01218,Adult,Routine Checkup
+P0485,V01219,Senior,Diabetes
+P0485,V01219,Senior,Metformin
+P0485,V01219,Senior,Hypertension
+P0485,V01219,Senior,Lisinopril
+P0485,V01219,Senior,Allergy
+P0485,V01220,Senior,Diabetes
+P0485,V01220,Senior,Metformin
+P0485,V01220,Senior,Hypertension
+P0485,V01220,Senior,Lisinopril
+P0485,V01221,Senior,Diabetes
+P0485,V01221,Senior,Metformin
+P0485,V01221,Senior,Hypertension
+P0485,V01221,Senior,Lisinopril
+P0485,V01221,Senior,Allergy
+P0485,V01222,Senior,Diabetes
+P0485,V01222,Senior,Metformin
+P0485,V01222,Senior,Hypertension
+P0486,V01223,Senior,Routine Checkup
+P0486,V01224,Senior,Allergy
+P0487,V01225,Adult,Allergy
+P0488,V01226,Adult,Routine Checkup
+P0489,V01227,Adult,Hypertension
+P0489,V01227,Adult,Lisinopril
+P0489,V01228,Adult,Hypertension
+P0490,V01229,Young,Heart Disease
+P0490,V01229,Young,Statin
+P0490,V01229,Young,Allergy
+P0490,V01230,Young,Heart Disease
+P0490,V01230,Young,Statin
+P0490,V01230,Young,Beta Blocker
+P0491,V01231,Adult,Routine Checkup
+P0491,V01232,Adult,Routine Checkup
+P0492,V01233,Young,Asthma
+P0492,V01233,Young,Inhaler
+P0492,V01233,Young,Allergy
+P0493,V01234,Senior,Routine Checkup
+P0493,V01235,Senior,Routine Checkup
+P0493,V01236,Senior,Routine Checkup
+P0493,V01237,Senior,Routine Checkup
+P0494,V01238,Senior,Hypertension
+P0494,V01238,Senior,Lisinopril
+P0494,V01238,Senior,Asthma
+P0494,V01238,Senior,Inhaler
+P0494,V01238,Senior,Steroid
+P0494,V01239,Senior,Hypertension
+P0494,V01239,Senior,Lisinopril
+P0494,V01239,Senior,Asthma
+P0494,V01239,Senior,Inhaler
+P0494,V01239,Senior,Allergy
+P0494,V01240,Senior,Hypertension
+P0494,V01240,Senior,Lisinopril
+P0494,V01240,Senior,Asthma
+P0494,V01240,Senior,Inhaler
+P0494,V01240,Senior,Steroid
+P0494,V01241,Senior,Hypertension
+P0494,V01241,Senior,Lisinopril
+P0494,V01241,Senior,Asthma
+P0494,V01241,Senior,Inhaler
+P0495,V01242,Senior,Allergy
+P0495,V01243,Senior,Routine Checkup
+P0495,V01244,Senior,Routine Checkup
+P0496,V01245,Adult,Routine Checkup
+P0497,V01246,Adult,Routine Checkup
+P0497,V01247,Adult,Routine Checkup
+P0497,V01248,Adult,Routine Checkup
+P0497,V01249,Adult,Routine Checkup
+P0498,V01250,Young,Routine Checkup
+P0499,V01251,Young,Hypertension
+P0499,V01251,Young,Lisinopril
+P0499,V01252,Young,Hypertension
+P0499,V01252,Young,Lisinopril
+P0499,V01253,Young,Hypertension
+P0499,V01254,Young,Hypertension
+P0499,V01254,Young,Lisinopril
+P0500,V01255,Adult,Diabetes
+P0500,V01255,Adult,Hypertension
+P0500,V01256,Adult,Diabetes
+P0500,V01256,Adult,Metformin
+P0500,V01256,Adult,Hypertension
+P0500,V01256,Adult,Allergy
+P0500,V01257,Adult,Diabetes
+P0500,V01257,Adult,Metformin
+P0500,V01257,Adult,Hypertension
+P0500,V01257,Adult,Lisinopril
+P0500,V01258,Adult,Diabetes
+P0500,V01258,Adult,Metformin
+P0500,V01258,Adult,Hypertension
+P0500,V01258,Adult,Kidney Disease
+P0501,V01259,Young,Hypertension
+P0501,V01260,Young,Hypertension
+P0501,V01260,Young,Lisinopril
+P0502,V01261,Senior,Routine Checkup
+P0502,V01262,Senior,Routine Checkup
+P0503,V01263,Senior,Diabetes
+P0503,V01263,Senior,Hypertension
+P0503,V01263,Senior,Lisinopril
+P0503,V01264,Senior,Diabetes
+P0503,V01264,Senior,Hypertension
+P0504,V01265,Young,Routine Checkup
+P0504,V01266,Young,Allergy
+P0505,V01267,Young,Routine Checkup
+P0505,V01268,Young,Routine Checkup
+P0506,V01269,Senior,Diabetes
+P0506,V01269,Senior,Metformin
+P0506,V01269,Senior,Hypertension
+P0506,V01269,Senior,Lisinopril
+P0506,V01270,Senior,Diabetes
+P0506,V01270,Senior,Hypertension
+P0506,V01270,Senior,Lisinopril
+P0506,V01270,Senior,Kidney Disease
+P0506,V01271,Senior,Diabetes
+P0506,V01271,Senior,Metformin
+P0506,V01271,Senior,Hypertension
+P0506,V01271,Senior,Lisinopril
+P0506,V01272,Senior,Diabetes
+P0506,V01272,Senior,Metformin
+P0506,V01272,Senior,Hypertension
+P0506,V01272,Senior,Allergy
+P0507,V01273,Senior,Diabetes
+P0507,V01273,Senior,Metformin
+P0507,V01273,Senior,Hypertension
+P0507,V01274,Senior,Diabetes
+P0507,V01274,Senior,Hypertension
+P0507,V01274,Senior,Kidney Disease
+P0507,V01275,Senior,Diabetes
+P0507,V01275,Senior,Metformin
+P0507,V01275,Senior,Hypertension
+P0507,V01275,Senior,Lisinopril
+P0508,V01276,Adult,Hypertension
+P0508,V01276,Adult,Lisinopril
+P0508,V01276,Adult,Allergy
+P0508,V01277,Adult,Hypertension
+P0508,V01277,Adult,Lisinopril
+P0508,V01278,Adult,Hypertension
+P0508,V01278,Adult,Allergy
+P0509,V01279,Adult,Routine Checkup
+P0509,V01280,Adult,Routine Checkup
+P0509,V01281,Adult,Routine Checkup
+P0510,V01282,Senior,Routine Checkup
+P0510,V01283,Senior,Routine Checkup
+P0510,V01284,Senior,Routine Checkup
+P0511,V01285,Young,Asthma
+P0511,V01285,Young,Inhaler
+P0511,V01285,Young,Steroid
+P0511,V01286,Young,Asthma
+P0511,V01286,Young,Inhaler
+P0511,V01287,Young,Asthma
+P0511,V01287,Young,Inhaler
+P0511,V01287,Young,Steroid
+P0511,V01288,Young,Asthma
+P0511,V01288,Young,Inhaler
+P0512,V01289,Adult,Hypertension
+P0512,V01289,Adult,Lisinopril
+P0512,V01290,Adult,Hypertension
+P0512,V01291,Adult,Hypertension
+P0513,V01292,Adult,Routine Checkup
+P0513,V01293,Adult,Routine Checkup
+P0513,V01294,Adult,Allergy
+P0514,V01295,Young,Routine Checkup
+P0515,V01296,Senior,Routine Checkup
+P0515,V01297,Senior,Allergy
+P0515,V01298,Senior,Allergy
+P0515,V01298,Senior,Kidney Disease
+P0515,V01299,Senior,Routine Checkup
+P0516,V01300,Senior,Diabetes
+P0516,V01300,Senior,Metformin
+P0516,V01300,Senior,Hypertension
+P0517,V01301,Adult,Hypertension
+P0517,V01302,Adult,Hypertension
+P0517,V01302,Adult,Lisinopril
+P0517,V01303,Adult,Hypertension
+P0517,V01303,Adult,Lisinopril
+P0517,V01304,Adult,Hypertension
+P0517,V01304,Adult,Lisinopril
+P0518,V01305,Adult,Hypertension
+P0518,V01305,Adult,Heart Disease
+P0518,V01305,Adult,Statin
+P0518,V01306,Adult,Hypertension
+P0518,V01306,Adult,Heart Disease
+P0518,V01306,Adult,Statin
+P0518,V01306,Adult,Beta Blocker
+P0518,V01306,Adult,Allergy
+P0519,V01307,Senior,Routine Checkup
+P0520,V01308,Adult,Routine Checkup
+P0520,V01309,Adult,Routine Checkup
+P0520,V01310,Adult,Kidney Disease
+P0521,V01311,Adult,Routine Checkup
+P0521,V01312,Adult,Routine Checkup
+P0522,V01313,Adult,Routine Checkup
+P0522,V01314,Adult,Routine Checkup
+P0522,V01315,Adult,Routine Checkup
+P0522,V01316,Adult,Routine Checkup
+P0523,V01317,Senior,Diabetes
+P0523,V01317,Senior,Metformin
+P0523,V01317,Senior,Hypertension
+P0523,V01317,Senior,Allergy
+P0524,V01318,Adult,Routine Checkup
+P0525,V01319,Adult,Routine Checkup
+P0525,V01320,Adult,Allergy
+P0525,V01321,Adult,Routine Checkup
+P0525,V01322,Adult,Allergy
+P0526,V01323,Senior,Hypertension
+P0526,V01323,Senior,Allergy
+P0526,V01324,Senior,Hypertension
+P0526,V01324,Senior,Lisinopril
+P0526,V01325,Senior,Hypertension
+P0527,V01326,Senior,Diabetes
+P0527,V01326,Senior,Metformin
+P0527,V01326,Senior,Hypertension
+P0527,V01326,Senior,Lisinopril
+P0527,V01326,Senior,Heart Disease
+P0527,V01326,Senior,Statin
+P0527,V01326,Senior,Beta Blocker
+P0527,V01327,Senior,Diabetes
+P0527,V01327,Senior,Metformin
+P0527,V01327,Senior,Hypertension
+P0527,V01327,Senior,Heart Disease
+P0527,V01327,Senior,Statin
+P0527,V01327,Senior,Beta Blocker
+P0528,V01328,Senior,Diabetes
+P0528,V01328,Senior,Metformin
+P0528,V01328,Senior,Hypertension
+P0528,V01328,Senior,Lisinopril
+P0528,V01328,Senior,Allergy
+P0528,V01329,Senior,Diabetes
+P0528,V01329,Senior,Hypertension
+P0528,V01329,Senior,Lisinopril
+P0528,V01330,Senior,Diabetes
+P0528,V01330,Senior,Metformin
+P0528,V01330,Senior,Hypertension
+P0528,V01330,Senior,Lisinopril
+P0529,V01331,Young,Allergy
+P0529,V01332,Young,Routine Checkup
+P0529,V01333,Young,Routine Checkup
+P0529,V01334,Young,Allergy
+P0530,V01335,Senior,Diabetes
+P0530,V01335,Senior,Metformin
+P0530,V01335,Senior,Hypertension
+P0530,V01335,Senior,Asthma
+P0530,V01335,Senior,Inhaler
+P0530,V01335,Senior,Heart Disease
+P0530,V01335,Senior,Statin
+P0530,V01335,Senior,Beta Blocker
+P0531,V01336,Adult,Hypertension
+P0531,V01336,Adult,Allergy
+P0532,V01337,Young,Routine Checkup
+P0533,V01338,Adult,Hypertension
+P0533,V01338,Adult,Lisinopril
+P0533,V01339,Adult,Hypertension
+P0533,V01339,Adult,Lisinopril
+P0533,V01340,Adult,Hypertension
+P0533,V01340,Adult,Allergy
+P0533,V01341,Adult,Hypertension
+P0534,V01342,Senior,Diabetes
+P0534,V01342,Senior,Metformin
+P0534,V01342,Senior,Hypertension
+P0534,V01342,Senior,Lisinopril
+P0534,V01342,Senior,Allergy
+P0534,V01343,Senior,Diabetes
+P0534,V01343,Senior,Metformin
+P0534,V01343,Senior,Hypertension
+P0534,V01343,Senior,Lisinopril
+P0534,V01344,Senior,Diabetes
+P0534,V01344,Senior,Metformin
+P0534,V01344,Senior,Hypertension
+P0534,V01344,Senior,Lisinopril
+P0535,V01345,Adult,Routine Checkup
+P0535,V01346,Adult,Routine Checkup
+P0535,V01347,Adult,Routine Checkup
+P0536,V01348,Young,Diabetes
+P0536,V01348,Young,Metformin
+P0536,V01349,Young,Diabetes
+P0536,V01349,Young,Metformin
+P0536,V01350,Young,Diabetes
+P0536,V01351,Young,Diabetes
+P0536,V01351,Young,Metformin
+P0537,V01352,Adult,Asthma
+P0537,V01352,Adult,Inhaler
+P0537,V01352,Adult,Steroid
+P0537,V01352,Adult,Allergy
+P0537,V01353,Adult,Asthma
+P0537,V01353,Adult,Inhaler
+P0537,V01354,Adult,Asthma
+P0537,V01354,Adult,Inhaler
+P0537,V01354,Adult,Steroid
+P0537,V01355,Adult,Asthma
+P0537,V01355,Adult,Inhaler
+P0537,V01355,Adult,Allergy
+P0538,V01356,Senior,Diabetes
+P0538,V01356,Senior,Metformin
+P0538,V01356,Senior,Hypertension
+P0538,V01356,Senior,Asthma
+P0538,V01356,Senior,Inhaler
+P0538,V01357,Senior,Diabetes
+P0538,V01357,Senior,Hypertension
+P0538,V01357,Senior,Lisinopril
+P0538,V01357,Senior,Asthma
+P0538,V01357,Senior,Inhaler
+P0538,V01357,Senior,Allergy
+P0539,V01358,Young,Allergy
+P0539,V01359,Young,Routine Checkup
+P0540,V01360,Young,Allergy
+P0541,V01361,Adult,Routine Checkup
+P0541,V01362,Adult,Routine Checkup
+P0542,V01363,Adult,Routine Checkup
+P0542,V01364,Adult,Routine Checkup
+P0542,V01365,Adult,Routine Checkup
+P0543,V01366,Senior,Routine Checkup
+P0543,V01367,Senior,Routine Checkup
+P0543,V01368,Senior,Routine Checkup
+P0543,V01369,Senior,Allergy
+P0544,V01370,Senior,Diabetes
+P0544,V01370,Senior,Metformin
+P0544,V01370,Senior,Hypertension
+P0545,V01371,Adult,Routine Checkup
+P0545,V01372,Adult,Routine Checkup
+P0545,V01373,Adult,Routine Checkup
+P0545,V01374,Adult,Routine Checkup
+P0546,V01375,Adult,Routine Checkup
+P0546,V01376,Adult,Routine Checkup
+P0546,V01377,Adult,Routine Checkup
+P0547,V01378,Adult,Routine Checkup
+P0548,V01379,Senior,Routine Checkup
+P0548,V01380,Senior,Routine Checkup
+P0549,V01381,Adult,Hypertension
+P0550,V01382,Young,Routine Checkup
+P0551,V01383,Adult,Routine Checkup
+P0551,V01384,Adult,Allergy
+P0551,V01385,Adult,Routine Checkup
+P0552,V01386,Senior,Diabetes
+P0552,V01386,Senior,Hypertension
+P0553,V01387,Senior,Asthma
+P0553,V01387,Senior,Inhaler
+P0553,V01388,Senior,Asthma
+P0553,V01388,Senior,Inhaler
+P0553,V01389,Senior,Asthma
+P0553,V01389,Senior,Inhaler
+P0553,V01390,Senior,Asthma
+P0553,V01390,Senior,Inhaler
+P0553,V01390,Senior,Allergy
+P0554,V01391,Senior,Hypertension
+P0554,V01391,Senior,Lisinopril
+P0554,V01392,Senior,Hypertension
+P0554,V01392,Senior,Lisinopril
+P0554,V01392,Senior,Allergy
+P0554,V01393,Senior,Hypertension
+P0554,V01394,Senior,Hypertension
+P0554,V01394,Senior,Lisinopril
+P0555,V01395,Young,Routine Checkup
+P0556,V01396,Adult,Heart Disease
+P0556,V01396,Adult,Statin
+P0556,V01396,Adult,Beta Blocker
+P0556,V01397,Adult,Heart Disease
+P0556,V01397,Adult,Statin
+P0556,V01397,Adult,Beta Blocker
+P0556,V01398,Adult,Heart Disease
+P0556,V01398,Adult,Statin
+P0556,V01398,Adult,Beta Blocker
+P0557,V01399,Adult,Hypertension
+P0557,V01400,Adult,Hypertension
+P0557,V01400,Adult,Allergy
+P0558,V01401,Adult,Routine Checkup
+P0558,V01402,Adult,Routine Checkup
+P0559,V01403,Senior,Allergy
+P0559,V01403,Senior,Kidney Disease
+P0559,V01404,Senior,Routine Checkup
+P0559,V01405,Senior,Allergy
+P0560,V01406,Senior,Routine Checkup
+P0560,V01407,Senior,Routine Checkup
+P0561,V01408,Young,Hypertension
+P0561,V01408,Young,Lisinopril
+P0561,V01408,Young,Kidney Disease
+P0561,V01409,Young,Hypertension
+P0561,V01409,Young,Lisinopril
+P0561,V01409,Young,Allergy
+P0561,V01410,Young,Hypertension
+P0561,V01410,Young,Lisinopril
+P0561,V01410,Young,Allergy
+P0561,V01411,Young,Hypertension
+P0562,V01412,Young,Diabetes
+P0562,V01412,Young,Metformin
+P0562,V01412,Young,Hypertension
+P0562,V01413,Young,Diabetes
+P0562,V01413,Young,Metformin
+P0562,V01413,Young,Hypertension
+P0562,V01413,Young,Lisinopril
+P0562,V01414,Young,Diabetes
+P0562,V01414,Young,Metformin
+P0562,V01414,Young,Hypertension
+P0562,V01414,Young,Lisinopril
+P0562,V01415,Young,Diabetes
+P0562,V01415,Young,Metformin
+P0562,V01415,Young,Hypertension
+P0562,V01415,Young,Lisinopril
+P0562,V01415,Young,Allergy
+P0563,V01416,Senior,Diabetes
+P0563,V01416,Senior,Metformin
+P0563,V01416,Senior,Asthma
+P0563,V01416,Senior,Inhaler
+P0563,V01416,Senior,Steroid
+P0563,V01417,Senior,Diabetes
+P0563,V01417,Senior,Asthma
+P0563,V01417,Senior,Inhaler
+P0563,V01417,Senior,Steroid
+P0563,V01418,Senior,Diabetes
+P0563,V01418,Senior,Metformin
+P0563,V01418,Senior,Asthma
+P0563,V01418,Senior,Inhaler
+P0563,V01419,Senior,Diabetes
+P0563,V01419,Senior,Metformin
+P0563,V01419,Senior,Asthma
+P0563,V01419,Senior,Inhaler
+P0563,V01419,Senior,Allergy
+P0564,V01420,Senior,Hypertension
+P0564,V01420,Senior,Lisinopril
+P0564,V01421,Senior,Hypertension
+P0564,V01422,Senior,Hypertension
+P0564,V01423,Senior,Hypertension
+P0564,V01423,Senior,Lisinopril
+P0565,V01424,Adult,Asthma
+P0565,V01424,Adult,Inhaler
+P0565,V01424,Adult,Steroid
+P0566,V01425,Senior,Heart Disease
+P0566,V01425,Senior,Statin
+P0566,V01425,Senior,Allergy
+P0566,V01426,Senior,Heart Disease
+P0566,V01426,Senior,Statin
+P0566,V01426,Senior,Beta Blocker
+P0566,V01427,Senior,Heart Disease
+P0566,V01427,Senior,Statin
+P0566,V01427,Senior,Beta Blocker
+P0566,V01428,Senior,Heart Disease
+P0566,V01428,Senior,Statin
+P0566,V01428,Senior,Beta Blocker
+P0566,V01428,Senior,Allergy
+P0567,V01429,Young,Hypertension
+P0567,V01429,Young,Lisinopril
+P0567,V01430,Young,Hypertension
+P0567,V01431,Young,Hypertension
+P0567,V01431,Young,Allergy
+P0568,V01432,Senior,Routine Checkup
+P0568,V01433,Senior,Allergy
+P0568,V01434,Senior,Routine Checkup
+P0569,V01435,Adult,Routine Checkup
+P0569,V01436,Adult,Routine Checkup
+P0569,V01437,Adult,Allergy
+P0570,V01438,Adult,Hypertension
+P0570,V01438,Adult,Asthma
+P0570,V01438,Adult,Inhaler
+P0570,V01438,Adult,Allergy
+P0570,V01439,Adult,Hypertension
+P0570,V01439,Adult,Asthma
+P0570,V01439,Adult,Inhaler
+P0570,V01440,Adult,Hypertension
+P0570,V01440,Adult,Lisinopril
+P0570,V01440,Adult,Asthma
+P0570,V01440,Adult,Inhaler
+P0570,V01441,Adult,Hypertension
+P0570,V01441,Adult,Asthma
+P0570,V01441,Adult,Inhaler
+P0571,V01442,Adult,Routine Checkup
+P0572,V01443,Adult,Routine Checkup
+P0572,V01444,Adult,Routine Checkup
+P0573,V01445,Senior,Routine Checkup
+P0573,V01446,Senior,Routine Checkup
+P0573,V01447,Senior,Routine Checkup
+P0573,V01448,Senior,Allergy
+P0574,V01449,Senior,Heart Disease
+P0574,V01449,Senior,Statin
+P0574,V01450,Senior,Heart Disease
+P0574,V01450,Senior,Statin
+P0574,V01450,Senior,Beta Blocker
+P0575,V01451,Adult,Asthma
+P0575,V01451,Adult,Inhaler
+P0575,V01451,Adult,Steroid
+P0575,V01452,Adult,Asthma
+P0575,V01452,Adult,Inhaler
+P0575,V01452,Adult,Kidney Disease
+P0575,V01453,Adult,Asthma
+P0575,V01453,Adult,Inhaler
+P0576,V01454,Young,Allergy
+P0576,V01455,Young,Routine Checkup
+P0577,V01456,Young,Allergy
+P0578,V01457,Adult,Hypertension
+P0578,V01457,Adult,Lisinopril
+P0578,V01458,Adult,Hypertension
+P0578,V01458,Adult,Lisinopril
+P0579,V01459,Young,Routine Checkup
+P0579,V01460,Young,Routine Checkup
+P0580,V01461,Senior,Diabetes
+P0580,V01461,Senior,Metformin
+P0580,V01462,Senior,Diabetes
+P0580,V01462,Senior,Metformin
+P0580,V01463,Senior,Diabetes
+P0580,V01464,Senior,Diabetes
+P0580,V01464,Senior,Metformin
+P0581,V01465,Senior,Heart Disease
+P0581,V01465,Senior,Statin
+P0581,V01465,Senior,Beta Blocker
+P0581,V01466,Senior,Heart Disease
+P0581,V01466,Senior,Statin
+P0581,V01466,Senior,Beta Blocker
+P0581,V01467,Senior,Heart Disease
+P0581,V01467,Senior,Statin
+P0581,V01467,Senior,Beta Blocker
+P0581,V01468,Senior,Heart Disease
+P0581,V01468,Senior,Statin
+P0581,V01468,Senior,Beta Blocker
+P0582,V01469,Adult,Routine Checkup
+P0582,V01470,Adult,Routine Checkup
+P0582,V01471,Adult,Allergy
+P0583,V01472,Young,Asthma
+P0583,V01472,Young,Inhaler
+P0583,V01472,Young,Allergy
+P0583,V01473,Young,Asthma
+P0583,V01473,Young,Inhaler
+P0583,V01473,Young,Steroid
+P0583,V01474,Young,Asthma
+P0583,V01474,Young,Inhaler
+P0583,V01474,Young,Allergy
+P0584,V01475,Adult,Routine Checkup
+P0584,V01476,Adult,Routine Checkup
+P0584,V01477,Adult,Allergy
+P0585,V01478,Adult,Routine Checkup
+P0585,V01479,Adult,Routine Checkup
+P0586,V01480,Senior,Routine Checkup
+P0586,V01481,Senior,Routine Checkup
+P0586,V01482,Senior,Routine Checkup
+P0587,V01483,Adult,Routine Checkup
+P0587,V01484,Adult,Allergy
+P0588,V01485,Young,Allergy
+P0588,V01486,Young,Routine Checkup
+P0588,V01487,Young,Routine Checkup
+P0588,V01488,Young,Routine Checkup
+P0589,V01489,Adult,Hypertension
+P0589,V01489,Adult,Lisinopril
+P0589,V01489,Adult,Allergy
+P0589,V01490,Adult,Hypertension
+P0589,V01490,Adult,Allergy
+P0589,V01491,Adult,Hypertension
+P0589,V01491,Adult,Lisinopril
+P0590,V01492,Young,Routine Checkup
+P0591,V01493,Senior,Routine Checkup
+P0592,V01494,Senior,Heart Disease
+P0592,V01494,Senior,Statin
+P0592,V01494,Senior,Allergy
+P0592,V01495,Senior,Heart Disease
+P0592,V01495,Senior,Statin
+P0592,V01495,Senior,Beta Blocker
+P0592,V01496,Senior,Heart Disease
+P0592,V01496,Senior,Statin
+P0592,V01496,Senior,Beta Blocker
+P0592,V01497,Senior,Heart Disease
+P0592,V01497,Senior,Statin
+P0592,V01497,Senior,Beta Blocker
+P0593,V01498,Senior,Routine Checkup
+P0593,V01499,Senior,Kidney Disease
+P0594,V01500,Young,Diabetes
+P0594,V01500,Young,Hypertension
+P0594,V01500,Young,Lisinopril
+P0594,V01500,Young,Asthma
+P0594,V01500,Young,Inhaler
+P0594,V01501,Young,Diabetes
+P0594,V01501,Young,Metformin
+P0594,V01501,Young,Hypertension
+P0594,V01501,Young,Lisinopril
+P0594,V01501,Young,Asthma
+P0594,V01501,Young,Inhaler
+P0594,V01502,Young,Diabetes
+P0594,V01502,Young,Metformin
+P0594,V01502,Young,Hypertension
+P0594,V01502,Young,Asthma
+P0594,V01502,Young,Inhaler
+P0594,V01502,Young,Kidney Disease
+P0595,V01503,Senior,Hypertension
+P0595,V01504,Senior,Hypertension
+P0595,V01504,Senior,Lisinopril
+P0596,V01505,Senior,Allergy
+P0596,V01506,Senior,Routine Checkup
+P0596,V01507,Senior,Routine Checkup
+P0596,V01508,Senior,Routine Checkup
+P0597,V01509,Young,Hypertension
+P0597,V01509,Young,Lisinopril
+P0597,V01510,Young,Hypertension
+P0597,V01510,Young,Lisinopril
+P0597,V01511,Young,Hypertension
+P0597,V01511,Young,Kidney Disease
+P0598,V01512,Young,Asthma
+P0598,V01512,Young,Inhaler
+P0598,V01512,Young,Steroid
+P0598,V01513,Young,Asthma
+P0598,V01513,Young,Inhaler
+P0598,V01513,Young,Steroid
+P0598,V01514,Young,Asthma
+P0598,V01514,Young,Inhaler
+P0598,V01514,Young,Allergy
+P0598,V01515,Young,Asthma
+P0598,V01515,Young,Inhaler
+P0598,V01515,Young,Allergy
+P0599,V01516,Senior,Asthma
+P0599,V01516,Senior,Inhaler
+P0599,V01516,Senior,Allergy
+P0599,V01517,Senior,Asthma
+P0599,V01517,Senior,Inhaler
+P0599,V01518,Senior,Asthma
+P0599,V01518,Senior,Inhaler
+P0599,V01518,Senior,Steroid
+P0599,V01518,Senior,Allergy
+P0599,V01519,Senior,Asthma
+P0599,V01519,Senior,Inhaler
+P0599,V01519,Senior,Steroid
+P0600,V01520,Adult,Asthma
+P0600,V01520,Adult,Inhaler
+P0600,V01521,Adult,Asthma
+P0600,V01521,Adult,Inhaler
+P0600,V01522,Adult,Asthma
+P0600,V01522,Adult,Inhaler
+P0600,V01522,Adult,Kidney Disease
+P0601,V01523,Senior,Routine Checkup
+P0601,V01524,Senior,Kidney Disease
+P0602,V01525,Senior,Routine Checkup
+P0602,V01526,Senior,Routine Checkup
+P0602,V01527,Senior,Routine Checkup
+P0602,V01528,Senior,Routine Checkup
+P0603,V01529,Adult,Diabetes
+P0603,V01529,Adult,Metformin
+P0603,V01529,Adult,Hypertension
+P0603,V01529,Adult,Lisinopril
+P0603,V01530,Adult,Diabetes
+P0603,V01530,Adult,Hypertension
+P0603,V01531,Adult,Diabetes
+P0603,V01531,Adult,Metformin
+P0603,V01531,Adult,Hypertension
+P0603,V01531,Adult,Lisinopril
+P0603,V01532,Adult,Diabetes
+P0603,V01532,Adult,Metformin
+P0603,V01532,Adult,Hypertension
+P0604,V01533,Senior,Hypertension
+P0604,V01533,Senior,Asthma
+P0604,V01533,Senior,Inhaler
+P0604,V01533,Senior,Allergy
+P0604,V01534,Senior,Hypertension
+P0604,V01534,Senior,Asthma
+P0604,V01534,Senior,Inhaler
+P0604,V01535,Senior,Hypertension
+P0604,V01535,Senior,Asthma
+P0604,V01535,Senior,Inhaler
+P0604,V01536,Senior,Hypertension
+P0604,V01536,Senior,Lisinopril
+P0604,V01536,Senior,Asthma
+P0604,V01536,Senior,Inhaler
+P0604,V01536,Senior,Allergy
+P0604,V01536,Senior,Kidney Disease
+P0605,V01537,Young,Routine Checkup
+P0605,V01538,Young,Allergy
+P0606,V01539,Adult,Routine Checkup
+P0606,V01540,Adult,Routine Checkup
+P0607,V01541,Senior,Hypertension
+P0607,V01541,Senior,Lisinopril
+P0607,V01541,Senior,Heart Disease
+P0607,V01541,Senior,Statin
+P0607,V01541,Senior,Beta Blocker
+P0607,V01541,Senior,Allergy
+P0607,V01542,Senior,Hypertension
+P0607,V01542,Senior,Lisinopril
+P0607,V01542,Senior,Heart Disease
+P0607,V01542,Senior,Statin
+P0607,V01542,Senior,Beta Blocker
+P0607,V01543,Senior,Hypertension
+P0607,V01543,Senior,Heart Disease
+P0607,V01543,Senior,Statin
+P0607,V01543,Senior,Beta Blocker
+P0608,V01544,Senior,Hypertension
+P0608,V01544,Senior,Lisinopril
+P0608,V01544,Senior,Asthma
+P0608,V01544,Senior,Inhaler
+P0608,V01544,Senior,Steroid
+P0609,V01545,Adult,Hypertension
+P0609,V01545,Adult,Lisinopril
+P0609,V01545,Adult,Asthma
+P0609,V01545,Adult,Inhaler
+P0609,V01546,Adult,Hypertension
+P0609,V01546,Adult,Asthma
+P0609,V01546,Adult,Inhaler
+P0609,V01546,Adult,Allergy
+P0610,V01547,Senior,Diabetes
+P0610,V01547,Senior,Hypertension
+P0610,V01547,Senior,Lisinopril
+P0610,V01548,Senior,Diabetes
+P0610,V01548,Senior,Metformin
+P0610,V01548,Senior,Hypertension
+P0610,V01548,Senior,Lisinopril
+P0610,V01549,Senior,Diabetes
+P0610,V01549,Senior,Metformin
+P0610,V01549,Senior,Hypertension
+P0611,V01550,Senior,Diabetes
+P0611,V01550,Senior,Hypertension
+P0611,V01550,Senior,Lisinopril
+P0611,V01550,Senior,Asthma
+P0611,V01550,Senior,Inhaler
+P0611,V01550,Senior,Steroid
+P0611,V01550,Senior,Heart Disease
+P0611,V01550,Senior,Statin
+P0611,V01550,Senior,Beta Blocker
+P0611,V01550,Senior,Allergy
+P0611,V01551,Senior,Diabetes
+P0611,V01551,Senior,Metformin
+P0611,V01551,Senior,Hypertension
+P0611,V01551,Senior,Lisinopril
+P0611,V01551,Senior,Asthma
+P0611,V01551,Senior,Inhaler
+P0611,V01551,Senior,Steroid
+P0611,V01551,Senior,Heart Disease
+P0611,V01551,Senior,Statin
+P0611,V01551,Senior,Beta Blocker
+P0612,V01552,Senior,Allergy
+P0612,V01553,Senior,Allergy
+P0612,V01554,Senior,Routine Checkup
+P0612,V01555,Senior,Routine Checkup
+P0613,V01556,Adult,Hypertension
+P0613,V01556,Adult,Lisinopril
+P0613,V01557,Adult,Hypertension
+P0614,V01558,Young,Asthma
+P0614,V01558,Young,Inhaler
+P0614,V01558,Young,Steroid
+P0614,V01559,Young,Asthma
+P0614,V01559,Young,Inhaler
+P0614,V01560,Young,Asthma
+P0614,V01560,Young,Inhaler
+P0614,V01561,Young,Asthma
+P0614,V01561,Young,Inhaler
+P0614,V01561,Young,Steroid
+P0615,V01562,Adult,Diabetes
+P0615,V01562,Adult,Metformin
+P0615,V01562,Adult,Hypertension
+P0615,V01562,Adult,Lisinopril
+P0616,V01563,Senior,Routine Checkup
+P0616,V01564,Senior,Routine Checkup
+P0616,V01565,Senior,Allergy
+P0617,V01566,Senior,Diabetes
+P0617,V01566,Senior,Allergy
+P0618,V01567,Senior,Diabetes
+P0618,V01567,Senior,Metformin
+P0618,V01567,Senior,Hypertension
+P0618,V01567,Senior,Lisinopril
+P0618,V01568,Senior,Diabetes
+P0618,V01568,Senior,Metformin
+P0618,V01568,Senior,Hypertension
+P0618,V01568,Senior,Lisinopril
+P0618,V01568,Senior,Allergy
+P0619,V01569,Senior,Hypertension
+P0619,V01569,Senior,Lisinopril
+P0619,V01569,Senior,Asthma
+P0619,V01569,Senior,Inhaler
+P0619,V01569,Senior,Kidney Disease
+P0619,V01570,Senior,Hypertension
+P0619,V01570,Senior,Lisinopril
+P0619,V01570,Senior,Asthma
+P0619,V01570,Senior,Inhaler
+P0620,V01571,Senior,Allergy
+P0620,V01572,Senior,Routine Checkup
+P0620,V01573,Senior,Routine Checkup
+P0621,V01574,Senior,Allergy
+P0621,V01575,Senior,Routine Checkup
+P0621,V01576,Senior,Routine Checkup
+P0622,V01577,Young,Hypertension
+P0622,V01577,Young,Allergy
+P0622,V01578,Young,Hypertension
+P0622,V01578,Young,Lisinopril
+P0622,V01579,Young,Hypertension
+P0622,V01579,Young,Lisinopril
+P0623,V01580,Senior,Diabetes
+P0623,V01580,Senior,Metformin
+P0623,V01580,Senior,Heart Disease
+P0623,V01580,Senior,Statin
+P0623,V01580,Senior,Beta Blocker
+P0623,V01581,Senior,Diabetes
+P0623,V01581,Senior,Heart Disease
+P0623,V01581,Senior,Statin
+P0623,V01581,Senior,Beta Blocker
+P0624,V01582,Adult,Routine Checkup
+P0625,V01583,Young,Hypertension
+P0625,V01583,Young,Lisinopril
+P0625,V01583,Young,Allergy
+P0625,V01584,Young,Hypertension
+P0625,V01584,Young,Lisinopril
+P0625,V01585,Young,Hypertension
+P0626,V01586,Senior,Diabetes
+P0626,V01586,Senior,Metformin
+P0626,V01586,Senior,Hypertension
+P0626,V01586,Senior,Lisinopril
+P0626,V01586,Senior,Asthma
+P0626,V01586,Senior,Inhaler
+P0626,V01586,Senior,Steroid
+P0626,V01586,Senior,Heart Disease
+P0626,V01586,Senior,Statin
+P0626,V01587,Senior,Diabetes
+P0626,V01587,Senior,Metformin
+P0626,V01587,Senior,Hypertension
+P0626,V01587,Senior,Asthma
+P0626,V01587,Senior,Inhaler
+P0626,V01587,Senior,Steroid
+P0626,V01587,Senior,Heart Disease
+P0626,V01587,Senior,Statin
+P0626,V01587,Senior,Beta Blocker
+P0626,V01588,Senior,Diabetes
+P0626,V01588,Senior,Metformin
+P0626,V01588,Senior,Hypertension
+P0626,V01588,Senior,Lisinopril
+P0626,V01588,Senior,Asthma
+P0626,V01588,Senior,Inhaler
+P0626,V01588,Senior,Steroid
+P0626,V01588,Senior,Heart Disease
+P0626,V01588,Senior,Statin
+P0626,V01588,Senior,Beta Blocker
+P0627,V01589,Young,Routine Checkup
+P0627,V01590,Young,Routine Checkup
+P0627,V01591,Young,Allergy
+P0627,V01592,Young,Routine Checkup
+P0628,V01593,Adult,Hypertension
+P0628,V01593,Adult,Lisinopril
+P0628,V01593,Adult,Allergy
+P0628,V01594,Adult,Hypertension
+P0628,V01594,Adult,Lisinopril
+P0628,V01595,Adult,Hypertension
+P0628,V01595,Adult,Allergy
+P0628,V01596,Adult,Hypertension
+P0629,V01597,Senior,Hypertension
+P0629,V01597,Senior,Lisinopril
+P0629,V01598,Senior,Hypertension
+P0629,V01598,Senior,Lisinopril
+P0629,V01599,Senior,Hypertension
+P0629,V01599,Senior,Allergy
+P0629,V01600,Senior,Hypertension
+P0630,V01601,Young,Hypertension
+P0630,V01601,Young,Lisinopril
+P0630,V01601,Young,Asthma
+P0630,V01601,Young,Inhaler
+P0630,V01602,Young,Hypertension
+P0630,V01602,Young,Asthma
+P0630,V01602,Young,Inhaler
+P0630,V01602,Young,Steroid
+P0630,V01603,Young,Hypertension
+P0630,V01603,Young,Lisinopril
+P0630,V01603,Young,Asthma
+P0630,V01603,Young,Inhaler
+P0630,V01603,Young,Steroid
+P0631,V01604,Adult,Routine Checkup
+P0631,V01605,Adult,Routine Checkup
+P0632,V01606,Senior,Routine Checkup
+P0632,V01607,Senior,Kidney Disease
+P0632,V01608,Senior,Routine Checkup
+P0633,V01609,Young,Routine Checkup
+P0633,V01610,Young,Allergy
+P0633,V01611,Young,Allergy
+P0634,V01612,Young,Routine Checkup
+P0634,V01613,Young,Routine Checkup
+P0635,V01614,Senior,Heart Disease
+P0635,V01614,Senior,Statin
+P0635,V01614,Senior,Beta Blocker
+P0635,V01615,Senior,Heart Disease
+P0635,V01615,Senior,Statin
+P0635,V01615,Senior,Beta Blocker
+P0635,V01616,Senior,Heart Disease
+P0635,V01616,Senior,Statin
+P0635,V01616,Senior,Beta Blocker
+P0636,V01617,Senior,Routine Checkup
+P0636,V01618,Senior,Allergy
+P0636,V01619,Senior,Routine Checkup
+P0637,V01620,Senior,Hypertension
+P0637,V01620,Senior,Heart Disease
+P0637,V01620,Senior,Statin
+P0637,V01620,Senior,Beta Blocker
+P0638,V01621,Adult,Hypertension
+P0638,V01621,Adult,Allergy
+P0638,V01622,Adult,Hypertension
+P0638,V01623,Adult,Hypertension
+P0638,V01623,Adult,Allergy
+P0639,V01624,Young,Routine Checkup
+P0639,V01625,Young,Routine Checkup
+P0639,V01626,Young,Routine Checkup
+P0640,V01627,Young,Hypertension
+P0640,V01627,Young,Asthma
+P0640,V01627,Young,Inhaler
+P0640,V01627,Young,Kidney Disease
+P0641,V01628,Adult,Routine Checkup
+P0641,V01629,Adult,Allergy
+P0641,V01630,Adult,Routine Checkup
+P0641,V01631,Adult,Routine Checkup
+P0642,V01632,Senior,Diabetes
+P0642,V01632,Senior,Allergy
+P0642,V01633,Senior,Diabetes
+P0642,V01633,Senior,Metformin
+P0642,V01634,Senior,Diabetes
+P0642,V01634,Senior,Metformin
+P0642,V01635,Senior,Diabetes
+P0642,V01635,Senior,Metformin
+P0643,V01636,Young,Routine Checkup
+P0643,V01637,Young,Allergy
+P0643,V01638,Young,Allergy
+P0643,V01639,Young,Routine Checkup
+P0644,V01640,Senior,Routine Checkup
+P0644,V01641,Senior,Allergy
+P0644,V01641,Senior,Kidney Disease
+P0645,V01642,Young,Hypertension
+P0645,V01642,Young,Lisinopril
+P0645,V01643,Young,Hypertension
+P0645,V01643,Young,Lisinopril
+P0645,V01643,Young,Allergy
+P0645,V01644,Young,Hypertension
+P0645,V01644,Young,Lisinopril
+P0646,V01645,Adult,Allergy
+P0646,V01645,Adult,Kidney Disease
+P0646,V01646,Adult,Routine Checkup
+P0647,V01647,Adult,Routine Checkup
+P0647,V01648,Adult,Routine Checkup
+P0647,V01649,Adult,Allergy
+P0647,V01650,Adult,Routine Checkup
+P0648,V01651,Senior,Allergy
+P0649,V01652,Senior,Diabetes
+P0649,V01652,Senior,Metformin
+P0649,V01652,Senior,Hypertension
+P0649,V01652,Senior,Heart Disease
+P0649,V01652,Senior,Statin
+P0649,V01652,Senior,Beta Blocker
+P0649,V01652,Senior,Allergy
+P0649,V01653,Senior,Diabetes
+P0649,V01653,Senior,Metformin
+P0649,V01653,Senior,Hypertension
+P0649,V01653,Senior,Lisinopril
+P0649,V01653,Senior,Heart Disease
+P0649,V01653,Senior,Statin
+P0649,V01653,Senior,Beta Blocker
+P0650,V01654,Senior,Diabetes
+P0650,V01654,Senior,Metformin
+P0650,V01654,Senior,Hypertension
+P0650,V01654,Senior,Lisinopril
+P0650,V01655,Senior,Diabetes
+P0650,V01655,Senior,Metformin
+P0650,V01655,Senior,Hypertension
+P0650,V01655,Senior,Lisinopril
+P0650,V01656,Senior,Diabetes
+P0650,V01656,Senior,Hypertension
+P0650,V01657,Senior,Diabetes
+P0650,V01657,Senior,Metformin
+P0650,V01657,Senior,Hypertension
+P0650,V01657,Senior,Lisinopril
+P0651,V01658,Senior,Routine Checkup
+P0651,V01659,Senior,Routine Checkup
+P0652,V01660,Young,Routine Checkup
+P0652,V01661,Young,Routine Checkup
+P0652,V01662,Young,Routine Checkup
+P0652,V01663,Young,Routine Checkup
+P0653,V01664,Young,Routine Checkup
+P0653,V01665,Young,Routine Checkup
+P0653,V01666,Young,Routine Checkup
+P0654,V01667,Young,Asthma
+P0654,V01667,Young,Inhaler
+P0654,V01668,Young,Asthma
+P0654,V01668,Young,Inhaler
+P0654,V01668,Young,Steroid
+P0654,V01669,Young,Asthma
+P0654,V01669,Young,Inhaler
+P0654,V01669,Young,Steroid
+P0655,V01670,Adult,Allergy
+P0655,V01671,Adult,Routine Checkup
+P0655,V01672,Adult,Routine Checkup
+P0656,V01673,Adult,Routine Checkup
+P0656,V01674,Adult,Routine Checkup
+P0656,V01675,Adult,Allergy
+P0657,V01676,Adult,Kidney Disease
+P0657,V01677,Adult,Routine Checkup
+P0657,V01678,Adult,Routine Checkup
+P0658,V01679,Senior,Diabetes
+P0658,V01679,Senior,Metformin
+P0658,V01679,Senior,Hypertension
+P0658,V01679,Senior,Lisinopril
+P0658,V01679,Senior,Heart Disease
+P0658,V01679,Senior,Statin
+P0658,V01679,Senior,Allergy
+P0658,V01679,Senior,Kidney Disease
+P0658,V01680,Senior,Diabetes
+P0658,V01680,Senior,Metformin
+P0658,V01680,Senior,Hypertension
+P0658,V01680,Senior,Lisinopril
+P0658,V01680,Senior,Heart Disease
+P0658,V01680,Senior,Statin
+P0658,V01680,Senior,Beta Blocker
+P0659,V01681,Young,Hypertension
+P0659,V01681,Young,Lisinopril
+P0659,V01682,Young,Hypertension
+P0659,V01682,Young,Lisinopril
+P0659,V01682,Young,Allergy
+P0660,V01683,Adult,Asthma
+P0660,V01683,Adult,Inhaler
+P0660,V01683,Adult,Allergy
+P0660,V01684,Adult,Asthma
+P0660,V01684,Adult,Inhaler
+P0660,V01684,Adult,Kidney Disease
+P0660,V01685,Adult,Asthma
+P0660,V01685,Adult,Inhaler
+P0661,V01686,Adult,Routine Checkup
+P0661,V01687,Adult,Routine Checkup
+P0661,V01688,Adult,Routine Checkup
+P0662,V01689,Adult,Routine Checkup
+P0662,V01690,Adult,Routine Checkup
+P0663,V01691,Young,Heart Disease
+P0663,V01691,Young,Statin
+P0663,V01691,Young,Beta Blocker
+P0664,V01692,Adult,Routine Checkup
+P0664,V01693,Adult,Routine Checkup
+P0664,V01694,Adult,Routine Checkup
+P0665,V01695,Adult,Heart Disease
+P0665,V01695,Adult,Statin
+P0665,V01695,Adult,Beta Blocker
+P0665,V01696,Adult,Heart Disease
+P0665,V01696,Adult,Statin
+P0665,V01696,Adult,Beta Blocker
+P0665,V01697,Adult,Heart Disease
+P0665,V01697,Adult,Statin
+P0665,V01697,Adult,Beta Blocker
+P0666,V01698,Young,Hypertension
+P0666,V01698,Young,Lisinopril
+P0666,V01699,Young,Hypertension
+P0666,V01699,Young,Lisinopril
+P0666,V01699,Young,Allergy
+P0666,V01700,Young,Hypertension
+P0666,V01700,Young,Lisinopril
+P0666,V01700,Young,Allergy
+P0666,V01701,Young,Hypertension
+P0666,V01701,Young,Lisinopril
+P0667,V01702,Adult,Kidney Disease
+P0668,V01703,Adult,Hypertension
+P0668,V01704,Adult,Hypertension
+P0668,V01704,Adult,Lisinopril
+P0668,V01704,Adult,Allergy
+P0668,V01705,Adult,Hypertension
+P0668,V01705,Adult,Allergy
+P0668,V01706,Adult,Hypertension
+P0668,V01706,Adult,Lisinopril
+P0669,V01707,Adult,Diabetes
+P0669,V01707,Adult,Metformin
+P0669,V01707,Adult,Hypertension
+P0669,V01708,Adult,Diabetes
+P0669,V01708,Adult,Metformin
+P0669,V01708,Adult,Hypertension
+P0669,V01708,Adult,Lisinopril
+P0669,V01709,Adult,Diabetes
+P0669,V01709,Adult,Metformin
+P0669,V01709,Adult,Hypertension
+P0669,V01709,Adult,Lisinopril
+P0669,V01709,Adult,Allergy
+P0669,V01710,Adult,Diabetes
+P0669,V01710,Adult,Hypertension
+P0670,V01711,Senior,Allergy
+P0670,V01711,Senior,Kidney Disease
+P0670,V01712,Senior,Routine Checkup
+P0670,V01713,Senior,Allergy
+P0670,V01714,Senior,Routine Checkup
+P0671,V01715,Senior,Hypertension
+P0671,V01715,Senior,Heart Disease
+P0671,V01715,Senior,Statin
+P0671,V01715,Senior,Beta Blocker
+P0671,V01716,Senior,Hypertension
+P0671,V01716,Senior,Lisinopril
+P0671,V01716,Senior,Heart Disease
+P0671,V01716,Senior,Statin
+P0671,V01716,Senior,Beta Blocker
+P0672,V01717,Senior,Asthma
+P0672,V01717,Senior,Inhaler
+P0673,V01718,Adult,Hypertension
+P0673,V01718,Adult,Lisinopril
+P0673,V01718,Adult,Allergy
+P0673,V01719,Adult,Hypertension
+P0673,V01720,Adult,Hypertension
+P0673,V01720,Adult,Lisinopril
+P0673,V01721,Adult,Hypertension
+P0673,V01721,Adult,Lisinopril
+P0674,V01722,Young,Allergy
+P0675,V01723,Young,Diabetes
+P0675,V01723,Young,Metformin
+P0675,V01723,Young,Hypertension
+P0675,V01724,Young,Diabetes
+P0675,V01724,Young,Metformin
+P0675,V01724,Young,Hypertension
+P0675,V01724,Young,Allergy
+P0676,V01725,Adult,Hypertension
+P0676,V01726,Adult,Hypertension
+P0676,V01726,Adult,Allergy
+P0676,V01727,Adult,Hypertension
+P0676,V01727,Adult,Kidney Disease
+P0677,V01728,Young,Routine Checkup
+P0677,V01729,Young,Routine Checkup
+P0677,V01730,Young,Routine Checkup
+P0678,V01731,Young,Hypertension
+P0679,V01732,Senior,Diabetes
+P0679,V01732,Senior,Hypertension
+P0679,V01732,Senior,Lisinopril
+P0679,V01733,Senior,Diabetes
+P0679,V01733,Senior,Metformin
+P0679,V01733,Senior,Hypertension
+P0679,V01734,Senior,Diabetes
+P0679,V01734,Senior,Metformin
+P0679,V01734,Senior,Hypertension
+P0679,V01734,Senior,Lisinopril
+P0679,V01734,Senior,Allergy
+P0679,V01735,Senior,Diabetes
+P0679,V01735,Senior,Hypertension
+P0679,V01735,Senior,Lisinopril
+P0680,V01736,Senior,Heart Disease
+P0680,V01736,Senior,Statin
+P0680,V01736,Senior,Beta Blocker
+P0680,V01737,Senior,Heart Disease
+P0680,V01737,Senior,Statin
+P0680,V01737,Senior,Beta Blocker
+P0681,V01738,Adult,Allergy
+P0682,V01739,Senior,Hypertension
+P0682,V01739,Senior,Asthma
+P0682,V01739,Senior,Inhaler
+P0682,V01739,Senior,Steroid
+P0682,V01740,Senior,Hypertension
+P0682,V01740,Senior,Asthma
+P0682,V01740,Senior,Inhaler
+P0683,V01741,Senior,Diabetes
+P0683,V01741,Senior,Metformin
+P0683,V01742,Senior,Diabetes
+P0684,V01743,Young,Routine Checkup
+P0684,V01744,Young,Routine Checkup
+P0684,V01745,Young,Routine Checkup
+P0684,V01746,Young,Routine Checkup
+P0685,V01747,Young,Diabetes
+P0685,V01747,Young,Metformin
+P0685,V01747,Young,Hypertension
+P0686,V01748,Adult,Hypertension
+P0686,V01748,Adult,Allergy
+P0686,V01749,Adult,Hypertension
+P0686,V01750,Adult,Hypertension
+P0686,V01750,Adult,Lisinopril
+P0687,V01751,Adult,Routine Checkup
+P0687,V01752,Adult,Routine Checkup
+P0687,V01753,Adult,Routine Checkup
+P0688,V01754,Adult,Routine Checkup
+P0688,V01755,Adult,Routine Checkup
+P0688,V01756,Adult,Allergy
+P0688,V01757,Adult,Routine Checkup
+P0689,V01758,Young,Routine Checkup
+P0689,V01759,Young,Allergy
+P0690,V01760,Adult,Hypertension
+P0690,V01760,Adult,Lisinopril
+P0691,V01761,Adult,Hypertension
+P0691,V01762,Adult,Hypertension
+P0691,V01762,Adult,Lisinopril
+P0691,V01763,Adult,Hypertension
+P0692,V01764,Senior,Diabetes
+P0692,V01764,Senior,Hypertension
+P0692,V01764,Senior,Lisinopril
+P0692,V01765,Senior,Diabetes
+P0692,V01765,Senior,Hypertension
+P0692,V01765,Senior,Lisinopril
+P0692,V01766,Senior,Diabetes
+P0692,V01766,Senior,Hypertension
+P0692,V01766,Senior,Lisinopril
+P0692,V01767,Senior,Diabetes
+P0692,V01767,Senior,Hypertension
+P0692,V01767,Senior,Lisinopril
+P0693,V01768,Adult,Diabetes
+P0693,V01768,Adult,Hypertension
+P0694,V01769,Senior,Diabetes
+P0694,V01769,Senior,Metformin
+P0694,V01770,Senior,Diabetes
+P0694,V01770,Senior,Metformin
+P0694,V01770,Senior,Allergy
+P0695,V01771,Adult,Routine Checkup
+P0695,V01772,Adult,Routine Checkup
+P0695,V01773,Adult,Routine Checkup
+P0696,V01774,Senior,Allergy
+P0696,V01775,Senior,Allergy
+P0697,V01776,Adult,Routine Checkup
+P0697,V01777,Adult,Routine Checkup
+P0698,V01778,Senior,Routine Checkup
+P0698,V01779,Senior,Routine Checkup
+P0698,V01780,Senior,Routine Checkup
+P0699,V01781,Young,Asthma
+P0699,V01781,Young,Inhaler
+P0699,V01781,Young,Steroid
+P0699,V01782,Young,Asthma
+P0699,V01782,Young,Inhaler
+P0699,V01782,Young,Allergy
+P0699,V01783,Young,Asthma
+P0699,V01783,Young,Inhaler
+P0700,V01784,Senior,Diabetes
+P0700,V01784,Senior,Metformin
+P0700,V01784,Senior,Hypertension
+P0700,V01784,Senior,Lisinopril
+P0700,V01785,Senior,Diabetes
+P0700,V01785,Senior,Hypertension
+P0700,V01786,Senior,Diabetes
+P0700,V01786,Senior,Hypertension
+P0700,V01786,Senior,Lisinopril
+P0700,V01787,Senior,Diabetes
+P0700,V01787,Senior,Hypertension
+P0701,V01788,Senior,Allergy
+P0701,V01789,Senior,Routine Checkup
+P0701,V01790,Senior,Routine Checkup
+P0701,V01791,Senior,Routine Checkup
+P0702,V01792,Adult,Hypertension
+P0702,V01792,Adult,Lisinopril
+P0702,V01792,Adult,Asthma
+P0702,V01792,Adult,Inhaler
+P0702,V01792,Adult,Steroid
+P0702,V01793,Adult,Hypertension
+P0702,V01793,Adult,Asthma
+P0702,V01793,Adult,Inhaler
+P0702,V01794,Adult,Hypertension
+P0702,V01794,Adult,Lisinopril
+P0702,V01794,Adult,Asthma
+P0702,V01794,Adult,Inhaler
+P0702,V01794,Adult,Allergy
+P0703,V01795,Adult,Routine Checkup
+P0703,V01796,Adult,Routine Checkup
+P0703,V01797,Adult,Routine Checkup
+P0704,V01798,Senior,Routine Checkup
+P0704,V01799,Senior,Routine Checkup
+P0705,V01800,Adult,Routine Checkup
+P0705,V01801,Adult,Routine Checkup
+P0705,V01802,Adult,Allergy
+P0706,V01803,Senior,Kidney Disease
+P0706,V01804,Senior,Routine Checkup
+P0707,V01805,Senior,Hypertension
+P0707,V01805,Senior,Lisinopril
+P0707,V01806,Senior,Hypertension
+P0707,V01806,Senior,Lisinopril
+P0707,V01807,Senior,Hypertension
+P0707,V01807,Senior,Lisinopril
+P0708,V01808,Young,Routine Checkup
+P0709,V01809,Senior,Hypertension
+P0709,V01810,Senior,Hypertension
+P0709,V01810,Senior,Kidney Disease
+P0709,V01811,Senior,Hypertension
+P0709,V01811,Senior,Lisinopril
+P0710,V01812,Senior,Diabetes
+P0710,V01812,Senior,Metformin
+P0710,V01812,Senior,Hypertension
+P0710,V01812,Senior,Lisinopril
+P0711,V01813,Senior,Routine Checkup
+P0712,V01814,Senior,Hypertension
+P0712,V01815,Senior,Hypertension
+P0712,V01815,Senior,Lisinopril
+P0712,V01815,Senior,Allergy
+P0712,V01816,Senior,Hypertension
+P0712,V01816,Senior,Allergy
+P0712,V01816,Senior,Kidney Disease
+P0713,V01817,Adult,Diabetes
+P0713,V01817,Adult,Metformin
+P0713,V01817,Adult,Hypertension
+P0713,V01817,Adult,Lisinopril
+P0713,V01817,Adult,Allergy
+P0713,V01818,Adult,Diabetes
+P0713,V01818,Adult,Metformin
+P0713,V01818,Adult,Hypertension
+P0713,V01818,Adult,Lisinopril
+P0713,V01819,Adult,Diabetes
+P0713,V01819,Adult,Metformin
+P0713,V01819,Adult,Hypertension
+P0713,V01819,Adult,Lisinopril
+P0714,V01820,Adult,Routine Checkup
+P0714,V01821,Adult,Allergy
+P0714,V01822,Adult,Routine Checkup
+P0714,V01823,Adult,Routine Checkup
+P0715,V01824,Young,Routine Checkup
+P0715,V01825,Young,Allergy
+P0715,V01826,Young,Routine Checkup
+P0716,V01827,Adult,Hypertension
+P0716,V01827,Adult,Asthma
+P0716,V01827,Adult,Inhaler
+P0716,V01828,Adult,Hypertension
+P0716,V01828,Adult,Asthma
+P0716,V01828,Adult,Inhaler
+P0716,V01829,Adult,Hypertension
+P0716,V01829,Adult,Lisinopril
+P0716,V01829,Adult,Asthma
+P0716,V01829,Adult,Inhaler
+P0716,V01829,Adult,Steroid
+P0716,V01829,Adult,Allergy
+P0716,V01830,Adult,Hypertension
+P0716,V01830,Adult,Lisinopril
+P0716,V01830,Adult,Asthma
+P0716,V01830,Adult,Inhaler
+P0717,V01831,Young,Asthma
+P0717,V01831,Young,Inhaler
+P0717,V01831,Young,Steroid
+P0718,V01832,Adult,Routine Checkup
+P0718,V01833,Adult,Routine Checkup
+P0718,V01834,Adult,Routine Checkup
+P0719,V01835,Senior,Asthma
+P0719,V01835,Senior,Inhaler
+P0719,V01836,Senior,Asthma
+P0719,V01836,Senior,Inhaler
+P0719,V01836,Senior,Allergy
+P0719,V01837,Senior,Asthma
+P0719,V01837,Senior,Inhaler
+P0719,V01837,Senior,Allergy
+P0719,V01838,Senior,Asthma
+P0719,V01838,Senior,Inhaler
+P0720,V01839,Senior,Heart Disease
+P0720,V01839,Senior,Statin
+P0720,V01839,Senior,Kidney Disease
+P0720,V01840,Senior,Heart Disease
+P0720,V01840,Senior,Statin
+P0720,V01840,Senior,Beta Blocker
+P0721,V01841,Adult,Allergy
+P0721,V01842,Adult,Routine Checkup
+P0721,V01843,Adult,Routine Checkup
+P0721,V01844,Adult,Routine Checkup
+P0722,V01845,Adult,Hypertension
+P0722,V01846,Adult,Hypertension
+P0722,V01846,Adult,Lisinopril
+P0722,V01846,Adult,Allergy
+P0722,V01847,Adult,Hypertension
+P0722,V01847,Adult,Lisinopril
+P0722,V01848,Adult,Hypertension
+P0722,V01848,Adult,Lisinopril
+P0723,V01849,Senior,Heart Disease
+P0723,V01849,Senior,Statin
+P0723,V01849,Senior,Beta Blocker
+P0724,V01850,Adult,Routine Checkup
+P0725,V01851,Adult,Routine Checkup
+P0725,V01852,Adult,Routine Checkup
+P0725,V01853,Adult,Routine Checkup
+P0725,V01854,Adult,Routine Checkup
+P0726,V01855,Adult,Routine Checkup
+P0727,V01856,Adult,Hypertension
+P0727,V01857,Adult,Hypertension
+P0727,V01857,Adult,Lisinopril
+P0727,V01858,Adult,Hypertension
+P0727,V01858,Adult,Kidney Disease
+P0728,V01859,Senior,Diabetes
+P0728,V01859,Senior,Metformin
+P0728,V01859,Senior,Hypertension
+P0728,V01860,Senior,Diabetes
+P0728,V01860,Senior,Metformin
+P0728,V01860,Senior,Hypertension
+P0728,V01860,Senior,Lisinopril
+P0728,V01860,Senior,Allergy
+P0729,V01861,Young,Heart Disease
+P0729,V01861,Young,Statin
+P0729,V01861,Young,Beta Blocker
+P0729,V01862,Young,Heart Disease
+P0729,V01862,Young,Statin
+P0729,V01863,Young,Heart Disease
+P0729,V01863,Young,Statin
+P0729,V01863,Young,Beta Blocker
+P0729,V01863,Young,Allergy
+P0729,V01864,Young,Heart Disease
+P0729,V01864,Young,Statin
+P0729,V01864,Young,Kidney Disease
+P0730,V01865,Senior,Hypertension
+P0730,V01865,Senior,Lisinopril
+P0730,V01866,Senior,Hypertension
+P0730,V01866,Senior,Allergy
+P0730,V01867,Senior,Hypertension
+P0730,V01867,Senior,Lisinopril
+P0731,V01868,Senior,Allergy
+P0731,V01869,Senior,Routine Checkup
+P0731,V01870,Senior,Allergy
+P0732,V01871,Adult,Hypertension
+P0732,V01871,Adult,Heart Disease
+P0732,V01871,Adult,Statin
+P0732,V01871,Adult,Beta Blocker
+P0732,V01872,Adult,Hypertension
+P0732,V01872,Adult,Heart Disease
+P0732,V01872,Adult,Statin
+P0732,V01872,Adult,Beta Blocker
+P0733,V01873,Adult,Allergy
+P0733,V01874,Adult,Routine Checkup
+P0733,V01875,Adult,Routine Checkup
+P0733,V01876,Adult,Routine Checkup
+P0734,V01877,Senior,Allergy
+P0734,V01878,Senior,Routine Checkup
+P0734,V01879,Senior,Routine Checkup
+P0734,V01880,Senior,Allergy
+P0735,V01881,Senior,Heart Disease
+P0735,V01881,Senior,Statin
+P0735,V01881,Senior,Beta Blocker
+P0735,V01882,Senior,Heart Disease
+P0735,V01882,Senior,Statin
+P0735,V01883,Senior,Heart Disease
+P0735,V01883,Senior,Statin
+P0735,V01883,Senior,Beta Blocker
+P0736,V01884,Adult,Routine Checkup
+P0737,V01885,Senior,Routine Checkup
+P0738,V01886,Young,Routine Checkup
+P0739,V01887,Adult,Routine Checkup
+P0739,V01888,Adult,Routine Checkup
+P0739,V01889,Adult,Kidney Disease
+P0739,V01890,Adult,Routine Checkup
+P0740,V01891,Young,Hypertension
+P0740,V01891,Young,Lisinopril
+P0740,V01891,Young,Kidney Disease
+P0741,V01892,Adult,Routine Checkup
+P0741,V01893,Adult,Allergy
+P0742,V01894,Adult,Routine Checkup
+P0742,V01895,Adult,Routine Checkup
+P0743,V01896,Young,Hypertension
+P0743,V01896,Young,Lisinopril
+P0743,V01897,Young,Hypertension
+P0743,V01897,Young,Lisinopril
+P0743,V01898,Young,Hypertension
+P0743,V01898,Young,Allergy
+P0744,V01899,Senior,Diabetes
+P0744,V01899,Senior,Metformin
+P0744,V01899,Senior,Hypertension
+P0744,V01899,Senior,Lisinopril
+P0744,V01899,Senior,Heart Disease
+P0744,V01899,Senior,Statin
+P0744,V01899,Senior,Beta Blocker
+P0744,V01900,Senior,Diabetes
+P0744,V01900,Senior,Metformin
+P0744,V01900,Senior,Hypertension
+P0744,V01900,Senior,Heart Disease
+P0744,V01900,Senior,Statin
+P0744,V01900,Senior,Beta Blocker
+P0744,V01900,Senior,Allergy
+P0744,V01901,Senior,Diabetes
+P0744,V01901,Senior,Metformin
+P0744,V01901,Senior,Hypertension
+P0744,V01901,Senior,Lisinopril
+P0744,V01901,Senior,Heart Disease
+P0744,V01901,Senior,Statin
+P0744,V01901,Senior,Beta Blocker
+P0744,V01901,Senior,Allergy
+P0744,V01902,Senior,Diabetes
+P0744,V01902,Senior,Metformin
+P0744,V01902,Senior,Hypertension
+P0744,V01902,Senior,Heart Disease
+P0744,V01902,Senior,Statin
+P0744,V01902,Senior,Beta Blocker
+P0745,V01903,Adult,Routine Checkup
+P0745,V01904,Adult,Routine Checkup
+P0745,V01905,Adult,Routine Checkup
+P0746,V01906,Adult,Routine Checkup
+P0746,V01907,Adult,Routine Checkup
+P0746,V01908,Adult,Allergy
+P0746,V01909,Adult,Routine Checkup
+P0747,V01910,Adult,Hypertension
+P0747,V01910,Adult,Lisinopril
+P0747,V01911,Adult,Hypertension
+P0747,V01912,Adult,Hypertension
+P0747,V01912,Adult,Lisinopril
+P0747,V01912,Adult,Allergy
+P0748,V01913,Senior,Diabetes
+P0748,V01913,Senior,Metformin
+P0748,V01913,Senior,Hypertension
+P0748,V01913,Senior,Lisinopril
+P0748,V01913,Senior,Heart Disease
+P0748,V01913,Senior,Statin
+P0748,V01914,Senior,Diabetes
+P0748,V01914,Senior,Hypertension
+P0748,V01914,Senior,Lisinopril
+P0748,V01914,Senior,Heart Disease
+P0748,V01914,Senior,Statin
+P0748,V01914,Senior,Beta Blocker
+P0748,V01915,Senior,Diabetes
+P0748,V01915,Senior,Hypertension
+P0748,V01915,Senior,Lisinopril
+P0748,V01915,Senior,Heart Disease
+P0748,V01915,Senior,Statin
+P0748,V01915,Senior,Beta Blocker
+P0748,V01915,Senior,Allergy
+P0748,V01916,Senior,Diabetes
+P0748,V01916,Senior,Hypertension
+P0748,V01916,Senior,Heart Disease
+P0748,V01916,Senior,Statin
+P0748,V01916,Senior,Beta Blocker
+P0749,V01917,Senior,Diabetes
+P0749,V01917,Senior,Metformin
+P0749,V01917,Senior,Hypertension
+P0749,V01918,Senior,Diabetes
+P0749,V01918,Senior,Metformin
+P0749,V01918,Senior,Hypertension
+P0749,V01918,Senior,Lisinopril
+P0750,V01919,Adult,Kidney Disease
+P0750,V01920,Adult,Routine Checkup
+P0750,V01921,Adult,Allergy
+P0751,V01922,Young,Hypertension
+P0751,V01922,Young,Lisinopril
+P0751,V01923,Young,Hypertension
+P0752,V01924,Senior,Diabetes
+P0752,V01924,Senior,Metformin
+P0752,V01924,Senior,Hypertension
+P0752,V01924,Senior,Lisinopril
+P0753,V01925,Adult,Hypertension
+P0753,V01925,Adult,Lisinopril
+P0753,V01926,Adult,Hypertension
+P0753,V01926,Adult,Lisinopril
+P0753,V01927,Adult,Hypertension
+P0753,V01927,Adult,Lisinopril
+P0753,V01928,Adult,Hypertension
+P0754,V01929,Adult,Routine Checkup
+P0754,V01930,Adult,Routine Checkup
+P0755,V01931,Senior,Routine Checkup
+P0755,V01932,Senior,Routine Checkup
+P0755,V01933,Senior,Routine Checkup
+P0755,V01934,Senior,Routine Checkup
+P0756,V01935,Young,Routine Checkup
+P0757,V01936,Senior,Routine Checkup
+P0757,V01937,Senior,Routine Checkup
+P0757,V01938,Senior,Routine Checkup
+P0757,V01939,Senior,Routine Checkup
+P0758,V01940,Young,Routine Checkup
+P0758,V01941,Young,Routine Checkup
+P0758,V01942,Young,Routine Checkup
+P0759,V01943,Senior,Diabetes
+P0759,V01943,Senior,Hypertension
+P0759,V01943,Senior,Heart Disease
+P0759,V01943,Senior,Statin
+P0759,V01943,Senior,Beta Blocker
+P0759,V01944,Senior,Diabetes
+P0759,V01944,Senior,Metformin
+P0759,V01944,Senior,Hypertension
+P0759,V01944,Senior,Lisinopril
+P0759,V01944,Senior,Heart Disease
+P0759,V01944,Senior,Statin
+P0759,V01944,Senior,Beta Blocker
+P0759,V01945,Senior,Diabetes
+P0759,V01945,Senior,Metformin
+P0759,V01945,Senior,Hypertension
+P0759,V01945,Senior,Heart Disease
+P0759,V01945,Senior,Statin
+P0759,V01945,Senior,Beta Blocker
+P0760,V01946,Senior,Routine Checkup
+P0760,V01947,Senior,Routine Checkup
+P0761,V01948,Senior,Routine Checkup
+P0761,V01949,Senior,Routine Checkup
+P0761,V01950,Senior,Allergy
+P0761,V01951,Senior,Routine Checkup
+P0762,V01952,Young,Hypertension
+P0762,V01952,Young,Allergy
+P0763,V01953,Senior,Routine Checkup
+P0763,V01954,Senior,Allergy
+P0763,V01955,Senior,Routine Checkup
+P0763,V01956,Senior,Routine Checkup
+P0764,V01957,Adult,Hypertension
+P0764,V01957,Adult,Lisinopril
+P0765,V01958,Senior,Routine Checkup
+P0765,V01959,Senior,Routine Checkup
+P0766,V01960,Young,Routine Checkup
+P0766,V01961,Young,Routine Checkup
+P0767,V01962,Senior,Kidney Disease
+P0767,V01963,Senior,Routine Checkup
+P0768,V01964,Adult,Hypertension
+P0768,V01964,Adult,Allergy
+P0768,V01965,Adult,Hypertension
+P0768,V01965,Adult,Allergy
+P0768,V01966,Adult,Hypertension
+P0768,V01966,Adult,Lisinopril
+P0768,V01967,Adult,Hypertension
+P0768,V01967,Adult,Lisinopril
+P0769,V01968,Young,Routine Checkup
+P0770,V01969,Senior,Allergy
+P0770,V01970,Senior,Routine Checkup
+P0771,V01971,Adult,Routine Checkup
+P0771,V01972,Adult,Routine Checkup
+P0771,V01973,Adult,Routine Checkup
+P0772,V01974,Senior,Hypertension
+P0772,V01974,Senior,Lisinopril
+P0772,V01975,Senior,Hypertension
+P0773,V01976,Senior,Diabetes
+P0773,V01976,Senior,Hypertension
+P0773,V01977,Senior,Diabetes
+P0773,V01977,Senior,Metformin
+P0773,V01977,Senior,Hypertension
+P0774,V01978,Adult,Routine Checkup
+P0774,V01979,Adult,Routine Checkup
+P0774,V01980,Adult,Routine Checkup
+P0775,V01981,Senior,Diabetes
+P0775,V01981,Senior,Metformin
+P0775,V01981,Senior,Hypertension
+P0775,V01981,Senior,Lisinopril
+P0775,V01981,Senior,Asthma
+P0775,V01981,Senior,Inhaler
+P0775,V01981,Senior,Steroid
+P0776,V01982,Senior,Diabetes
+P0776,V01982,Senior,Metformin
+P0776,V01982,Senior,Allergy
+P0776,V01983,Senior,Diabetes
+P0776,V01983,Senior,Metformin
+P0776,V01983,Senior,Allergy
+P0776,V01984,Senior,Diabetes
+P0776,V01985,Senior,Diabetes
+P0777,V01986,Adult,Routine Checkup
+P0777,V01987,Adult,Routine Checkup
+P0777,V01988,Adult,Kidney Disease
+P0777,V01989,Adult,Routine Checkup
+P0778,V01990,Young,Allergy
+P0778,V01991,Young,Routine Checkup
+P0778,V01992,Young,Routine Checkup
+P0778,V01993,Young,Routine Checkup
+P0779,V01994,Senior,Hypertension
+P0779,V01994,Senior,Lisinopril
+P0779,V01995,Senior,Hypertension
+P0779,V01995,Senior,Lisinopril
+P0779,V01996,Senior,Hypertension
+P0779,V01996,Senior,Allergy
+P0779,V01996,Senior,Kidney Disease
+P0779,V01997,Senior,Hypertension
+P0780,V01998,Adult,Asthma
+P0780,V01998,Adult,Inhaler
+P0780,V01998,Adult,Allergy
+P0780,V01999,Adult,Asthma
+P0780,V01999,Adult,Inhaler
+P0781,V02000,Adult,Routine Checkup
+P0781,V02001,Adult,Routine Checkup
+P0781,V02002,Adult,Routine Checkup
+P0781,V02003,Adult,Routine Checkup
+P0782,V02004,Young,Allergy
+P0782,V02005,Young,Routine Checkup
+P0782,V02006,Young,Routine Checkup
+P0782,V02007,Young,Kidney Disease
+P0783,V02008,Adult,Routine Checkup
+P0784,V02009,Adult,Routine Checkup
+P0785,V02010,Young,Hypertension
+P0785,V02010,Young,Lisinopril
+P0785,V02011,Young,Hypertension
+P0785,V02012,Young,Hypertension
+P0785,V02012,Young,Lisinopril
+P0786,V02013,Senior,Routine Checkup
+P0786,V02014,Senior,Routine Checkup
+P0786,V02015,Senior,Routine Checkup
+P0786,V02016,Senior,Routine Checkup
+P0787,V02017,Young,Routine Checkup
+P0788,V02018,Adult,Routine Checkup
+P0788,V02019,Adult,Routine Checkup
+P0789,V02020,Adult,Allergy
+P0789,V02021,Adult,Routine Checkup
+P0790,V02022,Young,Hypertension
+P0790,V02023,Young,Hypertension
+P0790,V02023,Young,Lisinopril
+P0791,V02024,Senior,Asthma
+P0791,V02024,Senior,Inhaler
+P0791,V02025,Senior,Asthma
+P0791,V02025,Senior,Inhaler
+P0791,V02025,Senior,Allergy
+P0791,V02026,Senior,Asthma
+P0791,V02026,Senior,Inhaler
+P0792,V02027,Adult,Heart Disease
+P0792,V02027,Adult,Statin
+P0792,V02027,Adult,Beta Blocker
+P0792,V02027,Adult,Allergy
+P0792,V02028,Adult,Heart Disease
+P0792,V02028,Adult,Statin
+P0792,V02028,Adult,Beta Blocker
+P0793,V02029,Senior,Allergy
+P0793,V02030,Senior,Allergy
+P0793,V02031,Senior,Routine Checkup
+P0793,V02032,Senior,Routine Checkup
+P0794,V02033,Adult,Allergy
+P0794,V02034,Adult,Allergy
+P0794,V02035,Adult,Routine Checkup
+P0794,V02036,Adult,Routine Checkup
+P0795,V02037,Senior,Heart Disease
+P0795,V02037,Senior,Statin
+P0795,V02037,Senior,Beta Blocker
+P0796,V02038,Adult,Routine Checkup
+P0796,V02039,Adult,Routine Checkup
+P0796,V02040,Adult,Routine Checkup
+P0796,V02041,Adult,Routine Checkup
+P0797,V02042,Senior,Heart Disease
+P0797,V02042,Senior,Statin
+P0797,V02042,Senior,Beta Blocker
+P0797,V02043,Senior,Heart Disease
+P0797,V02043,Senior,Statin
+P0797,V02043,Senior,Beta Blocker
+P0797,V02044,Senior,Heart Disease
+P0797,V02044,Senior,Statin
+P0797,V02044,Senior,Beta Blocker
+P0798,V02045,Senior,Routine Checkup
+P0799,V02046,Senior,Diabetes
+P0799,V02046,Senior,Metformin
+P0799,V02046,Senior,Hypertension
+P0799,V02046,Senior,Lisinopril
+P0799,V02046,Senior,Heart Disease
+P0799,V02046,Senior,Statin
+P0799,V02046,Senior,Beta Blocker
+P0799,V02047,Senior,Diabetes
+P0799,V02047,Senior,Metformin
+P0799,V02047,Senior,Hypertension
+P0799,V02047,Senior,Lisinopril
+P0799,V02047,Senior,Heart Disease
+P0799,V02047,Senior,Statin
+P0799,V02047,Senior,Beta Blocker
+P0800,V02048,Senior,Hypertension
+P0800,V02048,Senior,Lisinopril
+P0801,V02049,Adult,Allergy
+P0801,V02050,Adult,Routine Checkup
+P0801,V02051,Adult,Kidney Disease
+P0801,V02052,Adult,Routine Checkup
+P0802,V02053,Adult,Routine Checkup
+P0802,V02054,Adult,Routine Checkup
+P0802,V02055,Adult,Routine Checkup
+P0802,V02056,Adult,Routine Checkup
+P0803,V02057,Senior,Routine Checkup
+P0803,V02058,Senior,Routine Checkup
+P0803,V02059,Senior,Routine Checkup
+P0804,V02060,Senior,Hypertension
+P0804,V02060,Senior,Lisinopril
+P0804,V02061,Senior,Hypertension
+P0804,V02061,Senior,Lisinopril
+P0804,V02062,Senior,Hypertension
+P0804,V02063,Senior,Hypertension
+P0805,V02064,Senior,Hypertension
+P0805,V02064,Senior,Lisinopril
+P0805,V02065,Senior,Hypertension
+P0805,V02065,Senior,Lisinopril
+P0805,V02065,Senior,Allergy
+P0806,V02066,Young,Diabetes
+P0806,V02066,Young,Metformin
+P0806,V02066,Young,Allergy
+P0806,V02067,Young,Diabetes
+P0806,V02067,Young,Metformin
+P0807,V02068,Young,Asthma
+P0807,V02068,Young,Inhaler
+P0807,V02069,Young,Asthma
+P0807,V02069,Young,Inhaler
+P0807,V02069,Young,Allergy
+P0807,V02070,Young,Asthma
+P0807,V02070,Young,Inhaler
+P0807,V02070,Young,Allergy
+P0808,V02071,Young,Routine Checkup
+P0808,V02072,Young,Routine Checkup
+P0809,V02073,Young,Routine Checkup
+P0809,V02074,Young,Routine Checkup
+P0810,V02075,Senior,Hypertension
+P0810,V02076,Senior,Hypertension
+P0810,V02076,Senior,Lisinopril
+P0811,V02077,Young,Routine Checkup
+P0811,V02078,Young,Routine Checkup
+P0811,V02079,Young,Routine Checkup
+P0811,V02080,Young,Routine Checkup
+P0812,V02081,Adult,Routine Checkup
+P0812,V02082,Adult,Allergy
+P0812,V02083,Adult,Kidney Disease
+P0813,V02084,Senior,Diabetes
+P0813,V02084,Senior,Hypertension
+P0813,V02085,Senior,Diabetes
+P0813,V02085,Senior,Hypertension
+P0813,V02085,Senior,Lisinopril
+P0813,V02085,Senior,Allergy
+P0813,V02086,Senior,Diabetes
+P0813,V02086,Senior,Metformin
+P0813,V02086,Senior,Hypertension
+P0814,V02087,Senior,Routine Checkup
+P0814,V02088,Senior,Routine Checkup
+P0814,V02089,Senior,Allergy
+P0814,V02090,Senior,Routine Checkup
+P0815,V02091,Young,Routine Checkup
+P0815,V02092,Young,Routine Checkup
+P0816,V02093,Senior,Diabetes
+P0816,V02093,Senior,Metformin
+P0816,V02093,Senior,Hypertension
+P0816,V02093,Senior,Lisinopril
+P0816,V02093,Senior,Asthma
+P0816,V02093,Senior,Inhaler
+P0817,V02094,Adult,Diabetes
+P0817,V02094,Adult,Metformin
+P0817,V02094,Adult,Asthma
+P0817,V02094,Adult,Inhaler
+P0817,V02095,Adult,Diabetes
+P0817,V02095,Adult,Asthma
+P0817,V02095,Adult,Inhaler
+P0817,V02096,Adult,Diabetes
+P0817,V02096,Adult,Asthma
+P0817,V02096,Adult,Inhaler
+P0817,V02096,Adult,Allergy
+P0818,V02097,Adult,Allergy
+P0818,V02098,Adult,Routine Checkup
+P0818,V02099,Adult,Routine Checkup
+P0818,V02100,Adult,Routine Checkup
+P0819,V02101,Adult,Asthma
+P0819,V02101,Adult,Inhaler
+P0820,V02102,Young,Asthma
+P0820,V02102,Young,Inhaler
+P0820,V02102,Young,Allergy
+P0820,V02103,Young,Asthma
+P0820,V02103,Young,Inhaler
+P0820,V02103,Young,Steroid
+P0820,V02104,Young,Asthma
+P0820,V02104,Young,Inhaler
+P0820,V02104,Young,Allergy
+P0821,V02105,Senior,Diabetes
+P0821,V02105,Senior,Metformin
+P0821,V02105,Senior,Hypertension
+P0821,V02105,Senior,Lisinopril
+P0821,V02105,Senior,Asthma
+P0821,V02105,Senior,Inhaler
+P0821,V02105,Senior,Steroid
+P0821,V02105,Senior,Allergy
+P0822,V02106,Adult,Routine Checkup
+P0822,V02107,Adult,Routine Checkup
+P0822,V02108,Adult,Routine Checkup
+P0822,V02109,Adult,Routine Checkup
+P0823,V02110,Young,Routine Checkup
+P0824,V02111,Adult,Hypertension
+P0824,V02111,Adult,Allergy
+P0824,V02112,Adult,Hypertension
+P0824,V02113,Adult,Hypertension
+P0824,V02113,Adult,Allergy
+P0824,V02114,Adult,Hypertension
+P0825,V02115,Adult,Diabetes
+P0825,V02115,Adult,Hypertension
+P0825,V02116,Adult,Diabetes
+P0825,V02116,Adult,Metformin
+P0825,V02116,Adult,Hypertension
+P0825,V02117,Adult,Diabetes
+P0825,V02117,Adult,Metformin
+P0825,V02117,Adult,Hypertension
+P0825,V02117,Adult,Lisinopril
+P0825,V02117,Adult,Kidney Disease
+P0825,V02118,Adult,Diabetes
+P0825,V02118,Adult,Metformin
+P0825,V02118,Adult,Hypertension
+P0825,V02118,Adult,Lisinopril
+P0826,V02119,Young,Allergy
+P0827,V02120,Senior,Routine Checkup
+P0828,V02121,Young,Routine Checkup
+P0829,V02122,Senior,Asthma
+P0829,V02122,Senior,Inhaler
+P0829,V02122,Senior,Steroid
+P0829,V02123,Senior,Asthma
+P0829,V02123,Senior,Inhaler
+P0830,V02124,Adult,Allergy
+P0830,V02125,Adult,Allergy
+P0830,V02126,Adult,Routine Checkup
+P0830,V02127,Adult,Routine Checkup
+P0831,V02128,Adult,Hypertension
+P0831,V02129,Adult,Hypertension
+P0831,V02129,Adult,Lisinopril
+P0831,V02129,Adult,Allergy
+P0832,V02130,Adult,Hypertension
+P0833,V02131,Senior,Heart Disease
+P0833,V02131,Senior,Statin
+P0833,V02131,Senior,Beta Blocker
+P0834,V02132,Adult,Diabetes
+P0834,V02132,Adult,Metformin
+P0834,V02132,Adult,Hypertension
+P0834,V02132,Adult,Lisinopril
+P0834,V02132,Adult,Asthma
+P0834,V02132,Adult,Inhaler
+P0834,V02132,Adult,Allergy
+P0834,V02133,Adult,Diabetes
+P0834,V02133,Adult,Metformin
+P0834,V02133,Adult,Hypertension
+P0834,V02133,Adult,Asthma
+P0834,V02133,Adult,Inhaler
+P0835,V02134,Senior,Heart Disease
+P0835,V02134,Senior,Statin
+P0835,V02134,Senior,Allergy
+P0835,V02135,Senior,Heart Disease
+P0835,V02135,Senior,Statin
+P0835,V02135,Senior,Beta Blocker
+P0835,V02136,Senior,Heart Disease
+P0835,V02136,Senior,Statin
+P0835,V02136,Senior,Beta Blocker
+P0836,V02137,Senior,Diabetes
+P0836,V02137,Senior,Hypertension
+P0836,V02137,Senior,Heart Disease
+P0836,V02137,Senior,Statin
+P0837,V02138,Adult,Routine Checkup
+P0837,V02139,Adult,Routine Checkup
+P0838,V02140,Adult,Routine Checkup
+P0839,V02141,Senior,Allergy
+P0839,V02141,Senior,Kidney Disease
+P0839,V02142,Senior,Allergy
+P0839,V02143,Senior,Routine Checkup
+P0840,V02144,Young,Asthma
+P0840,V02144,Young,Inhaler
+P0840,V02145,Young,Asthma
+P0840,V02145,Young,Inhaler
+P0840,V02145,Young,Steroid
+P0840,V02146,Young,Asthma
+P0840,V02146,Young,Inhaler
+P0840,V02147,Young,Asthma
+P0840,V02147,Young,Inhaler
+P0841,V02148,Young,Routine Checkup
+P0841,V02149,Young,Routine Checkup
+P0842,V02150,Adult,Diabetes
+P0842,V02150,Adult,Metformin
+P0842,V02150,Adult,Hypertension
+P0842,V02150,Adult,Allergy
+P0842,V02151,Adult,Diabetes
+P0842,V02151,Adult,Metformin
+P0842,V02151,Adult,Hypertension
+P0842,V02152,Adult,Diabetes
+P0842,V02152,Adult,Metformin
+P0842,V02152,Adult,Hypertension
+P0842,V02152,Adult,Lisinopril
+P0843,V02153,Young,Routine Checkup
+P0843,V02154,Young,Routine Checkup
+P0843,V02155,Young,Allergy
+P0843,V02156,Young,Routine Checkup
+P0844,V02157,Senior,Heart Disease
+P0844,V02157,Senior,Statin
+P0844,V02157,Senior,Beta Blocker
+P0844,V02157,Senior,Allergy
+P0845,V02158,Senior,Kidney Disease
+P0845,V02159,Senior,Routine Checkup
+P0845,V02160,Senior,Routine Checkup
+P0845,V02161,Senior,Routine Checkup
+P0846,V02162,Senior,Diabetes
+P0846,V02162,Senior,Metformin
+P0846,V02162,Senior,Hypertension
+P0846,V02162,Senior,Lisinopril
+P0846,V02163,Senior,Diabetes
+P0846,V02163,Senior,Metformin
+P0846,V02163,Senior,Hypertension
+P0846,V02164,Senior,Diabetes
+P0846,V02164,Senior,Metformin
+P0846,V02164,Senior,Hypertension
+P0846,V02164,Senior,Lisinopril
+P0847,V02165,Adult,Hypertension
+P0847,V02165,Adult,Allergy
+P0847,V02166,Adult,Hypertension
+P0847,V02166,Adult,Lisinopril
+P0848,V02167,Senior,Diabetes
+P0848,V02167,Senior,Hypertension
+P0848,V02167,Senior,Lisinopril
+P0848,V02168,Senior,Diabetes
+P0848,V02168,Senior,Metformin
+P0848,V02168,Senior,Hypertension
+P0848,V02168,Senior,Lisinopril
+P0849,V02169,Senior,Asthma
+P0849,V02169,Senior,Inhaler
+P0849,V02169,Senior,Steroid
+P0850,V02170,Adult,Routine Checkup
+P0850,V02171,Adult,Routine Checkup
+P0850,V02172,Adult,Routine Checkup
+P0851,V02173,Senior,Diabetes
+P0851,V02173,Senior,Metformin
+P0851,V02173,Senior,Asthma
+P0851,V02173,Senior,Inhaler
+P0851,V02173,Senior,Steroid
+P0852,V02174,Senior,Diabetes
+P0852,V02174,Senior,Metformin
+P0852,V02174,Senior,Hypertension
+P0852,V02174,Senior,Lisinopril
+P0853,V02175,Young,Routine Checkup
+P0854,V02176,Adult,Hypertension
+P0854,V02176,Adult,Allergy
+P0854,V02177,Adult,Hypertension
+P0854,V02177,Adult,Lisinopril
+P0854,V02178,Adult,Hypertension
+P0854,V02178,Adult,Lisinopril
+P0854,V02178,Adult,Allergy
+P0854,V02179,Adult,Hypertension
+P0854,V02179,Adult,Lisinopril
+P0854,V02179,Adult,Allergy
+P0855,V02180,Young,Routine Checkup
+P0855,V02181,Young,Routine Checkup
+P0855,V02182,Young,Routine Checkup
+P0855,V02183,Young,Routine Checkup
+P0856,V02184,Senior,Diabetes
+P0856,V02184,Senior,Metformin
+P0856,V02185,Senior,Diabetes
+P0856,V02185,Senior,Metformin
+P0856,V02186,Senior,Diabetes
+P0856,V02186,Senior,Metformin
+P0856,V02186,Senior,Allergy
+P0857,V02187,Senior,Asthma
+P0857,V02187,Senior,Inhaler
+P0857,V02187,Senior,Steroid
+P0857,V02187,Senior,Allergy
+P0857,V02188,Senior,Asthma
+P0857,V02188,Senior,Inhaler
+P0857,V02189,Senior,Asthma
+P0857,V02189,Senior,Inhaler
+P0858,V02190,Adult,Hypertension
+P0858,V02190,Adult,Lisinopril
+P0859,V02191,Adult,Routine Checkup
+P0859,V02192,Adult,Routine Checkup
+P0859,V02193,Adult,Routine Checkup
+P0859,V02194,Adult,Routine Checkup
+P0860,V02195,Adult,Hypertension
+P0860,V02195,Adult,Lisinopril
+P0860,V02195,Adult,Asthma
+P0860,V02195,Adult,Inhaler
+P0860,V02195,Adult,Steroid
+P0860,V02196,Adult,Hypertension
+P0860,V02196,Adult,Lisinopril
+P0860,V02196,Adult,Asthma
+P0860,V02196,Adult,Inhaler
+P0860,V02196,Adult,Steroid
+P0860,V02197,Adult,Hypertension
+P0860,V02197,Adult,Asthma
+P0860,V02197,Adult,Inhaler
+P0861,V02198,Adult,Routine Checkup
+P0861,V02199,Adult,Routine Checkup
+P0861,V02200,Adult,Routine Checkup
+P0862,V02201,Young,Routine Checkup
+P0862,V02202,Young,Routine Checkup
+P0863,V02203,Senior,Diabetes
+P0863,V02203,Senior,Hypertension
+P0863,V02203,Senior,Lisinopril
+P0863,V02203,Senior,Asthma
+P0863,V02203,Senior,Inhaler
+P0863,V02204,Senior,Diabetes
+P0863,V02204,Senior,Metformin
+P0863,V02204,Senior,Hypertension
+P0863,V02204,Senior,Lisinopril
+P0863,V02204,Senior,Asthma
+P0863,V02204,Senior,Inhaler
+P0863,V02204,Senior,Steroid
+P0863,V02205,Senior,Diabetes
+P0863,V02205,Senior,Hypertension
+P0863,V02205,Senior,Lisinopril
+P0863,V02205,Senior,Asthma
+P0863,V02205,Senior,Inhaler
+P0863,V02205,Senior,Steroid
+P0863,V02206,Senior,Diabetes
+P0863,V02206,Senior,Metformin
+P0863,V02206,Senior,Hypertension
+P0863,V02206,Senior,Lisinopril
+P0863,V02206,Senior,Asthma
+P0863,V02206,Senior,Inhaler
+P0864,V02207,Young,Allergy
+P0865,V02208,Senior,Routine Checkup
+P0865,V02209,Senior,Routine Checkup
+P0866,V02210,Senior,Hypertension
+P0866,V02210,Senior,Heart Disease
+P0866,V02210,Senior,Statin
+P0866,V02210,Senior,Beta Blocker
+P0866,V02211,Senior,Hypertension
+P0866,V02211,Senior,Heart Disease
+P0866,V02211,Senior,Statin
+P0866,V02211,Senior,Beta Blocker
+P0866,V02212,Senior,Hypertension
+P0866,V02212,Senior,Lisinopril
+P0866,V02212,Senior,Heart Disease
+P0866,V02212,Senior,Statin
+P0866,V02212,Senior,Beta Blocker
+P0866,V02212,Senior,Kidney Disease
+P0867,V02213,Senior,Routine Checkup
+P0867,V02214,Senior,Routine Checkup
+P0868,V02215,Senior,Hypertension
+P0868,V02215,Senior,Heart Disease
+P0868,V02215,Senior,Statin
+P0868,V02215,Senior,Beta Blocker
+P0868,V02216,Senior,Hypertension
+P0868,V02216,Senior,Lisinopril
+P0868,V02216,Senior,Heart Disease
+P0868,V02216,Senior,Statin
+P0868,V02216,Senior,Beta Blocker
+P0868,V02217,Senior,Hypertension
+P0868,V02217,Senior,Lisinopril
+P0868,V02217,Senior,Heart Disease
+P0868,V02217,Senior,Statin
+P0868,V02217,Senior,Beta Blocker
+P0868,V02218,Senior,Hypertension
+P0868,V02218,Senior,Lisinopril
+P0868,V02218,Senior,Heart Disease
+P0868,V02218,Senior,Statin
+P0868,V02218,Senior,Beta Blocker
+P0869,V02219,Senior,Routine Checkup
+P0869,V02220,Senior,Routine Checkup
+P0870,V02221,Senior,Diabetes
+P0870,V02221,Senior,Metformin
+P0870,V02221,Senior,Hypertension
+P0870,V02221,Senior,Heart Disease
+P0870,V02221,Senior,Statin
+P0870,V02221,Senior,Beta Blocker
+P0870,V02222,Senior,Diabetes
+P0870,V02222,Senior,Metformin
+P0870,V02222,Senior,Hypertension
+P0870,V02222,Senior,Lisinopril
+P0870,V02222,Senior,Heart Disease
+P0870,V02222,Senior,Statin
+P0870,V02222,Senior,Beta Blocker
+P0870,V02222,Senior,Allergy
+P0870,V02223,Senior,Diabetes
+P0870,V02223,Senior,Metformin
+P0870,V02223,Senior,Hypertension
+P0870,V02223,Senior,Lisinopril
+P0870,V02223,Senior,Heart Disease
+P0870,V02223,Senior,Statin
+P0870,V02223,Senior,Beta Blocker
+P0870,V02224,Senior,Diabetes
+P0870,V02224,Senior,Metformin
+P0870,V02224,Senior,Hypertension
+P0870,V02224,Senior,Heart Disease
+P0870,V02224,Senior,Statin
+P0871,V02225,Adult,Allergy
+P0871,V02226,Adult,Allergy
+P0871,V02227,Adult,Routine Checkup
+P0871,V02228,Adult,Allergy
+P0872,V02229,Senior,Routine Checkup
+P0872,V02230,Senior,Allergy
+P0872,V02231,Senior,Routine Checkup
+P0872,V02232,Senior,Routine Checkup
+P0873,V02233,Young,Routine Checkup
+P0873,V02234,Young,Routine Checkup
+P0874,V02235,Adult,Routine Checkup
+P0874,V02236,Adult,Allergy
+P0874,V02237,Adult,Allergy
+P0875,V02238,Young,Hypertension
+P0875,V02238,Young,Lisinopril
+P0875,V02238,Young,Allergy
+P0875,V02239,Young,Hypertension
+P0875,V02239,Young,Lisinopril
+P0876,V02240,Adult,Allergy
+P0876,V02241,Adult,Routine Checkup
+P0877,V02242,Adult,Routine Checkup
+P0878,V02243,Young,Allergy
+P0878,V02244,Young,Routine Checkup
+P0878,V02245,Young,Routine Checkup
+P0878,V02246,Young,Routine Checkup
+P0879,V02247,Adult,Routine Checkup
+P0879,V02248,Adult,Routine Checkup
+P0880,V02249,Senior,Allergy
+P0880,V02250,Senior,Allergy
+P0880,V02251,Senior,Routine Checkup
+P0881,V02252,Young,Routine Checkup
+P0881,V02253,Young,Routine Checkup
+P0881,V02254,Young,Allergy
+P0881,V02255,Young,Routine Checkup
+P0882,V02256,Senior,Routine Checkup
+P0883,V02257,Senior,Diabetes
+P0883,V02257,Senior,Hypertension
+P0883,V02257,Senior,Lisinopril
+P0883,V02258,Senior,Diabetes
+P0883,V02258,Senior,Metformin
+P0883,V02258,Senior,Hypertension
+P0883,V02259,Senior,Diabetes
+P0883,V02259,Senior,Hypertension
+P0883,V02259,Senior,Lisinopril
+P0883,V02260,Senior,Diabetes
+P0883,V02260,Senior,Hypertension
+P0883,V02260,Senior,Lisinopril
+P0883,V02260,Senior,Kidney Disease
+P0884,V02261,Young,Routine Checkup
+P0884,V02262,Young,Allergy
+P0884,V02263,Young,Routine Checkup
+P0884,V02264,Young,Routine Checkup
+P0885,V02265,Senior,Diabetes
+P0885,V02265,Senior,Metformin
+P0885,V02265,Senior,Hypertension
+P0885,V02265,Senior,Lisinopril
+P0885,V02265,Senior,Allergy
+P0885,V02266,Senior,Diabetes
+P0885,V02266,Senior,Metformin
+P0885,V02266,Senior,Hypertension
+P0885,V02266,Senior,Allergy
+P0885,V02267,Senior,Diabetes
+P0885,V02267,Senior,Hypertension
+P0885,V02267,Senior,Allergy
+P0885,V02268,Senior,Diabetes
+P0885,V02268,Senior,Hypertension
+P0885,V02268,Senior,Lisinopril
+P0886,V02269,Young,Routine Checkup
+P0886,V02270,Young,Routine Checkup
+P0886,V02271,Young,Routine Checkup
+P0886,V02272,Young,Routine Checkup
+P0887,V02273,Young,Allergy
+P0887,V02274,Young,Allergy
+P0887,V02275,Young,Allergy
+P0887,V02276,Young,Routine Checkup
+P0888,V02277,Senior,Hypertension
+P0888,V02277,Senior,Lisinopril
+P0888,V02277,Senior,Allergy
+P0888,V02278,Senior,Hypertension
+P0888,V02279,Senior,Hypertension
+P0888,V02279,Senior,Lisinopril
+P0888,V02279,Senior,Allergy
+P0889,V02280,Senior,Routine Checkup
+P0889,V02281,Senior,Routine Checkup
+P0889,V02282,Senior,Allergy
+P0890,V02283,Senior,Heart Disease
+P0890,V02283,Senior,Statin
+P0890,V02284,Senior,Heart Disease
+P0890,V02284,Senior,Statin
+P0890,V02284,Senior,Beta Blocker
+P0891,V02285,Senior,Diabetes
+P0891,V02285,Senior,Metformin
+P0891,V02285,Senior,Hypertension
+P0891,V02286,Senior,Diabetes
+P0891,V02286,Senior,Metformin
+P0891,V02286,Senior,Hypertension
+P0891,V02286,Senior,Lisinopril
+P0892,V02287,Young,Routine Checkup
+P0893,V02288,Senior,Routine Checkup
+P0893,V02289,Senior,Allergy
+P0893,V02290,Senior,Routine Checkup
+P0893,V02291,Senior,Routine Checkup
+P0894,V02292,Adult,Allergy
+P0895,V02293,Adult,Asthma
+P0895,V02293,Adult,Inhaler
+P0895,V02293,Adult,Steroid
+P0896,V02294,Senior,Diabetes
+P0896,V02294,Senior,Metformin
+P0896,V02294,Senior,Hypertension
+P0896,V02295,Senior,Diabetes
+P0896,V02295,Senior,Metformin
+P0896,V02295,Senior,Hypertension
+P0896,V02296,Senior,Diabetes
+P0896,V02296,Senior,Metformin
+P0896,V02296,Senior,Hypertension
+P0896,V02296,Senior,Lisinopril
+P0897,V02297,Adult,Routine Checkup
+P0897,V02298,Adult,Allergy
+P0897,V02299,Adult,Routine Checkup
+P0897,V02300,Adult,Routine Checkup
+P0898,V02301,Young,Routine Checkup
+P0898,V02302,Young,Routine Checkup
+P0898,V02303,Young,Routine Checkup
+P0899,V02304,Adult,Allergy
+P0899,V02305,Adult,Allergy
+P0900,V02306,Adult,Routine Checkup
+P0901,V02307,Adult,Asthma
+P0901,V02307,Adult,Inhaler
+P0901,V02307,Adult,Heart Disease
+P0901,V02307,Adult,Statin
+P0901,V02307,Adult,Allergy
+P0901,V02308,Adult,Asthma
+P0901,V02308,Adult,Inhaler
+P0901,V02308,Adult,Heart Disease
+P0901,V02308,Adult,Statin
+P0901,V02308,Adult,Beta Blocker
+P0901,V02309,Adult,Asthma
+P0901,V02309,Adult,Inhaler
+P0901,V02309,Adult,Heart Disease
+P0901,V02309,Adult,Statin
+P0901,V02309,Adult,Beta Blocker
+P0901,V02310,Adult,Asthma
+P0901,V02310,Adult,Inhaler
+P0901,V02310,Adult,Steroid
+P0901,V02310,Adult,Heart Disease
+P0901,V02310,Adult,Statin
+P0901,V02310,Adult,Beta Blocker
+P0902,V02311,Young,Allergy
+P0902,V02312,Young,Allergy
+P0902,V02313,Young,Routine Checkup
+P0902,V02314,Young,Routine Checkup
+P0903,V02315,Senior,Hypertension
+P0903,V02315,Senior,Lisinopril
+P0903,V02315,Senior,Allergy
+P0903,V02316,Senior,Hypertension
+P0903,V02316,Senior,Lisinopril
+P0903,V02317,Senior,Hypertension
+P0903,V02317,Senior,Lisinopril
+P0903,V02318,Senior,Hypertension
+P0903,V02318,Senior,Lisinopril
+P0904,V02319,Adult,Hypertension
+P0904,V02320,Adult,Hypertension
+P0904,V02320,Adult,Lisinopril
+P0904,V02321,Adult,Hypertension
+P0904,V02321,Adult,Lisinopril
+P0905,V02322,Adult,Routine Checkup
+P0906,V02323,Senior,Diabetes
+P0906,V02323,Senior,Metformin
+P0906,V02323,Senior,Hypertension
+P0906,V02323,Senior,Heart Disease
+P0906,V02323,Senior,Statin
+P0906,V02323,Senior,Beta Blocker
+P0907,V02324,Senior,Routine Checkup
+P0907,V02325,Senior,Allergy
+P0908,V02326,Senior,Diabetes
+P0908,V02327,Senior,Diabetes
+P0908,V02328,Senior,Diabetes
+P0908,V02329,Senior,Diabetes
+P0908,V02329,Senior,Allergy
+P0909,V02330,Adult,Allergy
+P0909,V02331,Adult,Allergy
+P0910,V02332,Adult,Hypertension
+P0910,V02332,Adult,Lisinopril
+P0910,V02333,Adult,Hypertension
+P0910,V02333,Adult,Lisinopril
+P0911,V02334,Adult,Hypertension
+P0911,V02334,Adult,Lisinopril
+P0911,V02334,Adult,Allergy
+P0912,V02335,Adult,Routine Checkup
+P0912,V02336,Adult,Allergy
+P0913,V02337,Young,Asthma
+P0913,V02337,Young,Inhaler
+P0913,V02337,Young,Steroid
+P0913,V02338,Young,Asthma
+P0913,V02338,Young,Inhaler
+P0914,V02339,Adult,Asthma
+P0914,V02339,Adult,Inhaler
+P0914,V02339,Adult,Allergy
+P0915,V02340,Senior,Routine Checkup
+P0915,V02341,Senior,Allergy
+P0916,V02342,Adult,Asthma
+P0916,V02342,Adult,Inhaler
+P0916,V02342,Adult,Steroid
+P0917,V02343,Adult,Routine Checkup
+P0918,V02344,Senior,Routine Checkup
+P0918,V02345,Senior,Routine Checkup
+P0918,V02346,Senior,Routine Checkup
+P0919,V02347,Senior,Diabetes
+P0919,V02347,Senior,Metformin
+P0919,V02347,Senior,Heart Disease
+P0919,V02347,Senior,Statin
+P0919,V02347,Senior,Beta Blocker
+P0919,V02348,Senior,Diabetes
+P0919,V02348,Senior,Heart Disease
+P0919,V02348,Senior,Statin
+P0919,V02349,Senior,Diabetes
+P0919,V02349,Senior,Metformin
+P0919,V02349,Senior,Heart Disease
+P0919,V02349,Senior,Statin
+P0919,V02349,Senior,Beta Blocker
+P0919,V02350,Senior,Diabetes
+P0919,V02350,Senior,Metformin
+P0919,V02350,Senior,Heart Disease
+P0919,V02350,Senior,Statin
+P0919,V02350,Senior,Beta Blocker
+P0919,V02350,Senior,Allergy
+P0920,V02351,Senior,Diabetes
+P0920,V02351,Senior,Metformin
+P0920,V02351,Senior,Hypertension
+P0920,V02351,Senior,Lisinopril
+P0921,V02352,Senior,Heart Disease
+P0921,V02352,Senior,Statin
+P0921,V02352,Senior,Beta Blocker
+P0922,V02353,Young,Allergy
+P0922,V02354,Young,Routine Checkup
+P0922,V02355,Young,Routine Checkup
+P0923,V02356,Senior,Diabetes
+P0923,V02356,Senior,Hypertension
+P0923,V02357,Senior,Diabetes
+P0923,V02357,Senior,Metformin
+P0923,V02357,Senior,Hypertension
+P0923,V02357,Senior,Lisinopril
+P0923,V02358,Senior,Diabetes
+P0923,V02358,Senior,Metformin
+P0923,V02358,Senior,Hypertension
+P0923,V02358,Senior,Kidney Disease
+P0923,V02359,Senior,Diabetes
+P0923,V02359,Senior,Metformin
+P0923,V02359,Senior,Hypertension
+P0924,V02360,Senior,Routine Checkup
+P0924,V02361,Senior,Allergy
+P0924,V02362,Senior,Allergy
+P0925,V02363,Senior,Asthma
+P0925,V02363,Senior,Inhaler
+P0925,V02363,Senior,Steroid
+P0925,V02364,Senior,Asthma
+P0925,V02364,Senior,Inhaler
+P0925,V02365,Senior,Asthma
+P0925,V02365,Senior,Inhaler
+P0925,V02365,Senior,Steroid
+P0925,V02366,Senior,Asthma
+P0925,V02366,Senior,Inhaler
+P0926,V02367,Adult,Routine Checkup
+P0926,V02368,Adult,Kidney Disease
+P0926,V02369,Adult,Routine Checkup
+P0927,V02370,Senior,Diabetes
+P0927,V02370,Senior,Metformin
+P0927,V02370,Senior,Hypertension
+P0927,V02370,Senior,Lisinopril
+P0927,V02371,Senior,Diabetes
+P0927,V02371,Senior,Metformin
+P0927,V02371,Senior,Hypertension
+P0927,V02371,Senior,Lisinopril
+P0927,V02372,Senior,Diabetes
+P0927,V02372,Senior,Metformin
+P0927,V02372,Senior,Hypertension
+P0927,V02372,Senior,Lisinopril
+P0927,V02372,Senior,Allergy
+P0927,V02373,Senior,Diabetes
+P0927,V02373,Senior,Hypertension
+P0927,V02373,Senior,Lisinopril
+P0928,V02374,Adult,Allergy
+P0928,V02375,Adult,Routine Checkup
+P0928,V02376,Adult,Routine Checkup
+P0929,V02377,Young,Hypertension
+P0930,V02378,Adult,Asthma
+P0930,V02378,Adult,Inhaler
+P0930,V02378,Adult,Steroid
+P0930,V02378,Adult,Allergy
+P0930,V02379,Adult,Asthma
+P0930,V02379,Adult,Inhaler
+P0930,V02380,Adult,Asthma
+P0930,V02380,Adult,Inhaler
+P0930,V02381,Adult,Asthma
+P0930,V02381,Adult,Inhaler
+P0931,V02382,Senior,Diabetes
+P0931,V02382,Senior,Hypertension
+P0931,V02382,Senior,Kidney Disease
+P0931,V02383,Senior,Diabetes
+P0931,V02383,Senior,Hypertension
+P0931,V02383,Senior,Allergy
+P0932,V02384,Senior,Heart Disease
+P0932,V02384,Senior,Statin
+P0932,V02384,Senior,Beta Blocker
+P0933,V02385,Senior,Diabetes
+P0933,V02385,Senior,Metformin
+P0933,V02385,Senior,Heart Disease
+P0933,V02385,Senior,Statin
+P0933,V02386,Senior,Diabetes
+P0933,V02386,Senior,Metformin
+P0933,V02386,Senior,Heart Disease
+P0933,V02386,Senior,Statin
+P0933,V02386,Senior,Beta Blocker
+P0933,V02387,Senior,Diabetes
+P0933,V02387,Senior,Metformin
+P0933,V02387,Senior,Heart Disease
+P0933,V02387,Senior,Statin
+P0933,V02387,Senior,Beta Blocker
+P0933,V02388,Senior,Diabetes
+P0933,V02388,Senior,Heart Disease
+P0933,V02388,Senior,Statin
+P0933,V02388,Senior,Kidney Disease
+P0934,V02389,Young,Diabetes
+P0934,V02389,Young,Metformin
+P0934,V02389,Young,Hypertension
+P0935,V02390,Senior,Routine Checkup
+P0936,V02391,Senior,Hypertension
+P0936,V02391,Senior,Lisinopril
+P0936,V02391,Senior,Asthma
+P0936,V02391,Senior,Inhaler
+P0936,V02391,Senior,Steroid
+P0936,V02391,Senior,Heart Disease
+P0936,V02391,Senior,Statin
+P0937,V02392,Senior,Heart Disease
+P0937,V02392,Senior,Statin
+P0937,V02392,Senior,Beta Blocker
+P0937,V02392,Senior,Allergy
+P0937,V02393,Senior,Heart Disease
+P0937,V02393,Senior,Statin
+P0938,V02394,Young,Routine Checkup
+P0938,V02395,Young,Routine Checkup
+P0939,V02396,Senior,Hypertension
+P0939,V02396,Senior,Asthma
+P0939,V02396,Senior,Inhaler
+P0939,V02396,Senior,Steroid
+P0939,V02396,Senior,Allergy
+P0939,V02397,Senior,Hypertension
+P0939,V02397,Senior,Asthma
+P0939,V02397,Senior,Inhaler
+P0939,V02398,Senior,Hypertension
+P0939,V02398,Senior,Asthma
+P0939,V02398,Senior,Inhaler
+P0939,V02398,Senior,Steroid
+P0939,V02398,Senior,Allergy
+P0939,V02399,Senior,Hypertension
+P0939,V02399,Senior,Asthma
+P0939,V02399,Senior,Inhaler
+P0939,V02399,Senior,Steroid
+P0940,V02400,Adult,Routine Checkup
+P0940,V02401,Adult,Routine Checkup
+P0940,V02402,Adult,Routine Checkup
+P0941,V02403,Young,Allergy
+P0942,V02404,Adult,Diabetes
+P0942,V02404,Adult,Metformin
+P0942,V02404,Adult,Hypertension
+P0942,V02405,Adult,Diabetes
+P0942,V02405,Adult,Hypertension
+P0942,V02406,Adult,Diabetes
+P0942,V02406,Adult,Metformin
+P0942,V02406,Adult,Hypertension
+P0943,V02407,Adult,Routine Checkup
+P0943,V02408,Adult,Routine Checkup
+P0943,V02409,Adult,Routine Checkup
+P0943,V02410,Adult,Routine Checkup
+P0944,V02411,Adult,Allergy
+P0944,V02412,Adult,Routine Checkup
+P0945,V02413,Adult,Asthma
+P0945,V02413,Adult,Inhaler
+P0945,V02413,Adult,Allergy
+P0945,V02414,Adult,Asthma
+P0945,V02414,Adult,Inhaler
+P0945,V02414,Adult,Allergy
+P0946,V02415,Senior,Routine Checkup
+P0946,V02416,Senior,Routine Checkup
+P0947,V02417,Senior,Routine Checkup
+P0948,V02418,Adult,Routine Checkup
+P0948,V02419,Adult,Allergy
+P0949,V02420,Adult,Asthma
+P0949,V02420,Adult,Inhaler
+P0949,V02421,Adult,Asthma
+P0949,V02421,Adult,Inhaler
+P0949,V02421,Adult,Allergy
+P0950,V02422,Young,Routine Checkup
+P0950,V02423,Young,Routine Checkup
+P0950,V02424,Young,Routine Checkup
+P0950,V02425,Young,Routine Checkup
+P0951,V02426,Adult,Kidney Disease
+P0952,V02427,Young,Routine Checkup
+P0952,V02428,Young,Routine Checkup
+P0953,V02429,Senior,Hypertension
+P0953,V02429,Senior,Lisinopril
+P0953,V02430,Senior,Hypertension
+P0953,V02430,Senior,Lisinopril
+P0953,V02431,Senior,Hypertension
+P0953,V02432,Senior,Hypertension
+P0953,V02432,Senior,Lisinopril
+P0954,V02433,Young,Routine Checkup
+P0954,V02434,Young,Routine Checkup
+P0955,V02435,Senior,Diabetes
+P0955,V02435,Senior,Metformin
+P0955,V02435,Senior,Hypertension
+P0955,V02435,Senior,Heart Disease
+P0955,V02435,Senior,Statin
+P0955,V02435,Senior,Beta Blocker
+P0955,V02436,Senior,Diabetes
+P0955,V02436,Senior,Metformin
+P0955,V02436,Senior,Hypertension
+P0955,V02436,Senior,Lisinopril
+P0955,V02436,Senior,Heart Disease
+P0955,V02436,Senior,Statin
+P0955,V02436,Senior,Beta Blocker
+P0955,V02437,Senior,Diabetes
+P0955,V02437,Senior,Hypertension
+P0955,V02437,Senior,Lisinopril
+P0955,V02437,Senior,Heart Disease
+P0955,V02437,Senior,Statin
+P0955,V02437,Senior,Beta Blocker
+P0955,V02438,Senior,Diabetes
+P0955,V02438,Senior,Metformin
+P0955,V02438,Senior,Hypertension
+P0955,V02438,Senior,Heart Disease
+P0955,V02438,Senior,Statin
+P0956,V02439,Senior,Heart Disease
+P0956,V02439,Senior,Statin
+P0956,V02439,Senior,Beta Blocker
+P0956,V02440,Senior,Heart Disease
+P0956,V02440,Senior,Statin
+P0956,V02440,Senior,Beta Blocker
+P0956,V02441,Senior,Heart Disease
+P0956,V02441,Senior,Statin
+P0956,V02441,Senior,Beta Blocker
+P0956,V02442,Senior,Heart Disease
+P0956,V02442,Senior,Statin
+P0956,V02442,Senior,Beta Blocker
+P0957,V02443,Senior,Hypertension
+P0957,V02443,Senior,Lisinopril
+P0957,V02444,Senior,Hypertension
+P0957,V02444,Senior,Allergy
+P0958,V02445,Adult,Diabetes
+P0958,V02445,Adult,Metformin
+P0958,V02445,Adult,Hypertension
+P0958,V02445,Adult,Allergy
+P0958,V02445,Adult,Kidney Disease
+P0958,V02446,Adult,Diabetes
+P0958,V02446,Adult,Hypertension
+P0958,V02447,Adult,Diabetes
+P0958,V02447,Adult,Hypertension
+P0958,V02448,Adult,Diabetes
+P0958,V02448,Adult,Hypertension
+P0959,V02449,Senior,Routine Checkup
+P0959,V02450,Senior,Routine Checkup
+P0959,V02451,Senior,Routine Checkup
+P0960,V02452,Young,Hypertension
+P0960,V02452,Young,Lisinopril
+P0960,V02453,Young,Hypertension
+P0960,V02454,Young,Hypertension
+P0960,V02454,Young,Lisinopril
+P0960,V02455,Young,Hypertension
+P0960,V02455,Young,Allergy
+P0961,V02456,Adult,Routine Checkup
+P0962,V02457,Adult,Diabetes
+P0962,V02457,Adult,Hypertension
+P0962,V02457,Adult,Lisinopril
+P0962,V02457,Adult,Allergy
+P0963,V02458,Adult,Routine Checkup
+P0963,V02459,Adult,Routine Checkup
+P0963,V02460,Adult,Routine Checkup
+P0964,V02461,Adult,Diabetes
+P0964,V02461,Adult,Metformin
+P0964,V02461,Adult,Hypertension
+P0964,V02461,Adult,Lisinopril
+P0964,V02461,Adult,Asthma
+P0964,V02461,Adult,Inhaler
+P0964,V02461,Adult,Steroid
+P0964,V02462,Adult,Diabetes
+P0964,V02462,Adult,Metformin
+P0964,V02462,Adult,Hypertension
+P0964,V02462,Adult,Asthma
+P0964,V02462,Adult,Inhaler
+P0964,V02462,Adult,Allergy
+P0964,V02463,Adult,Diabetes
+P0964,V02463,Adult,Metformin
+P0964,V02463,Adult,Hypertension
+P0964,V02463,Adult,Asthma
+P0964,V02463,Adult,Inhaler
+P0965,V02464,Senior,Routine Checkup
+P0965,V02465,Senior,Routine Checkup
+P0965,V02466,Senior,Allergy
+P0966,V02467,Adult,Diabetes
+P0966,V02467,Adult,Metformin
+P0966,V02467,Adult,Hypertension
+P0966,V02468,Adult,Diabetes
+P0966,V02468,Adult,Hypertension
+P0966,V02468,Adult,Allergy
+P0967,V02469,Senior,Asthma
+P0967,V02469,Senior,Inhaler
+P0967,V02469,Senior,Steroid
+P0967,V02470,Senior,Asthma
+P0967,V02470,Senior,Inhaler
+P0967,V02470,Senior,Steroid
+P0967,V02471,Senior,Asthma
+P0967,V02471,Senior,Inhaler
+P0968,V02472,Adult,Hypertension
+P0968,V02473,Adult,Hypertension
+P0968,V02474,Adult,Hypertension
+P0968,V02474,Adult,Lisinopril
+P0968,V02474,Adult,Allergy
+P0969,V02475,Senior,Heart Disease
+P0969,V02475,Senior,Statin
+P0969,V02475,Senior,Beta Blocker
+P0969,V02476,Senior,Heart Disease
+P0969,V02476,Senior,Statin
+P0969,V02476,Senior,Beta Blocker
+P0969,V02477,Senior,Heart Disease
+P0969,V02477,Senior,Statin
+P0969,V02477,Senior,Beta Blocker
+P0969,V02478,Senior,Heart Disease
+P0969,V02478,Senior,Statin
+P0969,V02478,Senior,Beta Blocker
+P0969,V02478,Senior,Allergy
+P0970,V02479,Adult,Routine Checkup
+P0970,V02480,Adult,Routine Checkup
+P0970,V02481,Adult,Routine Checkup
+P0970,V02482,Adult,Routine Checkup
+P0971,V02483,Senior,Diabetes
+P0971,V02483,Senior,Metformin
+P0971,V02483,Senior,Hypertension
+P0971,V02483,Senior,Lisinopril
+P0971,V02483,Senior,Heart Disease
+P0971,V02483,Senior,Statin
+P0971,V02483,Senior,Beta Blocker
+P0971,V02484,Senior,Diabetes
+P0971,V02484,Senior,Hypertension
+P0971,V02484,Senior,Heart Disease
+P0971,V02484,Senior,Statin
+P0972,V02485,Adult,Routine Checkup
+P0972,V02486,Adult,Routine Checkup
+P0972,V02487,Adult,Kidney Disease
+P0972,V02488,Adult,Routine Checkup
+P0973,V02489,Senior,Routine Checkup
+P0973,V02490,Senior,Kidney Disease
+P0973,V02491,Senior,Routine Checkup
+P0974,V02492,Senior,Hypertension
+P0974,V02492,Senior,Lisinopril
+P0974,V02492,Senior,Heart Disease
+P0974,V02492,Senior,Statin
+P0974,V02492,Senior,Beta Blocker
+P0975,V02493,Senior,Asthma
+P0975,V02493,Senior,Inhaler
+P0976,V02494,Adult,Asthma
+P0976,V02494,Adult,Inhaler
+P0977,V02495,Senior,Heart Disease
+P0977,V02495,Senior,Statin
+P0977,V02495,Senior,Beta Blocker
+P0977,V02496,Senior,Heart Disease
+P0977,V02496,Senior,Statin
+P0977,V02497,Senior,Heart Disease
+P0977,V02497,Senior,Statin
+P0977,V02497,Senior,Beta Blocker
+P0978,V02498,Senior,Diabetes
+P0978,V02498,Senior,Metformin
+P0978,V02498,Senior,Heart Disease
+P0978,V02498,Senior,Statin
+P0978,V02498,Senior,Beta Blocker
+P0979,V02499,Senior,Asthma
+P0979,V02499,Senior,Inhaler
+P0979,V02499,Senior,Heart Disease
+P0979,V02499,Senior,Statin
+P0979,V02499,Senior,Beta Blocker
+P0979,V02500,Senior,Asthma
+P0979,V02500,Senior,Inhaler
+P0979,V02500,Senior,Heart Disease
+P0979,V02500,Senior,Statin
+P0979,V02500,Senior,Beta Blocker
+P0980,V02501,Senior,Hypertension
+P0980,V02501,Senior,Lisinopril
+P0980,V02501,Senior,Heart Disease
+P0980,V02501,Senior,Statin
+P0980,V02501,Senior,Beta Blocker
+P0980,V02501,Senior,Kidney Disease
+P0980,V02502,Senior,Hypertension
+P0980,V02502,Senior,Lisinopril
+P0980,V02502,Senior,Heart Disease
+P0980,V02502,Senior,Statin
+P0980,V02502,Senior,Beta Blocker
+P0980,V02503,Senior,Hypertension
+P0980,V02503,Senior,Heart Disease
+P0980,V02503,Senior,Statin
+P0980,V02503,Senior,Beta Blocker
+P0980,V02504,Senior,Hypertension
+P0980,V02504,Senior,Lisinopril
+P0980,V02504,Senior,Heart Disease
+P0980,V02504,Senior,Statin
+P0980,V02504,Senior,Beta Blocker
+P0981,V02505,Young,Hypertension
+P0981,V02505,Young,Lisinopril
+P0981,V02505,Young,Heart Disease
+P0981,V02505,Young,Statin
+P0981,V02505,Young,Beta Blocker
+P0981,V02506,Young,Hypertension
+P0981,V02506,Young,Lisinopril
+P0981,V02506,Young,Heart Disease
+P0981,V02506,Young,Statin
+P0981,V02507,Young,Hypertension
+P0981,V02507,Young,Heart Disease
+P0981,V02507,Young,Statin
+P0981,V02507,Young,Beta Blocker
+P0981,V02508,Young,Hypertension
+P0981,V02508,Young,Heart Disease
+P0981,V02508,Young,Statin
+P0982,V02509,Senior,Allergy
+P0983,V02510,Young,Diabetes
+P0983,V02510,Young,Metformin
+P0983,V02510,Young,Hypertension
+P0984,V02511,Adult,Hypertension
+P0984,V02512,Adult,Hypertension
+P0984,V02512,Adult,Lisinopril
+P0984,V02513,Adult,Hypertension
+P0984,V02514,Adult,Hypertension
+P0985,V02515,Young,Routine Checkup
+P0985,V02516,Young,Routine Checkup
+P0985,V02517,Young,Routine Checkup
+P0985,V02518,Young,Routine Checkup
+P0986,V02519,Adult,Routine Checkup
+P0986,V02520,Adult,Routine Checkup
+P0986,V02521,Adult,Routine Checkup
+P0986,V02522,Adult,Allergy
+P0987,V02523,Senior,Hypertension
+P0987,V02523,Senior,Lisinopril
+P0988,V02524,Senior,Routine Checkup
+P0989,V02525,Young,Asthma
+P0989,V02525,Young,Inhaler
+P0989,V02525,Young,Allergy
+P0989,V02526,Young,Asthma
+P0989,V02526,Young,Inhaler
+P0989,V02527,Young,Asthma
+P0989,V02527,Young,Inhaler
+P0989,V02528,Young,Asthma
+P0989,V02528,Young,Inhaler
+P0990,V02529,Senior,Asthma
+P0990,V02529,Senior,Inhaler
+P0990,V02529,Senior,Kidney Disease
+P0990,V02530,Senior,Asthma
+P0990,V02530,Senior,Inhaler
+P0990,V02530,Senior,Steroid
+P0991,V02531,Senior,Hypertension
+P0991,V02532,Senior,Hypertension
+P0991,V02532,Senior,Allergy
+P0992,V02533,Senior,Diabetes
+P0992,V02533,Senior,Metformin
+P0992,V02533,Senior,Allergy
+P0992,V02534,Senior,Diabetes
+P0992,V02534,Senior,Metformin
+P0992,V02535,Senior,Diabetes
+P0992,V02535,Senior,Metformin
+P0992,V02536,Senior,Diabetes
+P0992,V02536,Senior,Metformin
+P0993,V02537,Senior,Asthma
+P0993,V02537,Senior,Inhaler
+P0993,V02537,Senior,Steroid
+P0993,V02538,Senior,Asthma
+P0993,V02538,Senior,Inhaler
+P0993,V02538,Senior,Allergy
+P0993,V02539,Senior,Asthma
+P0993,V02539,Senior,Inhaler
+P0993,V02539,Senior,Steroid
+P0993,V02539,Senior,Allergy
+P0993,V02540,Senior,Asthma
+P0993,V02540,Senior,Inhaler
+P0993,V02540,Senior,Steroid
+P0994,V02541,Young,Routine Checkup
+P0994,V02542,Young,Allergy
+P0994,V02543,Young,Routine Checkup
+P0994,V02544,Young,Routine Checkup
+P0995,V02545,Senior,Heart Disease
+P0995,V02545,Senior,Statin
+P0995,V02546,Senior,Heart Disease
+P0995,V02546,Senior,Statin
+P0995,V02546,Senior,Beta Blocker
+P0995,V02546,Senior,Allergy
+P0995,V02547,Senior,Heart Disease
+P0995,V02547,Senior,Statin
+P0995,V02547,Senior,Beta Blocker
+P0995,V02547,Senior,Allergy
+P0995,V02547,Senior,Kidney Disease
+P0995,V02548,Senior,Heart Disease
+P0995,V02548,Senior,Statin
+P0996,V02549,Young,Asthma
+P0996,V02549,Young,Inhaler
+P0996,V02550,Young,Asthma
+P0996,V02550,Young,Inhaler
+P0997,V02551,Adult,Routine Checkup
+P0997,V02552,Adult,Allergy
+P0997,V02553,Adult,Routine Checkup
+P0998,V02554,Adult,Allergy
+P0998,V02555,Adult,Routine Checkup
+P0998,V02556,Adult,Routine Checkup
+P0999,V02557,Adult,Hypertension
+P0999,V02557,Adult,Lisinopril
+P0999,V02557,Adult,Asthma
+P0999,V02557,Adult,Inhaler
+P0999,V02558,Adult,Hypertension
+P0999,V02558,Adult,Lisinopril
+P0999,V02558,Adult,Asthma
+P0999,V02558,Adult,Inhaler
+P0999,V02558,Adult,Allergy
+P0999,V02559,Adult,Hypertension
+P0999,V02559,Adult,Asthma
+P0999,V02559,Adult,Inhaler
+P0999,V02559,Adult,Steroid
+P1000,V02560,Adult,Hypertension
+P1000,V02561,Adult,Hypertension
+P1000,V02561,Adult,Lisinopril
+P1000,V02562,Adult,Hypertension
+P1000,V02562,Adult,Lisinopril
+P1000,V02563,Adult,Hypertension
+P1000,V02563,Adult,Lisinopril
